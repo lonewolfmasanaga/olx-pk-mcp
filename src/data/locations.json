@@ -1,0 +1,2692 @@
+[
+{
+"id": "2003006",
+"slug": "punjab",
+"name": "Punjab"
+},
+{
+"id": "4060673",
+"slug": "lahore",
+"name": "Lahore"
+},
+{
+"id": "5000042",
+"slug": "johar-town",
+"name": "Johar Town"
+},
+{
+"id": "5000032",
+"slug": "gulberg-3",
+"name": "Gulberg 3"
+},
+{
+"id": "5000002",
+"slug": "allama-iqbal-town",
+"name": "Allama Iqbal Town"
+},
+{
+"id": "5000005",
+"slug": "bahria-town",
+"name": "Bahria Town"
+},
+{
+"id": "5000069",
+"slug": "shahdara",
+"name": "Shahdara"
+},
+{
+"id": "5000051",
+"slug": "model-town",
+"name": "Model Town"
+},
+{
+"id": "5000031",
+"slug": "gulberg-2",
+"name": "Gulberg 2"
+},
+{
+"id": "5000079",
+"slug": "wapda-town",
+"name": "Wapda Town"
+},
+{
+"id": "5000078",
+"slug": "township",
+"name": "Township"
+},
+{
+"id": "5000013",
+"slug": "dha-phase-1",
+"name": "Dha Phase 1"
+},
+{
+"id": "5000064",
+"slug": "sabzazar",
+"name": "Sabzazar"
+},
+{
+"id": "5000047",
+"slug": "cantt",
+"name": "Cantt"
+},
+{
+"id": "5000791",
+"slug": "samanabad",
+"name": "Samanabad"
+},
+{
+"id": "5000077",
+"slug": "thokar-niaz-baig",
+"name": "Thokar Niaz Baig"
+},
+{
+"id": "5000055",
+"slug": "mughalpura",
+"name": "Mughalpura"
+},
+{
+"id": "5000880",
+"slug": "wahdat-road",
+"name": "Wahdat Road"
+},
+{
+"id": "5000017",
+"slug": "dha-phase-5",
+"name": "Dha Phase 5"
+},
+{
+"id": "5000033",
+"slug": "gulshan-e-ravi",
+"name": "Gulshan E Ravi"
+},
+{
+"id": "5000037",
+"slug": "ichhra",
+"name": "Ichhra"
+},
+{
+"id": "5000446",
+"slug": "ferozepur-road",
+"name": "Ferozepur Road"
+},
+{
+"id": "5000068",
+"slug": "shadbagh",
+"name": "Shadbagh"
+},
+{
+"id": "5000883",
+"slug": "walton-road",
+"name": "Walton Road"
+},
+{
+"id": "5000817",
+"slug": "shalimar-link-road",
+"name": "Shalimar Link Road"
+},
+{
+"id": "5000018",
+"slug": "dha-phase-6",
+"name": "Dha Phase 6"
+},
+{
+"id": "5000025",
+"slug": "garden-town",
+"name": "Garden Town"
+},
+{
+"id": "5000563",
+"slug": "kalma-chowk",
+"name": "Kalma Chowk"
+},
+{
+"id": "5000034",
+"slug": "hall-road",
+"name": "Hall Road"
+},
+{
+"id": "5000024",
+"slug": "faisal-town",
+"name": "Faisal Town"
+},
+{
+"id": "5001648",
+"slug": "ghazi-road",
+"name": "Ghazi Road"
+},
+{
+"id": "5000004",
+"slug": "baghbanpura",
+"name": "Baghbanpura"
+},
+{
+"id": "5000056",
+"slug": "muslim-town",
+"name": "Muslim Town"
+},
+{
+"id": "5000398",
+"slug": "chungi-amar-sadhu",
+"name": "Chungi Amar Sadhu"
+},
+{
+"id": "5000028",
+"slug": "green-town",
+"name": "Green Town"
+},
+{
+"id": "5000010",
+"slug": "daroghewala",
+"name": "Daroghewala"
+},
+{
+"id": "5000035",
+"slug": "harbanspura",
+"name": "Harbanspura"
+},
+{
+"id": "5000868",
+"slug": "uet-housing-society",
+"name": "Uet Housing Society"
+},
+{
+"id": "5000015",
+"slug": "dha-phase-3",
+"name": "Dha Phase 3"
+},
+{
+"id": "5000413",
+"slug": "dha-city",
+"name": "Dha City"
+},
+{
+"id": "5000331",
+"slug": "askari",
+"name": "Askari"
+},
+{
+"id": "5000539",
+"slug": "jail-road",
+"name": "Jail Road"
+},
+{
+"id": "5000701",
+"slug": "pak-arab-housing-society",
+"name": "Pak Arab Housing Society"
+},
+{
+"id": "5000026",
+"slug": "garhi-shahu",
+"name": "Garhi Shahu"
+},
+{
+"id": "5000074",
+"slug": "tajpura",
+"name": "Tajpura"
+},
+{
+"id": "5000065",
+"slug": "saddar",
+"name": "Saddar"
+},
+{
+"id": "5000706",
+"slug": "paragon-city",
+"name": "Paragon City"
+},
+{
+"id": "5000053",
+"slug": "model-town-link-road",
+"name": "Model Town Link Road"
+},
+{
+"id": "5000016",
+"slug": "dha-phase-4",
+"name": "Dha Phase 4"
+},
+{
+"id": "5000688",
+"slug": "nisbat-road",
+"name": "Nisbat Road"
+},
+{
+"id": "5000269",
+"slug": "abid-market",
+"name": "Abid Market"
+},
+{
+"id": "5000040",
+"slug": "islampura",
+"name": "Islampura"
+},
+{
+"id": "5000369",
+"slug": "bilal-gunj",
+"name": "Bilal Gunj"
+},
+{
+"id": "5000009",
+"slug": "cavalry-ground",
+"name": "Cavalry Ground"
+},
+{
+"id": "5000020",
+"slug": "dha-phase-8",
+"name": "Dha Phase 8"
+},
+{
+"id": "5000081",
+"slug": "valencia-town",
+"name": "Valencia Town"
+},
+{
+"id": "5000374",
+"slug": "bund-road",
+"name": "Bund Road"
+},
+{
+"id": "5000616",
+"slug": "mall-road",
+"name": "Mall Road"
+},
+{
+"id": "5000693",
+"slug": "noor-jahan-road",
+"name": "Noor Jahan Road"
+},
+{
+"id": "5000402",
+"slug": "college-road",
+"name": "College Road"
+},
+{
+"id": "5000363",
+"slug": "bedian-road",
+"name": "Bedian Road"
+},
+{
+"id": "5000014",
+"slug": "dha-phase-2",
+"name": "Dha Phase 2"
+},
+{
+"id": "5000655",
+"slug": "multan-road",
+"name": "Multan Road"
+},
+{
+"id": "5000012",
+"slug": "dharampura",
+"name": "Dharampura"
+},
+{
+"id": "5000003",
+"slug": "awan-town",
+"name": "Awan Town"
+},
+{
+"id": "5000619",
+"slug": "manga-mandi",
+"name": "Manga Mandi"
+},
+{
+"id": "5000346",
+"slug": "badami-bagh",
+"name": "Badami Bagh"
+},
+{
+"id": "5000621",
+"slug": "marghzar-officers-colony",
+"name": "Marghzar Officers Colony"
+},
+{
+"id": "5000308",
+"slug": "allama-iqbal-road",
+"name": "Allama Iqbal Road"
+},
+{
+"id": "5000282",
+"slug": "airport-road",
+"name": "Airport Road"
+},
+{
+"id": "5000043",
+"slug": "kahna",
+"name": "Kahna"
+},
+{
+"id": "5000442",
+"slug": "fateh-garh",
+"name": "Fateh Garh"
+},
+{
+"id": "5000073",
+"slug": "taj-bagh",
+"name": "Taj Bagh"
+},
+{
+"id": "5000414",
+"slug": "dha-phase-9",
+"name": "Dha Phase 9"
+},
+{
+"id": "5000605",
+"slug": "lower-mall",
+"name": "Lower Mall"
+},
+{
+"id": "5000683",
+"slug": "new-lahore-city",
+"name": "New Lahore City"
+},
+{
+"id": "5000690",
+"slug": "nishtar-colony",
+"name": "Nishtar Colony"
+},
+{
+"id": "5000713",
+"slug": "peco-road",
+"name": "Peco Road"
+},
+{
+"id": "5000581",
+"slug": "kot-lakhpat",
+"name": "Kot Lakhpat"
+},
+{
+"id": "5000498",
+"slug": "gulshan-colony",
+"name": "Gulshan Colony"
+},
+{
+"id": "5000356",
+"slug": "bahria-orchard",
+"name": "Bahria Orchard"
+},
+{
+"id": "5000735",
+"slug": "queens-road",
+"name": "Queens Road"
+},
+{
+"id": "5000475",
+"slug": "gt-road",
+"name": "Gt Road"
+},
+{
+"id": "5000030",
+"slug": "gulberg-1",
+"name": "Gulberg 1"
+},
+{
+"id": "5000709",
+"slug": "park-view-villas",
+"name": "Park View Villas"
+},
+{
+"id": "5000839",
+"slug": "state-life-housing-society",
+"name": "State Life Housing Society"
+},
+{
+"id": "5000751",
+"slug": "ravi-road",
+"name": "Ravi Road"
+},
+{
+"id": "5000266",
+"slug": "abbot-road",
+"name": "Abbot Road"
+},
+{
+"id": "5001660",
+"slug": "al-noor-orchard",
+"name": "Al Noor Orchard"
+},
+{
+"id": "5000365",
+"slug": "bhatta-chowk",
+"name": "Bhatta Chowk"
+},
+{
+"id": "5000320",
+"slug": "anarkali",
+"name": "Anarkali"
+},
+{
+"id": "5000314",
+"slug": "al-rehman-garden",
+"name": "Al Rehman Garden"
+},
+{
+"id": "5000373",
+"slug": "brandreth-road",
+"name": "Brandreth Road"
+},
+{
+"id": "5001647",
+"slug": "shah-alam-market",
+"name": "Shah Alam Market"
+},
+{
+"id": "5000048",
+"slug": "mansoorah",
+"name": "Mansoorah"
+},
+{
+"id": "5000067",
+"slug": "sanda",
+"name": "Sanda"
+},
+{
+"id": "5000008",
+"slug": "canal-view",
+"name": "Canal View"
+},
+{
+"id": "5000384",
+"slug": "chah-miran",
+"name": "Chah Miran"
+},
+{
+"id": "5000796",
+"slug": "sant-nagar",
+"name": "Sant Nagar"
+},
+{
+"id": "5000007",
+"slug": "canal-bank-housing-scheme",
+"name": "Canal Bank Housing Scheme"
+},
+{
+"id": "4060681",
+"slug": "rawalpindi",
+"name": "Rawalpindi"
+},
+{
+"id": "5001213",
+"slug": "bahria-town-rawalpindi",
+"name": "Bahria Town Rawalpindi"
+},
+{
+"id": "5001414",
+"slug": "saddar",
+"name": "Saddar"
+},
+{
+"id": "5001166",
+"slug": "adiala-road",
+"name": "Adiala Road"
+},
+{
+"id": "5001422",
+"slug": "satellite-town",
+"name": "Satellite Town"
+},
+{
+"id": "5001369",
+"slug": "murree-road",
+"name": "Murree Road"
+},
+{
+"id": "5001229",
+"slug": "chaklala-scheme",
+"name": "Chaklala Scheme"
+},
+{
+"id": "5001276",
+"slug": "faizabad",
+"name": "Faizabad"
+},
+{
+"id": "5001234",
+"slug": "chandni-chowk",
+"name": "Chandni Chowk"
+},
+{
+"id": "5001171",
+"slug": "airport-housing-society",
+"name": "Airport Housing Society"
+},
+{
+"id": "5001386",
+"slug": "peshawar-road",
+"name": "Peshawar Road"
+},
+{
+"id": "5001446",
+"slug": "westridge",
+"name": "Westridge"
+},
+{
+"id": "5001245",
+"slug": "commercial-market",
+"name": "Commercial Market"
+},
+{
+"id": "5001286",
+"slug": "ghauri-town",
+"name": "Ghauri Town"
+},
+{
+"id": "5001333",
+"slug": "khanna-pul",
+"name": "Khanna Pul"
+},
+{
+"id": "5001402",
+"slug": "raja-bazar",
+"name": "Raja Bazar"
+},
+{
+"id": "5001179",
+"slug": "allahabad-road",
+"name": "Allahabad Road"
+},
+{
+"id": "5001233",
+"slug": "chakri-road",
+"name": "Chakri Road"
+},
+{
+"id": "5001336",
+"slug": "khayaban-e-sir-syed",
+"name": "Khayaban E Sir Syed"
+},
+{
+"id": "5001403",
+"slug": "range-road",
+"name": "Range Road"
+},
+{
+"id": "5001217",
+"slug": "bank-road",
+"name": "Bank Road"
+},
+{
+"id": "5001416",
+"slug": "sadiqabad",
+"name": "Sadiqabad"
+},
+{
+"id": "5001297",
+"slug": "gulraiz-housing-scheme",
+"name": "Gulraiz Housing Scheme"
+},
+{
+"id": "5001360",
+"slug": "misryal-road",
+"name": "Misryal Road"
+},
+{
+"id": "5001407",
+"slug": "rawat",
+"name": "Rawat"
+},
+{
+"id": "5001326",
+"slug": "kallar-syedan",
+"name": "Kallar Syedan"
+},
+{
+"id": "5001168",
+"slug": "afshan-colony",
+"name": "Afshan Colony"
+},
+{
+"id": "5001225",
+"slug": "chah-sultan",
+"name": "Chah Sultan"
+},
+{
+"id": "5001418",
+"slug": "saidpur-road",
+"name": "Saidpur Road"
+},
+{
+"id": "5001246",
+"slug": "committee-chowk",
+"name": "Committee Chowk"
+},
+{
+"id": "5001349",
+"slug": "liaquat-bagh",
+"name": "Liaquat Bagh"
+},
+{
+"id": "5001434",
+"slug": "tench-bhata",
+"name": "Tench Bhata"
+},
+{
+"id": "5001185",
+"slug": "asghar-mall-road",
+"name": "Asghar Mall Road"
+},
+{
+"id": "5001272",
+"slug": "dhok-sayedan-road",
+"name": "Dhok Sayedan Road"
+},
+{
+"id": "5001303",
+"slug": "gulshan-abad",
+"name": "Gulshan Abad"
+},
+{
+"id": "5001325",
+"slug": "kahuta",
+"name": "Kahuta"
+},
+{
+"id": "5001200",
+"slug": "askari-14",
+"name": "Askari 14"
+},
+{
+"id": "5001172",
+"slug": "airport-road",
+"name": "Airport Road"
+},
+{
+"id": "5001348",
+"slug": "lalkurti",
+"name": "Lalkurti"
+},
+{
+"id": "5001444",
+"slug": "waris-khan",
+"name": "Waris Khan"
+},
+{
+"id": "5001175",
+"slug": "al-noor-colony",
+"name": "Al Noor Colony"
+},
+{
+"id": "5001180",
+"slug": "allama-iqbal-colony",
+"name": "Allama Iqbal Colony"
+},
+{
+"id": "5001411",
+"slug": "rehmanabad",
+"name": "Rehmanabad"
+},
+{
+"id": "5001389",
+"slug": "pindora",
+"name": "Pindora"
+},
+{
+"id": "5001305",
+"slug": "gulzar-e-quaid-housing-society",
+"name": "Gulzar E Quaid Housing Society"
+},
+{
+"id": "5001390",
+"slug": "pir-wadhai",
+"name": "Pir Wadhai"
+},
+{
+"id": "5001310",
+"slug": "holy-family-road",
+"name": "Holy Family Road"
+},
+{
+"id": "5001259",
+"slug": "dhoke-hassu",
+"name": "Dhoke Hassu"
+},
+{
+"id": "5001214",
+"slug": "bakra-mandi",
+"name": "Bakra Mandi"
+},
+{
+"id": "5001224",
+"slug": "cantt",
+"name": "Cantt"
+},
+{
+"id": "5001426",
+"slug": "shalley-valley",
+"name": "Shalley Valley"
+},
+{
+"id": "5001182",
+"slug": "amer-pura",
+"name": "Amer Pura"
+},
+{
+"id": "5001358",
+"slug": "media-town",
+"name": "Media Town"
+},
+{
+"id": "5001347",
+"slug": "lalazar",
+"name": "Lalazar"
+},
+{
+"id": "5001228",
+"slug": "chaklala",
+"name": "Chaklala"
+},
+{
+"id": "5001342",
+"slug": "kurri-road",
+"name": "Kurri Road"
+},
+{
+"id": "5001309",
+"slug": "high-court-road",
+"name": "High Court Road"
+},
+{
+"id": "5001177",
+"slug": "ali-town",
+"name": "Ali Town"
+},
+{
+"id": "5001167",
+"slug": "affandi-colony",
+"name": "Affandi Colony"
+},
+{
+"id": "5001263",
+"slug": "dhoke-ratta",
+"name": "Dhoke Ratta"
+},
+{
+"id": "5001277",
+"slug": "farooq-e-azam-road",
+"name": "Farooq E Azam Road"
+},
+{
+"id": "5001327",
+"slug": "kalma-chowk",
+"name": "Kalma Chowk"
+},
+{
+"id": "5001248",
+"slug": "dav-college-road",
+"name": "Dav College Road"
+},
+{
+"id": "5001406",
+"slug": "rawal-road",
+"name": "Rawal Road"
+},
+{
+"id": "5001370",
+"slug": "muslim-town",
+"name": "Muslim Town"
+},
+{
+"id": "5001256",
+"slug": "dhoke-dalal-road",
+"name": "Dhoke Dalal Road"
+},
+{
+"id": "5001193",
+"slug": "askari-7",
+"name": "Askari 7"
+},
+{
+"id": "5001387",
+"slug": "pia-colony",
+"name": "Pia Colony"
+},
+{
+"id": "5001427",
+"slug": "shams-abad",
+"name": "Shams Abad"
+},
+{
+"id": "5001395",
+"slug": "qasimabad",
+"name": "Qasimabad"
+},
+{
+"id": "5001184",
+"slug": "army-officers-colony",
+"name": "Army Officers Colony"
+},
+{
+"id": "5001183",
+"slug": "arl-colony",
+"name": "Arl Colony"
+},
+{
+"id": "5001197",
+"slug": "askari-11",
+"name": "Askari 11"
+},
+{
+"id": "5001264",
+"slug": "dhoke-syedan",
+"name": "Dhoke Syedan"
+},
+{
+"id": "5001366",
+"slug": "morgah",
+"name": "Morgah"
+},
+{
+"id": "5001396",
+"slug": "quaid-e-azam-colony",
+"name": "Quaid E Azam Colony"
+},
+{
+"id": "5001295",
+"slug": "gulistan-colony",
+"name": "Gulistan Colony"
+},
+{
+"id": "5001424",
+"slug": "shah-khalid-colony",
+"name": "Shah Khalid Colony"
+},
+{
+"id": "5001385",
+"slug": "people-colony",
+"name": "People Colony"
+},
+{
+"id": "5001204",
+"slug": "awan-town",
+"name": "Awan Town"
+},
+{
+"id": "5001268",
+"slug": "dhok-mangtal",
+"name": "Dhok Mangtal"
+},
+{
+"id": "5001316",
+"slug": "islamabad-highway",
+"name": "Islamabad Highway"
+},
+{
+"id": "5001249",
+"slug": "defence-colony",
+"name": "Defence Colony"
+},
+{
+"id": "5001260",
+"slug": "dhoke-khabba",
+"name": "Dhoke Khabba"
+},
+{
+"id": "5001279",
+"slug": "fazal-town",
+"name": "Fazal Town"
+},
+{
+"id": "5001425",
+"slug": "shakrial",
+"name": "Shakrial"
+},
+{
+"id": "5001252",
+"slug": "dheri-hassanabad",
+"name": "Dheri Hassanabad"
+},
+{
+"id": "5001231",
+"slug": "chakra-road",
+"name": "Chakra Road"
+},
+{
+"id": "5001290",
+"slug": "girja-road",
+"name": "Girja Road"
+},
+{
+"id": "5001285",
+"slug": "gawal-mandi",
+"name": "Gawal Mandi"
+},
+{
+"id": "5001262",
+"slug": "dhoke-munshi-khan",
+"name": "Dhoke Munshi Khan"
+},
+{
+"id": "5001321",
+"slug": "jhanda-chichi",
+"name": "Jhanda Chichi"
+},
+{
+"id": "5001266",
+"slug": "dhok-kala-khan",
+"name": "Dhok Kala Khan"
+},
+{
+"id": "5001251",
+"slug": "dhamyal-road",
+"name": "Dhamyal Road"
+},
+{
+"id": "5001330",
+"slug": "kamala-abad",
+"name": "Kamala Abad"
+},
+{
+"id": "5001374",
+"slug": "new-afzal-town",
+"name": "New Afzal Town"
+},
+{
+"id": "5001429",
+"slug": "stadium-road",
+"name": "Stadium Road"
+},
+{
+"id": "5001435",
+"slug": "tench-road",
+"name": "Tench Road"
+},
+{
+"id": "5001437",
+"slug": "tipu-road",
+"name": "Tipu Road"
+},
+{
+"id": "5001165",
+"slug": "abid-majeed-road",
+"name": "Abid Majeed Road"
+},
+{
+"id": "5001334",
+"slug": "khanna-road",
+"name": "Khanna Road"
+},
+{
+"id": "4060660",
+"slug": "faisalabad",
+"name": "Faisalabad"
+},
+{
+"id": "4060675",
+"slug": "multan",
+"name": "Multan"
+},
+{
+"id": "4060662",
+"slug": "gujranwala",
+"name": "Gujranwala"
+},
+{
+"id": "4060686",
+"slug": "sialkot",
+"name": "Sialkot"
+},
+{
+"id": "4060684",
+"slug": "sargodha",
+"name": "Sargodha"
+},
+{
+"id": "4060653",
+"slug": "bahawalpur",
+"name": "Bahawalpur"
+},
+{
+"id": "4060663",
+"slug": "gujrat",
+"name": "Gujrat"
+},
+{
+"id": "4060668",
+"slug": "jhelum",
+"name": "Jhelum"
+},
+{
+"id": "4060692",
+"slug": "wah",
+"name": "Wah"
+},
+{
+"id": "4060683",
+"slug": "sahiwal",
+"name": "Sahiwal"
+},
+{
+"id": "4060651",
+"slug": "attock",
+"name": "Attock"
+},
+{
+"id": "4060680",
+"slug": "rahimyar-khan",
+"name": "Rahimyar Khan"
+},
+{
+"id": "4060678",
+"slug": "okara",
+"name": "Okara"
+},
+{
+"id": "4060685",
+"slug": "sheikhupura",
+"name": "Sheikhupura"
+},
+{
+"id": "4065567",
+"slug": "taxila",
+"name": "Taxila"
+},
+{
+"id": "4065538",
+"slug": "mandi-bahauddin",
+"name": "Mandi Bahauddin"
+},
+{
+"id": "4065543",
+"slug": "chakwal",
+"name": "Chakwal"
+},
+{
+"id": "4060674",
+"slug": "mianwali",
+"name": "Mianwali"
+},
+{
+"id": "4060667",
+"slug": "jhang-sadar",
+"name": "Jhang Sadar"
+},
+{
+"id": "4060658",
+"slug": "dera-ghazi-khan",
+"name": "Dera Ghazi Khan"
+},
+{
+"id": "4060687",
+"slug": "kasur",
+"name": "Kasur"
+},
+{
+"id": "4060671",
+"slug": "khanewal",
+"name": "Khanewal"
+},
+{
+"id": "4060654",
+"slug": "burewala",
+"name": "Burewala"
+},
+{
+"id": "4060689",
+"slug": "toba-tek-singh",
+"name": "Toba Tek Singh"
+},
+{
+"id": "4060664",
+"slug": "hafizabad",
+"name": "Hafizabad"
+},
+{
+"id": "4060690",
+"slug": "khushab",
+"name": "Khushab"
+},
+{
+"id": "4060657",
+"slug": "daska",
+"name": "Daska"
+},
+{
+"id": "4065556",
+"slug": "hasan-abdal",
+"name": "Hasan Abdal"
+},
+{
+"id": "4065554",
+"slug": "gujar-khan",
+"name": "Gujar Khan"
+},
+{
+"id": "4060655",
+"slug": "chiniot",
+"name": "Chiniot"
+},
+{
+"id": "4065536",
+"slug": "wazirabad",
+"name": "Wazirabad"
+},
+{
+"id": "4060682",
+"slug": "sadiqabad",
+"name": "Sadiqabad"
+},
+{
+"id": "4060652",
+"slug": "bahawalnagar",
+"name": "Bahawalnagar"
+},
+{
+"id": "4065537",
+"slug": "layyah",
+"name": "Layyah"
+},
+{
+"id": "4065540",
+"slug": "chichawatni",
+"name": "Chichawatni"
+},
+{
+"id": "4060650",
+"slug": "arifwala",
+"name": "Arifwala"
+},
+{
+"id": "4060677",
+"slug": "muzaffargarh",
+"name": "Muzaffargarh"
+},
+{
+"id": "4060679",
+"slug": "pakpattan",
+"name": "Pakpattan"
+},
+{
+"id": "4060661",
+"slug": "gojra",
+"name": "Gojra"
+},
+{
+"id": "4065535",
+"slug": "bhakkar",
+"name": "Bhakkar"
+},
+{
+"id": "4060665",
+"slug": "jaranwala",
+"name": "Jaranwala"
+},
+{
+"id": "4065564",
+"slug": "hazro",
+"name": "Hazro"
+},
+{
+"id": "4065557",
+"slug": "narowal",
+"name": "Narowal"
+},
+{
+"id": "4065563",
+"slug": "depalpur",
+"name": "Depalpur"
+},
+{
+"id": "4060672",
+"slug": "khanpur",
+"name": "Khanpur"
+},
+{
+"id": "4065539",
+"slug": "vehari",
+"name": "Vehari"
+},
+{
+"id": "4060688",
+"slug": "pirmahal",
+"name": "Pirmahal"
+},
+{
+"id": "4065546",
+"slug": "mian-chunnu",
+"name": "Mian Chunnu"
+},
+{
+"id": "4065565",
+"slug": "lodhran",
+"name": "Lodhran"
+},
+{
+"id": "4060669",
+"slug": "kamoke",
+"name": "Kamoke"
+},
+{
+"id": "4065570",
+"slug": "samundri",
+"name": "Samundri"
+},
+{
+"id": "4065566",
+"slug": "nankana-sahib",
+"name": "Nankana Sahib"
+},
+{
+"id": "4060656",
+"slug": "chishtian-mandi",
+"name": "Chishtian Mandi"
+},
+{
+"id": "4060649",
+"slug": "ahmadpur-east",
+"name": "Ahmadpur East"
+},
+{
+"id": "4065541",
+"slug": "kot-addu",
+"name": "Kot Addu"
+},
+{
+"id": "1000000000002084",
+"slug": "haroonabad",
+"name": "Haroonabad"
+},
+{
+"id": "4065542",
+"slug": "murree",
+"name": "Murree"
+},
+{
+"id": "4065545",
+"slug": "mailsi",
+"name": "Mailsi"
+},
+{
+"id": "4060676",
+"slug": "muridike",
+"name": "Muridike"
+},
+{
+"id": "4060666",
+"slug": "hasilpur",
+"name": "Hasilpur"
+},
+{
+"id": "4065555",
+"slug": "pindi-bhattian",
+"name": "Pindi Bhattian"
+},
+{
+"id": "4065547",
+"slug": "shakargarh",
+"name": "Shakargarh"
+},
+{
+"id": "4060659",
+"slug": "safdar-abad",
+"name": "Safdar Abad"
+},
+{
+"id": "4065548",
+"slug": "sohawa",
+"name": "Sohawa"
+},
+{
+"id": "4065558",
+"slug": "rajanpur",
+"name": "Rajanpur"
+},
+{
+"id": "4060691",
+"slug": "haveli-lakha",
+"name": "Haveli Lakha"
+},
+{
+"id": "4065569",
+"slug": "raiwind",
+"name": "Raiwind"
+},
+{
+"id": "4065544",
+"slug": "kotli",
+"name": "Kotli"
+},
+{
+"id": "2003007",
+"slug": "sindh",
+"name": "Sindh"
+},
+{
+"id": "4060695",
+"slug": "karachi",
+"name": "Karachi"
+},
+{
+"id": "5000215",
+"slug": "nazimabad",
+"name": "Nazimabad"
+},
+{
+"id": "5001584",
+"slug": "north-karachi",
+"name": "North Karachi"
+},
+{
+"id": "5001585",
+"slug": "north-nazimabad",
+"name": "North Nazimabad"
+},
+{
+"id": "1000000000000418",
+"slug": "saddar",
+"name": "Saddar"
+},
+{
+"id": "5001513",
+"slug": "federal-b-area",
+"name": "Federal B Area"
+},
+{
+"id": "5001471",
+"slug": "bahria-town-karachi",
+"name": "Bahria Town Karachi"
+},
+{
+"id": "5000181",
+"slug": "korangi",
+"name": "Korangi"
+},
+{
+"id": "5001567",
+"slug": "malir",
+"name": "Malir"
+},
+{
+"id": "5001559",
+"slug": "liaquatabad",
+"name": "Liaquatabad"
+},
+{
+"id": "5000262",
+"slug": "clifton",
+"name": "Clifton"
+},
+{
+"id": "1000000000000396",
+"slug": "gulshan-e-iqbal-block-13",
+"name": "Gulshan E Iqbal Block 13"
+},
+{
+"id": "5001589",
+"slug": "orangi-town",
+"name": "Orangi Town"
+},
+{
+"id": "1000000000000037",
+"slug": "dha-phase-6",
+"name": "Dha Phase 6"
+},
+{
+"id": "5001455",
+"slug": "abul-hassan-isphani-road",
+"name": "Abul Hassan Isphani Road"
+},
+{
+"id": "5001621",
+"slug": "shahra-e-faisal",
+"name": "Shahra E Faisal"
+},
+{
+"id": "5001457",
+"slug": "airport",
+"name": "Airport"
+},
+{
+"id": "5001643",
+"slug": "gulshan-e-maymar",
+"name": "Gulshan E Maymar"
+},
+{
+"id": "5000238",
+"slug": "saddar-town",
+"name": "Saddar Town"
+},
+{
+"id": "1000000000000427",
+"slug": "shah-faisal-town",
+"name": "Shah Faisal Town"
+},
+{
+"id": "5001580",
+"slug": "new-karachi",
+"name": "New Karachi"
+},
+{
+"id": "1000000000000041",
+"slug": "dha-phase-2",
+"name": "Dha Phase 2"
+},
+{
+"id": "1000000000000398",
+"slug": "gulshan-e-iqbal-block-10",
+"name": "Gulshan E Iqbal Block 10"
+},
+{
+"id": "5001564",
+"slug": "ma-jinnah-road",
+"name": "Ma Jinnah Road"
+},
+{
+"id": "1000000000000441",
+"slug": "surjani-town",
+"name": "Surjani Town"
+},
+{
+"id": "5001635",
+"slug": "tariq-road",
+"name": "Tariq Road"
+},
+{
+"id": "5000095",
+"slug": "azizabad",
+"name": "Azizabad"
+},
+{
+"id": "5001516",
+"slug": "garden-west",
+"name": "Garden West"
+},
+{
+"id": "5001615",
+"slug": "scheme-33",
+"name": "Scheme 33"
+},
+{
+"id": "5000350",
+"slug": "bahadurabad",
+"name": "Bahadurabad"
+},
+{
+"id": "5000136",
+"slug": "garden-east",
+"name": "Garden East"
+},
+{
+"id": "5001641",
+"slug": "university-road",
+"name": "University Road"
+},
+{
+"id": "5001524",
+"slug": "gulberg-town",
+"name": "Gulberg Town"
+},
+{
+"id": "1000000000000437",
+"slug": "pechs",
+"name": "Pechs"
+},
+{
+"id": "5000170",
+"slug": "karimabad",
+"name": "Karimabad"
+},
+{
+"id": "5000092",
+"slug": "ancholi",
+"name": "Ancholi"
+},
+{
+"id": "5001541",
+"slug": "jamshed-road",
+"name": "Jamshed Road"
+},
+{
+"id": "1000000000000034",
+"slug": "gulshan-e-iqbal-block-1",
+"name": "Gulshan E Iqbal Block 1"
+},
+{
+"id": "1000000000000033",
+"slug": "gulshan-e-iqbal-block-2",
+"name": "Gulshan E Iqbal Block 2"
+},
+{
+"id": "5000106",
+"slug": "buffer-zone-1",
+"name": "Buffer Zone 1"
+},
+{
+"id": "5001472",
+"slug": "baldia-town",
+"name": "Baldia Town"
+},
+{
+"id": "5000195",
+"slug": "model-colony",
+"name": "Model Colony"
+},
+{
+"id": "5000191",
+"slug": "mehmoodabad",
+"name": "Mehmoodabad"
+},
+{
+"id": "5000219",
+"slug": "pib-colony",
+"name": "Pib Colony"
+},
+{
+"id": "5000152",
+"slug": "gulzar-e-hijri",
+"name": "Gulzar E Hijri"
+},
+{
+"id": "5001453",
+"slug": "abdullah-haroon-road",
+"name": "Abdullah Haroon Road"
+},
+{
+"id": "1000000000000417",
+"slug": "hussainabad",
+"name": "Hussainabad"
+},
+{
+"id": "1000000000000401",
+"slug": "north-karachi-buffer-zone",
+"name": "North Karachi Buffer Zone"
+},
+{
+"id": "5001603",
+"slug": "rashid-minhas-road",
+"name": "Rashid Minhas Road"
+},
+{
+"id": "5000147",
+"slug": "gulshan-e-hadeed",
+"name": "Gulshan E Hadeed"
+},
+{
+"id": "1000000000000414",
+"slug": "landhi-colony",
+"name": "Landhi Colony"
+},
+{
+"id": "1000000000000386",
+"slug": "gulistan-e-jauhar-block-13",
+"name": "Gulistan E Jauhar Block 13"
+},
+{
+"id": "5000168",
+"slug": "kala-board",
+"name": "Kala Board"
+},
+{
+"id": "5000107",
+"slug": "buffer-zone-2",
+"name": "Buffer Zone 2"
+},
+{
+"id": "5000084",
+"slug": "100-quarters",
+"name": "100 Quarters"
+},
+{
+"id": "5000240",
+"slug": "safoora-goth",
+"name": "Safoora Goth"
+},
+{
+"id": "1000000000000036",
+"slug": "dha-phase-7",
+"name": "Dha Phase 7"
+},
+{
+"id": "1000000000000402",
+"slug": "gulistan-e-jauhar-block-20",
+"name": "Gulistan E Jauhar Block 20"
+},
+{
+"id": "1000000000000405",
+"slug": "gulistan-e-jauhar-block-17",
+"name": "Gulistan E Jauhar Block 17"
+},
+{
+"id": "1000000000000434",
+"slug": "malir-cantonment",
+"name": "Malir Cantonment"
+},
+{
+"id": "5000176",
+"slug": "kharadar",
+"name": "Kharadar"
+},
+{
+"id": "1000000000000394",
+"slug": "gulshan-e-iqbal-block-4",
+"name": "Gulshan E Iqbal Block 4"
+},
+{
+"id": "1000000000000399",
+"slug": "gulshan-e-iqbal-block-3",
+"name": "Gulshan E Iqbal Block 3"
+},
+{
+"id": "1000000000000412",
+"slug": "korangi-industrial-area",
+"name": "Korangi Industrial Area"
+},
+{
+"id": "5001496",
+"slug": "dastgir-colony",
+"name": "Dastgir Colony"
+},
+{
+"id": "1000000000000404",
+"slug": "gulistan-e-jauhar-block-18",
+"name": "Gulistan E Jauhar Block 18"
+},
+{
+"id": "1000000000000042",
+"slug": "dha-phase-1",
+"name": "Dha Phase 1"
+},
+{
+"id": "1000000000000407",
+"slug": "gulistan-e-jauhar-block-15",
+"name": "Gulistan E Jauhar Block 15"
+},
+{
+"id": "5001498",
+"slug": "defence-view-society",
+"name": "Defence View Society"
+},
+{
+"id": "5001502",
+"slug": "dha-city-karachi",
+"name": "Dha City Karachi"
+},
+{
+"id": "1000000000000409",
+"slug": "gulistan-e-jauhar-block-3",
+"name": "Gulistan E Jauhar Block 3"
+},
+{
+"id": "5000243",
+"slug": "shadman-town",
+"name": "Shadman Town"
+},
+{
+"id": "5000248",
+"slug": "sharifabad",
+"name": "Sharifabad"
+},
+{
+"id": "1000000000000431",
+"slug": "saadi-town",
+"name": "Saadi Town"
+},
+{
+"id": "5000241",
+"slug": "sakhi-hasan",
+"name": "Sakhi Hasan"
+},
+{
+"id": "1000000000000400",
+"slug": "gulistan-e-jauhar-block-1",
+"name": "Gulistan E Jauhar Block 1"
+},
+{
+"id": "5000153",
+"slug": "haidery",
+"name": "Haidery"
+},
+{
+"id": "1000000000000383",
+"slug": "gulistan-e-jauhar-block-12",
+"name": "Gulistan E Jauhar Block 12"
+},
+{
+"id": "1000000000000380",
+"slug": "gulistan-e-jauhar-block-10",
+"name": "Gulistan E Jauhar Block 10"
+},
+{
+"id": "1000000000000388",
+"slug": "gulistan-e-jauhar-block-14",
+"name": "Gulistan E Jauhar Block 14"
+},
+{
+"id": "5000182",
+"slug": "landhi-1",
+"name": "Landhi 1"
+},
+{
+"id": "5000254",
+"slug": "soldier-bazar",
+"name": "Soldier Bazar"
+},
+{
+"id": "1000000000000393",
+"slug": "gulshan-e-iqbal-block-5",
+"name": "Gulshan E Iqbal Block 5"
+},
+{
+"id": "1000000000000397",
+"slug": "gulshan-e-iqbal-block-11",
+"name": "Gulshan E Iqbal Block 11"
+},
+{
+"id": "5000188",
+"slug": "manzoor-colony",
+"name": "Manzoor Colony"
+},
+{
+"id": "5001633",
+"slug": "super-highway",
+"name": "Super Highway"
+},
+{
+"id": "5000231",
+"slug": "quaidabad",
+"name": "Quaidabad"
+},
+{
+"id": "1000000000000035",
+"slug": "dha-phase-8",
+"name": "Dha Phase 8"
+},
+{
+"id": "1000000000000040",
+"slug": "dha-phase-4",
+"name": "Dha Phase 4"
+},
+{
+"id": "5001465",
+"slug": "anda-mor-road",
+"name": "Anda Mor Road"
+},
+{
+"id": "5001653",
+"slug": "askari-iv",
+"name": "Askari Iv"
+},
+{
+"id": "5000958",
+"slug": "darussalam-coop-society",
+"name": "Darussalam Coop Society"
+},
+{
+"id": "1000000000000392",
+"slug": "gulshan-e-iqbal-block-8",
+"name": "Gulshan E Iqbal Block 8"
+},
+{
+"id": "5000261",
+"slug": "zaman-town",
+"name": "Zaman Town"
+},
+{
+"id": "1000000000000391",
+"slug": "gulshan-e-iqbal-block-6",
+"name": "Gulshan E Iqbal Block 6"
+},
+{
+"id": "5000224",
+"slug": "paposh-nagar",
+"name": "Paposh Nagar"
+},
+{
+"id": "1000000000000438",
+"slug": "karachi-administration-employees-society",
+"name": "Karachi Administration Employees Society"
+},
+{
+"id": "1000000000000428",
+"slug": "malir-halt",
+"name": "Malir Halt"
+},
+{
+"id": "5001538",
+"slug": "ii-chundrigar-road",
+"name": "Ii Chundrigar Road"
+},
+{
+"id": "4060693",
+"slug": "hyderabad",
+"name": "Hyderabad"
+},
+{
+"id": "4060702",
+"slug": "sukkur",
+"name": "Sukkur"
+},
+{
+"id": "4060697",
+"slug": "larkana",
+"name": "Larkana"
+},
+{
+"id": "4060698",
+"slug": "mirpur-khas",
+"name": "Mirpur Khas"
+},
+{
+"id": "4060699",
+"slug": "nawabshah",
+"name": "Nawabshah"
+},
+{
+"id": "4060696",
+"slug": "khairpur",
+"name": "Khairpur"
+},
+{
+"id": "4065550",
+"slug": "ghotki",
+"name": "Ghotki"
+},
+{
+"id": "4060700",
+"slug": "jamshoro",
+"name": "Jamshoro"
+},
+{
+"id": "4060701",
+"slug": "dadu",
+"name": "Dadu"
+},
+{
+"id": "4060704",
+"slug": "shikarpur",
+"name": "Shikarpur"
+},
+{
+"id": "4060694",
+"slug": "jacobabad",
+"name": "Jacobabad"
+},
+{
+"id": "4060709",
+"slug": "tando-adam",
+"name": "Tando Adam"
+},
+{
+"id": "4065551",
+"slug": "sanghar",
+"name": "Sanghar"
+},
+{
+"id": "4060708",
+"slug": "badin",
+"name": "Badin"
+},
+{
+"id": "4060710",
+"slug": "thatta",
+"name": "Thatta"
+},
+{
+"id": "4065568",
+"slug": "umerkot",
+"name": "Umerkot"
+},
+{
+"id": "4060705",
+"slug": "hala",
+"name": "Hala"
+},
+{
+"id": "4060707",
+"slug": "mithi",
+"name": "Mithi"
+},
+{
+"id": "4060703",
+"slug": "ratodero",
+"name": "Ratodero"
+},
+{
+"id": "2003003",
+"slug": "islamabad-capital-territory",
+"name": "Islamabad Capital Territory"
+},
+{
+"id": "4060615",
+"slug": "islamabad",
+"name": "Islamabad"
+},
+{
+"id": "5000925",
+"slug": "bahria-town",
+"name": "Bahria Town"
+},
+{
+"id": "5001005",
+"slug": "g-11",
+"name": "G 11"
+},
+{
+"id": "5000959",
+"slug": "dha-defence",
+"name": "Dha Defence"
+},
+{
+"id": "5000928",
+"slug": "blue-area",
+"name": "Blue Area"
+},
+{
+"id": "5000901",
+"slug": "7th-avenue",
+"name": "7Th Avenue"
+},
+{
+"id": "5000966",
+"slug": "e-11",
+"name": "E 11"
+},
+{
+"id": "5001037",
+"slug": "i-10",
+"name": "I 10"
+},
+{
+"id": "5001007",
+"slug": "g-13",
+"name": "G 13"
+},
+{
+"id": "5001035",
+"slug": "i-8",
+"name": "I 8"
+},
+{
+"id": "5001014",
+"slug": "ghauri-town",
+"name": "Ghauri Town"
+},
+{
+"id": "5001003",
+"slug": "g-9",
+"name": "G 9"
+},
+{
+"id": "5000902",
+"slug": "9th-avenue",
+"name": "9Th Avenue"
+},
+{
+"id": "5001004",
+"slug": "g-10",
+"name": "G 10"
+},
+{
+"id": "5001052",
+"slug": "islamabad-highway",
+"name": "Islamabad Highway"
+},
+{
+"id": "5000984",
+"slug": "f-10",
+"name": "F 10"
+},
+{
+"id": "5000985",
+"slug": "f-11",
+"name": "F 11"
+},
+{
+"id": "5000927",
+"slug": "bhara-kahu",
+"name": "Bhara Kahu"
+},
+{
+"id": "5001442",
+"slug": "wah-link-road",
+"name": "Wah Link Road"
+},
+{
+"id": "5001023",
+"slug": "gulberg",
+"name": "Gulberg"
+},
+{
+"id": "5001123",
+"slug": "pwd-housing-scheme",
+"name": "Pwd Housing Scheme"
+},
+{
+"id": "5000924",
+"slug": "b-17",
+"name": "B 17"
+},
+{
+"id": "5001031",
+"slug": "h-13",
+"name": "H 13"
+},
+{
+"id": "5001002",
+"slug": "g-8",
+"name": "G 8"
+},
+{
+"id": "5001009",
+"slug": "g-15",
+"name": "G 15"
+},
+{
+"id": "5001145",
+"slug": "soan-garden",
+"name": "Soan Garden"
+},
+{
+"id": "5000982",
+"slug": "f-8",
+"name": "F 8"
+},
+{
+"id": "5001649",
+"slug": "bahria-enclave",
+"name": "Bahria Enclave"
+},
+{
+"id": "5000981",
+"slug": "f-7",
+"name": "F 7"
+},
+{
+"id": "5001000",
+"slug": "g-6",
+"name": "G 6"
+},
+{
+"id": "5001036",
+"slug": "i-9",
+"name": "I 9"
+},
+{
+"id": "5001124",
+"slug": "pwd-road",
+"name": "Pwd Road"
+},
+{
+"id": "5000926",
+"slug": "bani-gala",
+"name": "Bani Gala"
+},
+{
+"id": "5001047",
+"slug": "ijp-road",
+"name": "Ijp Road"
+},
+{
+"id": "5001001",
+"slug": "g-7",
+"name": "G 7"
+},
+{
+"id": "5000980",
+"slug": "f-6",
+"name": "F 6"
+},
+{
+"id": "5001015",
+"slug": "golra-road",
+"name": "Golra Road"
+},
+{
+"id": "5000914",
+"slug": "ali-pur",
+"name": "Ali Pur"
+},
+{
+"id": "5001153",
+"slug": "tarnol",
+"name": "Tarnol"
+},
+{
+"id": "5001041",
+"slug": "i-14",
+"name": "I 14"
+},
+{
+"id": "5000951",
+"slug": "d-12",
+"name": "D 12"
+},
+{
+"id": "5001151",
+"slug": "taramrri",
+"name": "Taramrri"
+},
+{
+"id": "5001111",
+"slug": "others",
+"name": "Others"
+},
+{
+"id": "5001078",
+"slug": "lehtarar-road",
+"name": "Lehtarar Road"
+},
+{
+"id": "5000940",
+"slug": "chak-shahzad",
+"name": "Chak Shahzad"
+},
+{
+"id": "5001058",
+"slug": "jhangi-syedan",
+"name": "Jhangi Syedan"
+},
+{
+"id": "5001114",
+"slug": "pakistan-town",
+"name": "Pakistan Town"
+},
+{
+"id": "5000915",
+"slug": "alipur-farash",
+"name": "Alipur Farash"
+},
+{
+"id": "5001361",
+"slug": "model-town-humak",
+"name": "Model Town Humak"
+},
+{
+"id": "5001008",
+"slug": "g-14",
+"name": "G 14"
+},
+{
+"id": "5000930",
+"slug": "burma-town",
+"name": "Burma Town"
+},
+{
+"id": "5001083",
+"slug": "margalla-town",
+"name": "Margalla Town"
+},
+{
+"id": "5001006",
+"slug": "g-12",
+"name": "G 12"
+},
+{
+"id": "5001100",
+"slug": "naval-anchorage",
+"name": "Naval Anchorage"
+},
+{
+"id": "5001076",
+"slug": "kuri-road",
+"name": "Kuri Road"
+},
+{
+"id": "5000995",
+"slug": "fechs",
+"name": "Fechs"
+},
+{
+"id": "5000941",
+"slug": "chatha-bakhtawar",
+"name": "Chatha Bakhtawar"
+},
+{
+"id": "5001074",
+"slug": "korang-town",
+"name": "Korang Town"
+},
+{
+"id": "5001152",
+"slug": "tarlai",
+"name": "Tarlai"
+},
+{
+"id": "5001013",
+"slug": "garden-town",
+"name": "Garden Town"
+},
+{
+"id": "5001067",
+"slug": "kashmir-highway",
+"name": "Kashmir Highway"
+},
+{
+"id": "5000955",
+"slug": "d-17",
+"name": "D 17"
+},
+{
+"id": "5001073",
+"slug": "korang-road",
+"name": "Korang Road"
+},
+{
+"id": "5000993",
+"slug": "fateh-jang-road",
+"name": "Fateh Jang Road"
+},
+{
+"id": "5001071",
+"slug": "koral-chowk",
+"name": "Koral Chowk"
+},
+{
+"id": "5001060",
+"slug": "jinnah-avenue",
+"name": "Jinnah Avenue"
+},
+{
+"id": "5000938",
+"slug": "cbr-town",
+"name": "Cbr Town"
+},
+{
+"id": "5000991",
+"slug": "f-17",
+"name": "F 17"
+},
+{
+"id": "5000964",
+"slug": "e-8",
+"name": "E 8"
+},
+{
+"id": "5001117",
+"slug": "park-view-city",
+"name": "Park View City"
+},
+{
+"id": "5000937",
+"slug": "capital-enclave",
+"name": "Capital Enclave"
+},
+{
+"id": "5001072",
+"slug": "koral-town",
+"name": "Koral Town"
+},
+{
+"id": "5001163",
+"slug": "zero-point",
+"name": "Zero Point"
+},
+{
+"id": "1000000000002493",
+"slug": "capital-smart-city",
+"name": "Capital Smart City"
+},
+{
+"id": "5001038",
+"slug": "i-11",
+"name": "I 11"
+},
+{
+"id": "5000903",
+"slug": "abdullah-garden",
+"name": "Abdullah Garden"
+},
+{
+"id": "5001146",
+"slug": "sohan-valley",
+"name": "Sohan Valley"
+},
+{
+"id": "5001141",
+"slug": "shehzad-town",
+"name": "Shehzad Town"
+},
+{
+"id": "5001098",
+"slug": "national-police-foundation",
+"name": "National Police Foundation"
+},
+{
+"id": "5001157",
+"slug": "top-city-1",
+"name": "Top City 1"
+},
+{
+"id": "5001149",
+"slug": "swan-garden",
+"name": "Swan Garden"
+},
+{
+"id": "5001170",
+"slug": "air-force-housing-society",
+"name": "Air Force Housing Society"
+},
+{
+"id": "5001048",
+"slug": "iqbal-town",
+"name": "Iqbal Town"
+},
+{
+"id": "5001089",
+"slug": "motorway-chowk",
+"name": "Motorway Chowk"
+},
+{
+"id": "5000971",
+"slug": "e-16",
+"name": "E 16"
+},
+{
+"id": "5000999",
+"slug": "g-5",
+"name": "G 5"
+},
+{
+"id": "5001143",
+"slug": "sihala-valley",
+"name": "Sihala Valley"
+},
+{
+"id": "5000905",
+"slug": "aghosh",
+"name": "Aghosh"
+},
+{
+"id": "5001010",
+"slug": "g-16",
+"name": "G 16"
+},
+{
+"id": "5000961",
+"slug": "diplomatic-enclave",
+"name": "Diplomatic Enclave"
+},
+{
+"id": "5000909",
+"slug": "airport-enclave",
+"name": "Airport Enclave"
+},
+{
+"id": "5001129",
+"slug": "rawal-town",
+"name": "Rawal Town"
+},
+{
+"id": "5000944",
+"slug": "city-garden",
+"name": "City Garden"
+},
+{
+"id": "5001088",
+"slug": "mira-abadi",
+"name": "Mira Abadi"
+},
+{
+"id": "5001105",
+"slug": "new-shakrial",
+"name": "New Shakrial"
+},
+{
+"id": "5001057",
+"slug": "jeddah-town",
+"name": "Jeddah Town"
+},
+{
+"id": "5001080",
+"slug": "madina-town",
+"name": "Madina Town"
+},
+{
+"id": "5000919",
+"slug": "arsalan-town",
+"name": "Arsalan Town"
+},
+{
+"id": "5001103",
+"slug": "nazim-ud-din-road",
+"name": "Nazim Ud Din Road"
+},
+{
+"id": "5001086",
+"slug": "meherban-colony",
+"name": "Meherban Colony"
+},
+{
+"id": "2003005",
+"slug": "khyber-pakhtunkhwa",
+"name": "Khyber Pakhtunkhwa"
+},
+{
+"id": "4060643",
+"slug": "peshawar",
+"name": "Peshawar"
+},
+{
+"id": "4060640",
+"slug": "abbottabad",
+"name": "Abbottabad"
+},
+{
+"id": "4060623",
+"slug": "mardan",
+"name": "Mardan"
+},
+{
+"id": "4060631",
+"slug": "haripur",
+"name": "Haripur"
+},
+{
+"id": "4060645",
+"slug": "swabi",
+"name": "Swabi"
+},
+{
+"id": "4060642",
+"slug": "nowshera",
+"name": "Nowshera"
+},
+{
+"id": "4060624",
+"slug": "mansehra",
+"name": "Mansehra"
+},
+{
+"id": "4060629",
+"slug": "kohat",
+"name": "Kohat"
+},
+{
+"id": "4060636",
+"slug": "charsadda",
+"name": "Charsadda"
+},
+{
+"id": "4060633",
+"slug": "dera-ismail-khan",
+"name": "Dera Ismail Khan"
+},
+{
+"id": "4060641",
+"slug": "mingaora",
+"name": "Mingaora"
+},
+{
+"id": "4060607",
+"slug": "jamrud",
+"name": "Jamrud"
+},
+{
+"id": "4060625",
+"slug": "malakand",
+"name": "Malakand"
+},
+{
+"id": "4060646",
+"slug": "swat",
+"name": "Swat"
+},
+{
+"id": "4060639",
+"slug": "bannu",
+"name": "Bannu"
+},
+{
+"id": "4060630",
+"slug": "karak",
+"name": "Karak"
+},
+{
+"id": "4060626",
+"slug": "lower-dir",
+"name": "Lower Dir"
+},
+{
+"id": "4060632",
+"slug": "hangu",
+"name": "Hangu"
+},
+{
+"id": "4060637",
+"slug": "buner",
+"name": "Buner"
+},
+{
+"id": "4060638",
+"slug": "batagram",
+"name": "Batagram"
+},
+{
+"id": "4060635",
+"slug": "chitral",
+"name": "Chitral"
+},
+{
+"id": "4060634",
+"slug": "darra-adam-khel",
+"name": "Darra Adam Khel"
+},
+{
+"id": "4060644",
+"slug": "shangla",
+"name": "Shangla"
+},
+{
+"id": "4060647",
+"slug": "tank",
+"name": "Tank"
+},
+{
+"id": "4060648",
+"slug": "upper-dir",
+"name": "Upper Dir"
+},
+{
+"id": "4060612",
+"slug": "parachinar",
+"name": "Parachinar"
+},
+{
+"id": "2003001",
+"slug": "balochistan",
+"name": "Balochistan"
+},
+{
+"id": "4060602",
+"slug": "quetta",
+"name": "Quetta"
+},
+{
+"id": "4060597",
+"slug": "gwadar",
+"name": "Gwadar"
+},
+{
+"id": "4060603",
+"slug": "jiwani",
+"name": "Jiwani"
+},
+{
+"id": "4060598",
+"slug": "khuzdar",
+"name": "Khuzdar"
+},
+{
+"id": "4065552",
+"slug": "loralai",
+"name": "Loralai"
+},
+{
+"id": "4065562",
+"slug": "zhob",
+"name": "Zhob"
+},
+{
+"id": "4060601",
+"slug": "pasni",
+"name": "Pasni"
+},
+{
+"id": "4060599",
+"slug": "lasbela",
+"name": "Lasbela"
+},
+{
+"id": "4060604",
+"slug": "kalat",
+"name": "Kalat"
+},
+{
+"id": "2003000",
+"slug": "azad-kashmir",
+"name": "Azad Kashmir"
+},
+{
+"id": "4060595",
+"slug": "mirpur",
+"name": "Mirpur"
+},
+{
+"id": "4060593",
+"slug": "muzaffarabad",
+"name": "Muzaffarabad"
+},
+{
+"id": "4060596",
+"slug": "bhimber",
+"name": "Bhimber"
+},
+{
+"id": "4065560",
+"slug": "kotli",
+"name": "Kotli"
+},
+{
+"id": "4065561",
+"slug": "rawalakot",
+"name": "Rawalakot"
+},
+{
+"id": "4060594",
+"slug": "bagh",
+"name": "Bagh"
+},
+{
+"id": "4065553",
+"slug": "pallandri",
+"name": "Pallandri"
+},
+{
+"id": "4065559",
+"slug": "hajira",
+"name": "Hajira"
+},
+{
+"id": "2003004",
+"slug": "northern-areas",
+"name": "Northern Areas"
+},
+{
+"id": "4060618",
+"slug": "gilgit",
+"name": "Gilgit"
+},
+{
+"id": "4060616",
+"slug": "skardu",
+"name": "Skardu"
+}
+]
