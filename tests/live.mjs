@@ -35,6 +35,10 @@ try {
   console.log('  Layyah total/notes:', s.totalOnOlx, s.nextPage, s.notes);
   const hi = await call('search_ads', { query: 'iphone', location: 'Islamabad', category: 'mobile phones', sort: 'price_high', postedWithinDays: 7, attributes: { pta_approved: 'yes' }, pagesToRead: 2, limit: 100 });
   check('two pages, recent, PTA approved', hi.ads?.length > 0 && hi.ads.every(x => x.attributes.pta_approved === 'yes' && Date.now() - Date.parse(x.postedOrRefreshedAt) < 7 * 864e5), hi.error ?? `${hi.returned} ads, pages ${hi.pagesRead}`);
+  const c = await call('search_ads', { query: 'ps5', location: 'Pindi', condition: 'used', limit: 100 });
+  check('used only, without a category', c.ads?.length > 0 && c.ads.every(x => x.condition === 'used' && x.city === 'Rawalpindi'), c.error ?? `${c.returned} ads`);
+  const k = await call('search_ads', { location: 'DHA Karachi', category: 'Flats for rent', limit: 100 });
+  check('area in a named city', k.ads?.length > 0 && k.ads.every(x => x.city === 'Karachi' && x.location.includes('DHA')), k.error ?? `${k.returned} ads`);
   const u = await call('search_ads', { query: 'موبائل' });
   check('Urdu script explained', /Roman Urdu/.test(u.error ?? ''));
   const z = await call('search_ads', { query: 'zzqxjkwvbn' });

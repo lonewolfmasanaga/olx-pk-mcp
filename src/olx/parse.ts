@@ -63,6 +63,11 @@ export interface AdDetails extends AdSummary {
 const iso = (seconds?: number): string | null =>
   seconds ? new Date(seconds * 1000).toISOString() : null;
 
+/** Pakistani mobile numbers, however spaced, including the letter O typed for a zero. */
+const PHONE = /(?<![a-z0-9])(?:(?:\+|00)?92|[0o])[\s._-]*3(?:[\s._-]*[0-9o]){9}(?![0-9])/gi;
+/** OLX masks numbers in ad text but not in titles or links, so do it everywhere, with its own wording. */
+const maskPhones = (text: string): string => text.replace(PHONE, '[redacted phone number]');
+
 const HIDDEN = new Set(['price', 'price_type', 'video', 'panorama', 'seller_verified']);
 
 export function parseSummary(ad: RawAd): AdSummary | null {
@@ -77,7 +82,7 @@ export function parseSummary(ad: RawAd): AdSummary | null {
 
   return {
     id: ad.externalID,
-    title: ad.title,
+    title: maskPhones(ad.title),
     price,
     priceText: price ? `Rs ${price.toLocaleString('en-US')}` : 'No price given',
     featured: ad.product === 'featured' || Boolean(ad.activeProducts?.['featured_ad']),
@@ -88,12 +93,12 @@ export function parseSummary(ad: RawAd): AdSummary | null {
     locationCode: places.at(-1)?.slug ?? null,
     category: (ad.category ?? []).map(c => c.name).join(' > '),
     postedOrRefreshedAt: iso(ad.timestamp),
-    seller: ad.contactInfo?.name ?? null,
+    seller: ad.contactInfo?.name ? maskPhones(ad.contactInfo.name) : null,
     sellerVerified: Boolean(ad.isSellerVerified),
     photoCount: ad.photoCount ?? ad.photos?.length ?? 0,
     coverImage: cover ? photoUrl(cover, '400x300') : null,
     attributes: Object.fromEntries(Object.entries(extra).filter(([k]) => !HIDDEN.has(k))),
-    url: adUrl(ad.externalID, ad.slug),
+    url: adUrl(ad.externalID, ad.slug && maskPhones(ad.slug) === ad.slug ? ad.slug : undefined),
     locationIds: places.flatMap(p => (p.externalID ? [p.externalID] : [])),
   };
 }
@@ -106,7 +111,7 @@ export function parseDetails(ad: RawAd): AdDetails | null {
     ...summary,
     // `description` is the text the site shows, with phone numbers masked.
     // `rawDescription` holds the unmasked text and is deliberately not used.
-    description: ad.description ?? '',
+    description: maskPhones(ad.description ?? ''),
     images: [...(ad.photos ?? [])]
       .sort((a, b) => (a.orderIndex ?? 0) - (b.orderIndex ?? 0))
       .flatMap(p => (p.id ? [photoUrl(p.id)] : [])),
@@ -123,6 +128,8 @@ export function parseDetails(ad: RawAd): AdDetails | null {
 export interface LocalFilters {
   /** Keep only ads inside this location. OLX pads thin results with nearby cities. */
   insideLocationId?: string | undefined;
+  /** OLX ignores its own condition filter unless a category is chosen. */
+  condition?: string | undefined;
   featured?: 'any' | 'only' | 'exclude' | undefined;
   withPhotosOnly?: boolean | undefined;
   verifiedSellerOnly?: boolean | undefined;
@@ -134,6 +141,7 @@ export interface LocalFilters {
 /** Filters OLX has no usable URL for, applied to the ads on the pages already read. */
 export function matchesLocal(ad: AdSummary, f: LocalFilters, now = Date.now()): boolean {
   if (f.insideLocationId && !ad.locationIds?.includes(f.insideLocationId)) return false;
+  if (f.condition && ad.condition !== f.condition) return false;
   if (f.featured === 'only' && !ad.featured) return false;
   if (f.featured === 'exclude' && ad.featured) return false;
   if (f.withPhotosOnly && ad.photoCount === 0) return false;

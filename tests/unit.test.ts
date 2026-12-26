@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from 'vitest';
 import { matchesLocal, parseDetails, parseSummary, type RawAd } from '../src/olx/parse.js';
-import { findPlaces, resolvePlace } from '../src/olx/places.js';
+import { findPlaces, LOCATIONS, resolvePlace } from '../src/olx/places.js';
 import { buildSearchUrl, parseAdId } from '../src/olx/urls.js';
 import { createTools } from '../src/tools/tools.js';
 import { portableSchema } from '../src/core/server.js';
@@ -45,6 +45,7 @@ describe('urls', () => {
   it('handles one-sided prices, accents, Urdu script and empty searches', () => {
     expect(buildSearchUrl({ query: 'car', minPrice: 5 })).toContain('filter=price_min_5');
     expect(buildSearchUrl({ query: 'car', maxPrice: 5 })).toContain('filter=price_max_5');
+    expect(buildSearchUrl({ query: 'civic', location: 'Pakistan', category: 'Car' })).toBe('https://www.olx.com.pk/cars_c84/q-civic');
     expect(buildSearchUrl({ query: 'Café Table' })).toContain('/items/q-cafe-table');
     expect(() => buildSearchUrl({ query: 'موبائل' })).toThrow(/Roman Urdu/);
     expect(() => buildSearchUrl({ query: '!!!' })).toThrow(/at least one/);
@@ -64,8 +65,30 @@ describe('places', () => {
     expect(resolvePlace('location', 'some-area_g999').id).toBe('999');
   });
   it('refuses to guess', () => {
-    expect(() => resolvePlace('location', 'Bahria Town')).toThrow(/bahria-town_g\d+, bahria-town_g\d+/);
+    expect(() => resolvePlace('location', 'Bahria Town')).toThrow(/bahria-town_g\d+ \(Bahria Town, (Lahore|Islamabad)\)/);
     expect(() => resolvePlace('location', 'Atlantis')).toThrow(/Unknown location/);
+  });
+  it('understands everyday names', () => {
+    const code = (kind: 'location' | 'category', text: string) => { const p = resolvePlace(kind, text); return `${p.slug} ${p.in ?? ''}`.trim(); };
+    for (const [text, want] of Object.entries({
+      Pindi: 'rawalpindi', KPK: 'khyber-pakhtunkhwa', khi: 'karachi', Pakistan: 'pakistan', 'DHA Lahore': 'dha-defence Lahore',
+      'DHA Phase 6, Karachi': 'dha-phase-6 Karachi', 'Lahore Cantt': 'cantt Lahore', 'Saddar Pindi': 'saddar Rawalpindi',
+      'Bahria Town Karachi': 'bahria-town-karachi Karachi', 'Gulshan-e-Iqbal': 'gulshan-e-iqbal-town Karachi',
+    })) expect(code('location', text), text).toBe(want);
+    for (const [text, want] of Object.entries({
+      Car: 'cars', Laptop: 'laptops', phones: 'mobile-phones', AC: 'air-conditioners', TV: 'televisions',
+      'Flats for rent': 'apartments-flats Property for Rent', 'house for sale': 'houses Property for Sale',
+    })) expect(code('category', text), text).toMatch(new RegExp(`^${want}`));
+  });
+  it('says which city each choice is in', () => {
+    expect(() => resolvePlace('location', 'DHA Phase 6')).toThrow(/DHA Phase 6, Lahore.*DHA Phase 6, Karachi/);
+    expect(() => resolvePlace('category', 'Houses')).toThrow(/Property for Rent/);
+    expect(() => resolvePlace('location', 'Atlantis Lahore')).toThrow(/Unknown location/);
+  });
+  it('has one entry per ID, each area in a known city', () => {
+    const cities = new Set(LOCATIONS.filter(l => !l.in).map(l => l.name));
+    expect(new Set(LOCATIONS.map(l => l.id)).size).toBe(LOCATIONS.length);
+    expect(LOCATIONS.filter(l => l.in && !cities.has(l.in))).toEqual([]);
   });
   it('finds partial names', () => {
     expect(findPlaces('category', 'mobile phones')[0]!.id).toBe('1453');
@@ -90,6 +113,20 @@ describe('parsing', () => {
     expect(ad.images.map(i => i.match(/(\d+)-800/)![1])).toEqual(['11', '12']);
     expect(ad.featuredUntil).toBe(new Date(1800867662000).toISOString());
     expect(JSON.stringify(ad)).not.toContain('0300');
+  });
+  it('masks phone numbers in titles, links, sellers and text', () => {
+    for (const phone of ['03000000000', '0300-0000000', '+92 300 0000000', '923000000000', '03 00 000 00 00', 'O3OO OOOOOOO']) {
+      const ad = parseDetails(raw({
+        title: `AC for sale ${phone}`, slug: `ac-for-sale-${phone.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`,
+        description: `Call ${phone}.`, contactInfo: { name: `Ali ${phone}` },
+      }))!;
+      expect(ad, phone).toMatchObject({
+        title: 'AC for sale [redacted phone number]', description: 'Call [redacted phone number].',
+        seller: 'Ali [redacted phone number]', url: 'https://www.olx.com.pk/item/ad-iid-1100000001',
+      });
+    }
+    const plain = 'Civic 2003 1300000 km, Rs 30000000, IMEI 352099001761481, model 0312';
+    expect(parseSummary(raw({ title: plain }))).toMatchObject({ title: plain, url: expect.stringContaining('test-phone') });
   });
   it('applies local filters', () => {
     const ad = parseSummary(raw())!;
@@ -141,6 +178,16 @@ describe('tools', () => {
     expect(strict.data.ads[0]).not.toHaveProperty('locationIds');
     const wide: any = await tools['search_ads']!.execute({ location: 'Lahore', includeNearby: true });
     expect(wide.data.returned).toBe(2);
+  });
+  it('enforces condition itself, and explains when no category is given', async () => {
+    const { client, tools } = setup();
+    const of = (id: string, new_used: string) => parseSummary(raw({ externalID: id, extraFields: { price: 5, new_used } }))!;
+    client.search.mockImplementation(async () => ({ ads: [of('1', 'new'), of('2', 'used')], total: 2, pages: 1 }));
+    const r: any = await tools['search_ads']!.execute({ query: 'ps5', condition: 'used' });
+    expect(r.data.ads.map((a: any) => a.id)).toEqual(['2']);
+    expect(r.data.notes.join()).toMatch(/Add a category/);
+    const c: any = await tools['search_ads']!.execute({ query: 'ps5', condition: 'used', category: 'Gaming Consoles' });
+    expect(c.data.notes?.join() ?? '').not.toMatch(/Add a category/);
   });
   it('rejects empty searches and reversed prices', async () => {
     const { tools } = setup();

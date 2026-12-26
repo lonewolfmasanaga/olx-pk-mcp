@@ -12,12 +12,12 @@ const adRef = z.string().describe('Ad ID (e.g. "1122911618") or olx.com.pk ad li
 const SearchArgs = z
   .object({
     query: z.string().max(100).optional().describe('Search words in English or Roman Urdu, e.g. "iphone 13 pro"'),
-    location: z.string().optional().describe('City, province or area: "Lahore", or a code from find_locations / locationCode'),
+    location: z.string().optional().describe('City, province or area: "Lahore", "DHA Karachi", or a code from find_locations / locationCode'),
     includeNearby: z.boolean().default(false).describe('Also keep ads OLX adds from nearby cities when the location has few'),
     category: z.string().optional().describe('Category name or code from find_categories, e.g. "Mobile Phones"'),
     minPrice: z.number().int().min(0).optional().describe('Lowest price in rupees (1 lac = 100000)'),
     maxPrice: z.number().int().min(1).optional().describe('Highest price in rupees'),
-    condition: z.enum(CONDITIONS).optional(),
+    condition: z.enum(CONDITIONS).optional().describe('Works best with a category: without one, OLX does not filter by condition itself'),
     sort: z.enum(['relevance', 'newest', 'price_low', 'price_high']).default('relevance'),
     featured: z.enum(['any', 'only', 'exclude']).default('any').describe('Featured ads are paid promotions'),
     withPhotosOnly: z.boolean().default(false),
@@ -90,6 +90,11 @@ export class SearchAdsTool extends BaseTool<z.infer<typeof SearchArgs>, unknown>
       list.sort((a, b) => (b.postedOrRefreshedAt ?? '').localeCompare(a.postedOrRefreshedAt ?? ''));
     }
     if (nearby) notes.push(`${nearby} ads from outside ${args.location} were left out. Set includeNearby to keep them.`);
+    if (args.condition && !args.category) {
+      notes.push(
+        'OLX filters condition only within a category, so it was checked here on the pages read and totalOnOlx ignores it. Add a category for more matches.'
+      );
+    }
     if (list.length < read - nearby) {
       notes.push(
         `${read - nearby - list.length} of the ${read} ads read were left out (duplicates or your filters). ` +
@@ -190,7 +195,7 @@ class FindTool extends BaseTool<z.infer<typeof FindArgs>, unknown> {
   }
 
   protected async executeImpl(args: z.infer<typeof FindArgs>): Promise<unknown> {
-    return findPlaces(this.kind, args.text).map(p => ({ name: p.name, code: placePath(p, this.kind) }));
+    return findPlaces(this.kind, args.text).map(p => ({ name: p.name, ...(p.in ? { in: p.in } : {}), code: placePath(p, this.kind) }));
   }
 }
 

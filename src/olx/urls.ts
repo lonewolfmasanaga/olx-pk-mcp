@@ -2,6 +2,8 @@ import { placePath, resolvePlace, slugify } from './places.js';
 
 export const BASE_URL = 'https://www.olx.com.pk';
 
+const PAKISTAN_ID = '1000001';
+
 export const CONDITIONS = ['new', 'used', 'open-box', 'refurbished', 'for-parts-or-not-working'] as const;
 export const SORTS = { relevance: '', newest: 'desc-creation', price_low: 'asc-price', price_high: 'desc-price' } as const;
 
@@ -17,7 +19,9 @@ export interface UrlFilters {
 
 export function buildSearchUrl(f: UrlFilters, page = 1): string {
   const parts: string[] = [];
-  if (f.location) parts.push(placePath(resolvePlace('location', f.location), 'location'));
+  const place = f.location ? resolvePlace('location', f.location) : undefined;
+  // OLX has no page for the whole country: it is what you get with no location.
+  if (place && place.id !== PAKISTAN_ID) parts.push(placePath(place, 'location'));
   if (f.category) parts.push(placePath(resolvePlace('category', f.category), 'category'));
   const query = f.query ? slugify(f.query) : '';
   // Verified on the site: Urdu script gives "not found" even from OLX's own search box.

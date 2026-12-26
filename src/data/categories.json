@@ -1,2927 +1,585 @@
-[
-{
-"id": "1619",
-"slug": "ac-coolers",
-"name": "Ac Coolers"
-},
-{
-"id": "708258",
-"slug": "ac-cooler-accessories",
-"name": "Ac Cooler Accessories"
-},
-{
-"id": "707029",
-"slug": "ac-services",
-"name": "Ac Services"
-},
-{
-"id": "1457",
-"slug": "accessories",
-"name": "Accessories"
-},
-{
-"id": "506",
-"slug": "accessories",
-"name": "Accessories"
-},
-{
-"id": "1435",
-"slug": "advertising-pr",
-"name": "Advertising Pr"
-},
-{
-"id": "1441",
-"slug": "accounting-finance",
-"name": "Accounting Finance"
-},
-{
-"id": "2001",
-"slug": "agriculture",
-"name": "Agriculture"
-},
-{
-"id": "708351",
-"slug": "air-compressors",
-"name": "Air Compressors"
-},
-{
-"id": "708394",
-"slug": "air-compressors",
-"name": "Air Compressors"
-},
-{
-"id": "708256",
-"slug": "air-conditioners",
-"name": "Air Conditioners"
-},
-{
-"id": "707039",
-"slug": "air-filters",
-"name": "Air Filters"
-},
-{
-"id": "708257",
-"slug": "air-coolers",
-"name": "Air Coolers"
-},
-{
-"id": "708289",
-"slug": "air-fryers",
-"name": "Air Fryers"
-},
-{
-"id": "708264",
-"slug": "air-purifiers-humidifiers",
-"name": "Air Purifiers Humidifiers"
-},
-{
-"id": "708243",
-"slug": "amplifiers",
-"name": "Amplifiers"
-},
-{
-"id": "103",
-"slug": "animals",
-"name": "Animals"
-},
-{
-"id": "708236",
-"slug": "android-boxes",
-"name": "Android Boxes"
-},
-{
-"id": "1725",
-"slug": "apartments-flats",
-"name": "Apartments Flats"
-},
-{
-"id": "1723",
-"slug": "apartments-flats",
-"name": "Apartments Flats"
-},
-{
-"id": "707001",
-"slug": "architecture-interior-design",
-"name": "Architecture Interior Design"
-},
-{
-"id": "708106",
-"slug": "aquariums",
-"name": "Aquariums"
-},
-{
-"id": "707160",
-"slug": "artificial-flowers-plants",
-"name": "Artificial Flowers Plants"
-},
-{
-"id": "707131",
-"slug": "artificial-grass",
-"name": "Artificial Grass"
-},
-{
-"id": "696901",
-"slug": "architecture-and-interior-design",
-"name": "Architecture And Interior Design"
-},
-{
-"id": "1953",
-"slug": "atv-quads",
-"name": "Atv Quads"
-},
-{
-"id": "708246",
-"slug": "audio-interface",
-"name": "Audio Interface"
-},
-{
-"id": "708248",
-"slug": "audio-mixers",
-"name": "Audio Mixers"
-},
-{
-"id": "708323",
-"slug": "auto-part-shops",
-"name": "Auto Part Shops"
-},
-{
-"id": "707093",
-"slug": "baby-bouncers",
-"name": "Baby Bouncers"
-},
-{
-"id": "707094",
-"slug": "baby-carriers",
-"name": "Baby Carriers"
-},
-{
-"id": "707086",
-"slug": "baby-gear",
-"name": "Baby Gear"
-},
-{
-"id": "707095",
-"slug": "baby-cots",
-"name": "Baby Cots"
-},
-{
-"id": "707096",
-"slug": "baby-swings",
-"name": "Baby Swings"
-},
-{
-"id": "707011",
-"slug": "babysitters",
-"name": "Babysitters"
-},
-{
-"id": "708222",
-"slug": "bags-cases",
-"name": "Bags Cases"
-},
-{
-"id": "707106",
-"slug": "basins",
-"name": "Basins"
-},
-{
-"id": "708325",
-"slug": "baking-equipments",
-"name": "Baking Equipments"
-},
-{
-"id": "707087",
-"slug": "bath-and-diapers",
-"name": "Bath And Diapers"
-},
-{
-"id": "706500",
-"slug": "bags",
-"name": "Bags"
-},
-{
-"id": "707109",
-"slug": "bath-tubs",
-"name": "Bath Tubs"
-},
-{
-"id": "707107",
-"slug": "bath-cabinets",
-"name": "Bath Cabinets"
-},
-{
-"id": "707108",
-"slug": "bath-towels",
-"name": "Bath Towels"
-},
-{
-"id": "707105",
-"slug": "bathroom-accessories",
-"name": "Bathroom Accessories"
-},
-{
-"id": "707122",
-"slug": "bean-bags",
-"name": "Bean Bags"
-},
-{
-"id": "708277",
-"slug": "batteries",
-"name": "Batteries"
-},
-{
-"id": "708312",
-"slug": "beauty-salons",
-"name": "Beauty Salons"
-},
-{
-"id": "707041",
-"slug": "bearings",
-"name": "Bearings"
-},
-{
-"id": "707127",
-"slug": "bed-sheets",
-"name": "Bed Sheets"
-},
-{
-"id": "707123",
-"slug": "beds",
-"name": "Beds"
-},
-{
-"id": "1591",
-"slug": "beds-wardrobes",
-"name": "Beds Wardrobes"
-},
-{
-"id": "707018",
-"slug": "beauty-spa",
-"name": "Beauty Spa"
-},
-{
-"id": "707063",
-"slug": "bicycle-air-pumps",
-"name": "Bicycle Air Pumps"
-},
-{
-"id": "706003",
-"slug": "belts",
-"name": "Belts"
-},
-{
-"id": "1415",
-"slug": "bicycles",
-"name": "Bicycles"
-},
-{
-"id": "707132",
-"slug": "benches",
-"name": "Benches"
-},
-{
-"id": "707065",
-"slug": "bike-covers",
-"name": "Bike Covers"
-},
-{
-"id": "707070",
-"slug": "bike-locks",
-"name": "Bike Locks"
-},
-{
-"id": "707066",
-"slug": "bike-gloves",
-"name": "Bike Gloves"
-},
-{
-"id": "707062",
-"slug": "bikes-accessories",
-"name": "Bikes Accessories"
-},
-{
-"id": "707069",
-"slug": "bike-jackets",
-"name": "Bike Jackets"
-},
-{
-"id": "707033",
-"slug": "bikes-electric-bikes",
-"name": "Bikes Electric Bikes"
-},
-{
-"id": "707034",
-"slug": "bikes-sports-heavy-bikes",
-"name": "Bikes Sports Heavy Bikes"
-},
-{
-"id": "707036",
-"slug": "bikes-cruisers",
-"name": "Bikes Cruisers"
-},
-{
-"id": "707035",
-"slug": "bikes-cafe-racers",
-"name": "Bikes Cafe Racers"
-},
-{
-"id": "707038",
-"slug": "bikes-others",
-"name": "Bikes Others"
-},
-{
-"id": "1898",
-"slug": "bikes",
-"name": "Bikes"
-},
-{
-"id": "707037",
-"slug": "bikes-trail",
-"name": "Bikes Trail"
-},
-{
-"id": "708218",
-"slug": "binoculars",
-"name": "Binoculars"
-},
-{
-"id": "708111",
-"slug": "birds-accessories",
-"name": "Birds Accessories"
-},
-{
-"id": "707032",
-"slug": "bikes-standard",
-"name": "Bikes Standard"
-},
-{
-"id": "708110",
-"slug": "birds-food",
-"name": "Birds Food"
-},
-{
-"id": "137",
-"slug": "birds",
-"name": "Birds"
-},
-{
-"id": "707128",
-"slug": "blankets-comforters",
-"name": "Blankets Comforters"
-},
-{
-"id": "708288",
-"slug": "blenders",
-"name": "Blenders"
-},
-{
-"id": "707152",
-"slug": "blinds",
-"name": "Blinds"
-},
-{
-"id": "708370",
-"slug": "blood-pressure-monitors",
-"name": "Blood Pressure Monitors"
-},
-{
-"id": "707076",
-"slug": "bmx-bikes",
-"name": "Bmx Bikes"
-},
-{
-"id": "767",
-"slug": "books-sports-hobbies",
-"name": "Books Sports Hobbies"
-},
-{
-"id": "453",
-"slug": "books-magazines",
-"name": "Books Magazines"
-},
-{
-"id": "1950",
-"slug": "boats",
-"name": "Boats"
-},
-{
-"id": "707050",
-"slug": "brakes",
-"name": "Brakes"
-},
-{
-"id": "707080",
-"slug": "books",
-"name": "Books"
-},
-{
-"id": "708380",
-"slug": "breast-pumps",
-"name": "Breast Pumps"
-},
-{
-"id": "706502",
-"slug": "bridals",
-"name": "Bridals"
-},
-{
-"id": "708108",
-"slug": "brooders",
-"name": "Brooders"
-},
-{
-"id": "706008",
-"slug": "brushes",
-"name": "Brushes"
-},
-{
-"id": "708094",
-"slug": "buffalos",
-"name": "Buffalos"
-},
-{
-"id": "708350",
-"slug": "bulldozers",
-"name": "Bulldozers"
-},
-{
-"id": "708095",
-"slug": "bulls",
-"name": "Bulls"
-},
-{
-"id": "85",
-"slug": "buses-vans-trucks",
-"name": "Buses Vans Trucks"
-},
-{
-"id": "1981",
-"slug": "business-industrial-agriculture",
-"name": "Business Industrial Agriculture"
-},
-{
-"id": "1997",
-"slug": "business-for-sale",
-"name": "Business For Sale"
-},
-{
-"id": "707084",
-"slug": "calculators",
-"name": "Calculators"
-},
-{
-"id": "708096",
-"slug": "camels",
-"name": "Camels"
-},
-{
-"id": "707002",
-"slug": "camera-installation",
-"name": "Camera Installation"
-},
-{
-"id": "708224",
-"slug": "camera-batteries",
-"name": "Camera Batteries"
-},
-{
-"id": "727",
-"slug": "cameras-accessories",
-"name": "Cameras Accessories"
-},
-{
-"id": "708220",
-"slug": "camera-lenses",
-"name": "Camera Lenses"
-},
-{
-"id": "706000",
-"slug": "caps",
-"name": "Caps"
-},
-{
-"id": "708254",
-"slug": "car-audiovideo",
-"name": "Car Audiovideo"
-},
-{
-"id": "2036",
-"slug": "car-rental",
-"name": "Car Rental"
-},
-{
-"id": "707161",
-"slug": "candles",
-"name": "Candles"
-},
-{
-"id": "707097",
-"slug": "car-seats",
-"name": "Car Seats"
-},
-{
-"id": "707003",
-"slug": "car-services",
-"name": "Car Services"
-},
-{
-"id": "707024",
-"slug": "carpenters",
-"name": "Carpenters"
-},
-{
-"id": "707040",
-"slug": "carburetors",
-"name": "Carburetors"
-},
-{
-"id": "707148",
-"slug": "carpets",
-"name": "Carpets"
-},
-{
-"id": "707017",
-"slug": "carpool",
-"name": "Carpool"
-},
-{
-"id": "2027",
-"slug": "cars-accessories",
-"name": "Cars Accessories"
-},
-{
-"id": "86",
-"slug": "cars-on-installments",
-"name": "Cars On Installments"
-},
-{
-"id": "708102",
-"slug": "cat-accessories",
-"name": "Cat Accessories"
-},
-{
-"id": "84",
-"slug": "cars",
-"name": "Cars"
-},
-{
-"id": "708252",
-"slug": "cassette-players-recorders",
-"name": "Cassette Players Recorders"
-},
-{
-"id": "2047",
-"slug": "catering-restaurant",
-"name": "Catering Restaurant"
-},
-{
-"id": "708101",
-"slug": "cat-food",
-"name": "Cat Food"
-},
-{
-"id": "707049",
-"slug": "chain-covers-and-sprockets",
-"name": "Chain Covers And Sprockets"
-},
-{
-"id": "138",
-"slug": "cats",
-"name": "Cats"
-},
-{
-"id": "708216",
-"slug": "cctv-cameras",
-"name": "Cctv Cameras"
-},
-{
-"id": "708250",
-"slug": "cddvd-players",
-"name": "Cddvd Players"
-},
-{
-"id": "707120",
-"slug": "chairs",
-"name": "Chairs"
-},
-{
-"id": "707162",
-"slug": "chandeliers",
-"name": "Chandeliers"
-},
-{
-"id": "1462",
-"slug": "chargers",
-"name": "Chargers"
-},
-{
-"id": "1460",
-"slug": "charging-cables",
-"name": "Charging Cables"
-},
-{
-"id": "708290",
-"slug": "choppers",
-"name": "Choppers"
-},
-{
-"id": "708331",
-"slug": "chillers",
-"name": "Chillers"
-},
-{
-"id": "708319",
-"slug": "clinics",
-"name": "Clinics"
-},
-{
-"id": "642",
-"slug": "clothes",
-"name": "Clothes"
-},
-{
-"id": "52",
-"slug": "clerical-administration",
-"name": "Clerical Administration"
-},
-{
-"id": "708298",
-"slug": "coffee-tea-machines",
-"name": "Coffee Tea Machines"
-},
-{
-"id": "707047",
-"slug": "clutches",
-"name": "Clutches"
-},
-{
-"id": "708381",
-"slug": "commode-chairs",
-"name": "Commode Chairs"
-},
-{
-"id": "708348",
-"slug": "compactors",
-"name": "Compactors"
-},
-{
-"id": "708205",
-"slug": "computer-components",
-"name": "Computer Components"
-},
-{
-"id": "708204",
-"slug": "computer-laptop-accessories",
-"name": "Computer Laptop Accessories"
-},
-{
-"id": "443",
-"slug": "computers-accessories",
-"name": "Computers Accessories"
-},
-{
-"id": "708341",
-"slug": "concrete-mixers",
-"name": "Concrete Mixers"
-},
-{
-"id": "708347",
-"slug": "concrete-cutters",
-"name": "Concrete Cutters"
-},
-{
-"id": "708338",
-"slug": "concrete-grinders",
-"name": "Concrete Grinders"
-},
-{
-"id": "708344",
-"slug": "construction-lifters",
-"name": "Construction Lifters"
-},
-{
-"id": "1989",
-"slug": "construction-heavy-machinery",
-"name": "Construction Heavy Machinery"
-},
-{
-"id": "707005",
-"slug": "consultancy-services",
-"name": "Consultancy Services"
-},
-{
-"id": "708337",
-"slug": "construction-material",
-"name": "Construction Material"
-},
-{
-"id": "707004",
-"slug": "construction-services",
-"name": "Construction Services"
-},
-{
-"id": "708213",
-"slug": "controllers",
-"name": "Controllers"
-},
-{
-"id": "696902",
-"slug": "content-writing",
-"name": "Content Writing"
-},
-{
-"id": "1461",
-"slug": "converters",
-"name": "Converters"
-},
-{
-"id": "708296",
-"slug": "cookers",
-"name": "Cookers"
-},
-{
-"id": "707012",
-"slug": "cooks",
-"name": "Cooks"
-},
-{
-"id": "708317",
-"slug": "cosmetic-jewellery-shops",
-"name": "Cosmetic Jewellery Shops"
-},
-{
-"id": "708097",
-"slug": "cows",
-"name": "Cows"
-},
-{
-"id": "708343",
-"slug": "cranes",
-"name": "Cranes"
-},
-{
-"id": "708334",
-"slug": "crockery-cutlery",
-"name": "Crockery Cutlery"
-},
-{
-"id": "1471",
-"slug": "covers-cases",
-"name": "Covers Cases"
-},
-{
-"id": "706006",
-"slug": "cufflinks",
-"name": "Cufflinks"
-},
-{
-"id": "708357",
-"slug": "crops",
-"name": "Crops"
-},
-{
-"id": "1956",
-"slug": "curtains-blinds",
-"name": "Curtains Blinds"
-},
-{
-"id": "707151",
-"slug": "curtains",
-"name": "Curtains"
-},
-{
-"id": "707153",
-"slug": "curtain-accessories",
-"name": "Curtain Accessories"
-},
-{
-"id": "708387",
-"slug": "currency-counting-machines",
-"name": "Currency Counting Machines"
-},
-{
-"id": "707119",
-"slug": "cushions",
-"name": "Cushions"
-},
-{
-"id": "707046",
-"slug": "cylinders",
-"name": "Cylinders"
-},
-{
-"id": "164",
-"slug": "customer-service",
-"name": "Customer Service"
-},
-{
-"id": "707163",
-"slug": "decorative-trays",
-"name": "Decorative Trays"
-},
-{
-"id": "707027",
-"slug": "deep-cleaning",
-"name": "Deep Cleaning"
-},
-{
-"id": "708333",
-"slug": "delivery-bags",
-"name": "Delivery Bags"
-},
-{
-"id": "708200",
-"slug": "desktops",
-"name": "Desktops"
-},
-{
-"id": "696903",
-"slug": "delivery-riders",
-"name": "Delivery Riders"
-},
-{
-"id": "707082",
-"slug": "dictionaries",
-"name": "Dictionaries"
-},
-{
-"id": "708215",
-"slug": "digital-cameras",
-"name": "Digital Cameras"
-},
-{
-"id": "708247",
-"slug": "digital-recorders",
-"name": "Digital Recorders"
-},
-{
-"id": "708231",
-"slug": "dish-antennas",
-"name": "Dish Antennas"
-},
-{
-"id": "718173",
-"slug": "crockery-and-dinner-sets",
-"name": "Crockery And Dinner Sets"
-},
-{
-"id": "708305",
-"slug": "dishwashers",
-"name": "Dishwashers"
-},
-{
-"id": "708104",
-"slug": "dog-accessories",
-"name": "Dog Accessories"
-},
-{
-"id": "139",
-"slug": "dogs",
-"name": "Dogs"
-},
-{
-"id": "708103",
-"slug": "dog-food",
-"name": "Dog Food"
-},
-{
-"id": "708339",
-"slug": "drill-machines",
-"name": "Drill Machines"
-},
-{
-"id": "708090",
-"slug": "doves",
-"name": "Doves"
-},
-{
-"id": "2038",
-"slug": "domestic-staff",
-"name": "Domestic Staff"
-},
-{
-"id": "356",
-"slug": "drivers-taxi",
-"name": "Drivers Taxi"
-},
-{
-"id": "707015",
-"slug": "drivers",
-"name": "Drivers"
-},
-{
-"id": "708092",
-"slug": "ducks",
-"name": "Ducks"
-},
-{
-"id": "708217",
-"slug": "drones",
-"name": "Drones"
-},
-{
-"id": "708352",
-"slug": "dump-truck",
-"name": "Dump Truck"
-},
-{
-"id": "1429",
-"slug": "education-classes",
-"name": "Education Classes"
-},
-{
-"id": "1470",
-"slug": "earphones",
-"name": "Earphones"
-},
-{
-"id": "706014",
-"slug": "eastern",
-"name": "Eastern"
-},
-{
-"id": "53",
-"slug": "education",
-"name": "Education"
-},
-{
-"id": "707077",
-"slug": "electric-bicycles",
-"name": "Electric Bicycles"
-},
-{
-"id": "708294",
-"slug": "electric-kettles",
-"name": "Electric Kettles"
-},
-{
-"id": "707022",
-"slug": "electricians",
-"name": "Electricians"
-},
-{
-"id": "523",
-"slug": "electronics-computer-repair",
-"name": "Electronics Computer Repair"
-},
-{
-"id": "708402",
-"slug": "embroidery-machines",
-"name": "Embroidery Machines"
-},
-{
-"id": "300",
-"slug": "event-services",
-"name": "Event Services"
-},
-{
-"id": "99",
-"slug": "electronics-home-appliances",
-"name": "Electronics Home Appliances"
-},
-{
-"id": "708346",
-"slug": "excavators",
-"name": "Excavators"
-},
-{
-"id": "707054",
-"slug": "exhausts",
-"name": "Exhausts"
-},
-{
-"id": "696904",
-"slug": "engineering",
-"name": "Engineering"
-},
-{
-"id": "706009",
-"slug": "eyes",
-"name": "Eyes"
-},
-{
-"id": "1472",
-"slug": "external-memory",
-"name": "External Memory"
-},
-{
-"id": "706010",
-"slug": "face",
-"name": "Face"
-},
-{
-"id": "2005",
-"slug": "farm-fresh-food",
-"name": "Farm Fresh Food"
-},
-{
-"id": "708259",
-"slug": "fans",
-"name": "Fans"
-},
-{
-"id": "708355",
-"slug": "farm-machinery-and-equipments",
-"name": "Farm Machinery And Equipments"
-},
-{
-"id": "87",
-"slug": "fashion-beauty",
-"name": "Fashion Beauty"
-},
-{
-"id": "708093",
-"slug": "fertile-eggs",
-"name": "Fertile Eggs"
-},
-{
-"id": "708089",
-"slug": "finches",
-"name": "Finches"
-},
-{
-"id": "1293",
-"slug": "fish-aquariums",
-"name": "Fish Aquariums"
-},
-{
-"id": "707019",
-"slug": "fitness-trainers",
-"name": "Fitness Trainers"
-},
-{
-"id": "708221",
-"slug": "flash-guns",
-"name": "Flash Guns"
-},
-{
-"id": "708105",
-"slug": "fish-food",
-"name": "Fish Food"
-},
-{
-"id": "707171",
-"slug": "flooring",
-"name": "Flooring"
-},
-{
-"id": "707078",
-"slug": "folding-bikes",
-"name": "Folding Bikes"
-},
-{
-"id": "708326",
-"slug": "food-display-counters",
-"name": "Food Display Counters"
-},
-{
-"id": "1982",
-"slug": "food-restaurants",
-"name": "Food Restaurants"
-},
-{
-"id": "708286",
-"slug": "food-factory",
-"name": "Food Factory"
-},
-{
-"id": "708332",
-"slug": "food-stalls",
-"name": "Food Stalls"
-},
-{
-"id": "224",
-"slug": "footwear",
-"name": "Footwear"
-},
-{
-"id": "708308",
-"slug": "food-steamers",
-"name": "Food Steamers"
-},
-{
-"id": "706504",
-"slug": "formals",
-"name": "Formals"
-},
-{
-"id": "707144",
-"slug": "frames",
-"name": "Frames"
-},
-{
-"id": "706501",
-"slug": "fragrance",
-"name": "Fragrance"
-},
-{
-"id": "708320",
-"slug": "franchises",
-"name": "Franchises"
-},
-{
-"id": "708279",
-"slug": "freezers",
-"name": "Freezers"
-},
-{
-"id": "1617",
-"slug": "fridges-freezers",
-"name": "Fridges Freezers"
-},
-{
-"id": "708328",
-"slug": "fryers",
-"name": "Fryers"
-},
-{
-"id": "707055",
-"slug": "fuel-tanks",
-"name": "Fuel Tanks"
-},
-{
-"id": "628",
-"slug": "furniture-home-decor",
-"name": "Furniture Home Decor"
-},
-{
-"id": "708330",
-"slug": "fruit-vegetable-machines",
-"name": "Fruit Vegetable Machines"
-},
-{
-"id": "93",
-"slug": "games-entertainment",
-"name": "Games Entertainment"
-},
-{
-"id": "708214",
-"slug": "gaming-accessories",
-"name": "Gaming Accessories"
-},
-{
-"id": "708211",
-"slug": "gaming-consoles",
-"name": "Gaming Consoles"
-},
-{
-"id": "708202",
-"slug": "gaming-pcs",
-"name": "Gaming Pcs"
-},
-{
-"id": "1958",
-"slug": "garden-outdoor",
-"name": "Garden Outdoor"
-},
-{
-"id": "1943",
-"slug": "generators-ups-power-solutions",
-"name": "Generators Ups Power Solutions"
-},
-{
-"id": "708272",
-"slug": "generators",
-"name": "Generators"
-},
-{
-"id": "708262",
-"slug": "geysers",
-"name": "Geysers"
-},
-{
-"id": "707028",
-"slug": "geyser-services",
-"name": "Geyser Services"
-},
-{
-"id": "708321",
-"slug": "gift-toy-shops",
-"name": "Gift Toy Shops"
-},
-{
-"id": "708227",
-"slug": "gimbles-stablizers",
-"name": "Gimbles Stablizers"
-},
-{
-"id": "708379",
-"slug": "glucometers",
-"name": "Glucometers"
-},
-{
-"id": "706005",
-"slug": "gloves",
-"name": "Gloves"
-},
-{
-"id": "708098",
-"slug": "goats",
-"name": "Goats"
-},
-{
-"id": "696905",
-"slug": "graphic-design",
-"name": "Graphic Design"
-},
-{
-"id": "708291",
-"slug": "grills",
-"name": "Grills"
-},
-{
-"id": "706503",
-"slug": "grooms",
-"name": "Grooms"
-},
-{
-"id": "708313",
-"slug": "grocery-stores",
-"name": "Grocery Stores"
-},
-{
-"id": "771",
-"slug": "gym-fitness",
-"name": "Gym Fitness"
-},
-{
-"id": "706505",
-"slug": "hair-care",
-"name": "Hair Care"
-},
-{
-"id": "707051",
-"slug": "handle-bars-and-grips",
-"name": "Handle Bars And Grips"
-},
-{
-"id": "707164",
-"slug": "handicrafts",
-"name": "Handicrafts"
-},
-{
-"id": "708318",
-"slug": "gyms",
-"name": "Gyms"
-},
-{
-"id": "707020",
-"slug": "health-services",
-"name": "Health Services"
-},
-{
-"id": "741",
-"slug": "health-beauty",
-"name": "Health Beauty"
-},
-{
-"id": "708369",
-"slug": "hearing-aids",
-"name": "Hearing Aids"
-},
-{
-"id": "1469",
-"slug": "headphones",
-"name": "Headphones"
-},
-{
-"id": "708261",
-"slug": "heaters",
-"name": "Heaters"
-},
-{
-"id": "708260",
-"slug": "heaters-geysers",
-"name": "Heaters Geysers"
-},
-{
-"id": "708263",
-"slug": "heating-rods",
-"name": "Heating Rods"
-},
-{
-"id": "707067",
-"slug": "helmets",
-"name": "Helmets"
-},
-{
-"id": "708109",
-"slug": "hen-cages",
-"name": "Hen Cages"
-},
-{
-"id": "1959",
-"slug": "hens-aseel",
-"name": "Hens Aseel"
-},
-{
-"id": "706016",
-"slug": "hijabs-and-abayas",
-"name": "Hijabs And Abayas"
-},
-{
-"id": "707098",
-"slug": "high-chairs",
-"name": "High Chairs"
-},
-{
-"id": "708299",
-"slug": "hobs",
-"name": "Hobs"
-},
-{
-"id": "575",
-"slug": "home-decoration",
-"name": "Home Decoration"
-},
-{
-"id": "2035",
-"slug": "home-office-repair",
-"name": "Home Office Repair"
-},
-{
-"id": "708242",
-"slug": "home-theater-systems",
-"name": "Home Theater Systems"
-},
-{
-"id": "708303",
-"slug": "hoods",
-"name": "Hoods"
-},
-{
-"id": "2022",
-"slug": "horses",
-"name": "Horses"
-},
-{
-"id": "707056",
-"slug": "horns",
-"name": "Horns"
-},
-{
-"id": "708314",
-"slug": "hotels-restaurants",
-"name": "Hotels Restaurants"
-},
-{
-"id": "708297",
-"slug": "hot-plates",
-"name": "Hot Plates"
-},
-{
-"id": "1719",
-"slug": "houses",
-"name": "Houses"
-},
-{
-"id": "1721",
-"slug": "houses",
-"name": "Houses"
-},
-{
-"id": "1439",
-"slug": "hotels-tourism",
-"name": "Hotels Tourism"
-},
-{
-"id": "1437",
-"slug": "human-resources",
-"name": "Human Resources"
-},
-{
-"id": "707075",
-"slug": "hybrid-bikes",
-"name": "Hybrid Bikes"
-},
-{
-"id": "708335",
-"slug": "ice-cream-machines",
-"name": "Ice Cream Machines"
-},
-{
-"id": "708107",
-"slug": "incubators",
-"name": "Incubators"
-},
-{
-"id": "707165",
-"slug": "indoor-fountains",
-"name": "Indoor Fountains"
-},
-{
-"id": "708389",
-"slug": "industry-laser-machines",
-"name": "Industry Laser Machines"
-},
-{
-"id": "707006",
-"slug": "insurance-services",
-"name": "Insurance Services"
-},
-{
-"id": "708210",
-"slug": "inks-toners",
-"name": "Inks Toners"
-},
-{
-"id": "696906",
-"slug": "internships",
-"name": "Internships"
-},
-{
-"id": "708232",
-"slug": "iptv",
-"name": "Iptv"
-},
-{
-"id": "708268",
-"slug": "irons-steamers",
-"name": "Irons Steamers"
-},
-{
-"id": "708269",
-"slug": "irons",
-"name": "Irons"
-},
-{
-"id": "56",
-"slug": "it-networking",
-"name": "It Networking"
-},
-{
-"id": "1974",
-"slug": "jewellery",
-"name": "Jewellery"
-},
-{
-"id": "4",
-"slug": "jobs",
-"name": "Jobs"
-},
-{
-"id": "708285",
-"slug": "juicers",
-"name": "Juicers"
-},
-{
-"id": "235",
-"slug": "kids-accessories",
-"name": "Kids Accessories"
-},
-{
-"id": "707090",
-"slug": "kids-cars",
-"name": "Kids Cars"
-},
-{
-"id": "707089",
-"slug": "kids-bikes",
-"name": "Kids Bikes"
-},
-{
-"id": "706018",
-"slug": "kids-clothes",
-"name": "Kids Clothes"
-},
-{
-"id": "707100",
-"slug": "kids-costumes",
-"name": "Kids Costumes"
-},
-{
-"id": "707088",
-"slug": "kids-clothing",
-"name": "Kids Clothing"
-},
-{
-"id": "707101",
-"slug": "kids-clothes",
-"name": "Kids Clothes"
-},
-{
-"id": "707091",
-"slug": "kids-cycles",
-"name": "Kids Cycles"
-},
-{
-"id": "231",
-"slug": "kids-furniture",
-"name": "Kids Furniture"
-},
-{
-"id": "707092",
-"slug": "kids-scooties",
-"name": "Kids Scooties"
-},
-{
-"id": "1979",
-"slug": "kids-vehicles",
-"name": "Kids Vehicles"
-},
-{
-"id": "707102",
-"slug": "kids-shoes",
-"name": "Kids Shoes"
-},
-{
-"id": "707103",
-"slug": "kids-uniforms",
-"name": "Kids Uniforms"
-},
-{
-"id": "88",
-"slug": "kids",
-"name": "Kids"
-},
-{
-"id": "1930",
-"slug": "kitchen-appliances",
-"name": "Kitchen Appliances"
-},
-{
-"id": "708401",
-"slug": "knitting-machines",
-"name": "Knitting Machines"
-},
-{
-"id": "707166",
-"slug": "lamps",
-"name": "Lamps"
-},
-{
-"id": "1727",
-"slug": "land-plots",
-"name": "Land Plots"
-},
-{
-"id": "40",
-"slug": "land-plots",
-"name": "Land Plots"
-},
-{
-"id": "708203",
-"slug": "laptops",
-"name": "Laptops"
-},
-{
-"id": "708396",
-"slug": "lathe-machines",
-"name": "Lathe Machines"
-},
-{
-"id": "707052",
-"slug": "levers",
-"name": "Levers"
-},
-{
-"id": "708377",
-"slug": "lighting-medical",
-"name": "Lighting Medical"
-},
-{
-"id": "707045",
-"slug": "lighting",
-"name": "Lighting"
-},
-{
-"id": "706011",
-"slug": "lips",
-"name": "Lips"
-},
-{
-"id": "708397",
-"slug": "liquid-filling-machines",
-"name": "Liquid Filling Machines"
-},
-{
-"id": "1960",
-"slug": "livestock",
-"name": "Livestock"
-},
-{
-"id": "708340",
-"slug": "loaders",
-"name": "Loaders"
-},
-{
-"id": "707081",
-"slug": "magazines",
-"name": "Magazines"
-},
-{
-"id": "354",
-"slug": "maids-domestic-help",
-"name": "Maids Domestic Help"
-},
-{
-"id": "707010",
-"slug": "maids",
-"name": "Maids"
-},
-{
-"id": "1973",
-"slug": "make-up",
-"name": "Make Up"
-},
-{
-"id": "731",
-"slug": "manufacturing",
-"name": "Manufacturing"
-},
-{
-"id": "708398",
-"slug": "marking-machines",
-"name": "Marking Machines"
-},
-{
-"id": "1433",
-"slug": "marketing",
-"name": "Marketing"
-},
-{
-"id": "707149",
-"slug": "mats",
-"name": "Mats"
-},
-{
-"id": "707124",
-"slug": "mattresses",
-"name": "Mattresses"
-},
-{
-"id": "707125",
-"slug": "mattress-covers",
-"name": "Mattress Covers"
-},
-{
-"id": "708304",
-"slug": "meat-grinders",
-"name": "Meat Grinders"
-},
-{
-"id": "2018",
-"slug": "medical-pharma",
-"name": "Medical Pharma"
-},
-{
-"id": "708383",
-"slug": "medical-scrubs",
-"name": "Medical Scrubs"
-},
-{
-"id": "708113",
-"slug": "medicines",
-"name": "Medicines"
-},
-{
-"id": "708378",
-"slug": "medicines",
-"name": "Medicines"
-},
-{
-"id": "2037",
-"slug": "medical",
-"name": "Medical"
-},
-{
-"id": "708384",
-"slug": "microscopes",
-"name": "Microscopes"
-},
-{
-"id": "708241",
-"slug": "microphones",
-"name": "Microphones"
-},
-{
-"id": "708280",
-"slug": "mini",
-"name": "Mini"
-},
-{
-"id": "708284",
-"slug": "microwaves",
-"name": "Microwaves"
-},
-{
-"id": "708282",
-"slug": "microwaves-ovens",
-"name": "Microwaves Ovens"
-},
-{
-"id": "707145",
-"slug": "mirror-lights",
-"name": "Mirror Lights"
-},
-{
-"id": "708293",
-"slug": "mixers",
-"name": "Mixers"
-},
-{
-"id": "707146",
-"slug": "mirrors",
-"name": "Mirrors"
-},
-{
-"id": "1453",
-"slug": "mobile-phones",
-"name": "Mobile Phones"
-},
-{
-"id": "708310",
-"slug": "mobile-shops",
-"name": "Mobile Shops"
-},
-{
-"id": "1465",
-"slug": "mobile-stands",
-"name": "Mobile Stands"
-},
-{
-"id": "708390",
-"slug": "molding-machines",
-"name": "Molding Machines"
-},
-{
-"id": "1411",
-"slug": "mobiles",
-"name": "Mobiles"
-},
-{
-"id": "708353",
-"slug": "motor-graders",
-"name": "Motor Graders"
-},
-{
-"id": "707043",
-"slug": "motorcycle-batteries",
-"name": "Motorcycle Batteries"
-},
-{
-"id": "81",
-"slug": "motorcycles",
-"name": "Motorcycles"
-},
-{
-"id": "707074",
-"slug": "mountain-bikes",
-"name": "Mountain Bikes"
-},
-{
-"id": "1427",
-"slug": "movers-packers",
-"name": "Movers Packers"
-},
-{
-"id": "714",
-"slug": "musical-instruments",
-"name": "Musical Instruments"
-},
-{
-"id": "706012",
-"slug": "nails",
-"name": "Nails"
-},
-{
-"id": "708208",
-"slug": "networking",
-"name": "Networking"
-},
-{
-"id": "708373",
-"slug": "nebulizers",
-"name": "Nebulizers"
-},
-{
-"id": "707158",
-"slug": "office-cabinets",
-"name": "Office Cabinets"
-},
-{
-"id": "707013",
-"slug": "nursing-staff",
-"name": "Nursing Staff"
-},
-{
-"id": "707154",
-"slug": "office-chairs",
-"name": "Office Chairs"
-},
-{
-"id": "2028",
-"slug": "office-furniture",
-"name": "Office Furniture"
-},
-{
-"id": "707155",
-"slug": "office-sofas",
-"name": "Office Sofas"
-},
-{
-"id": "707156",
-"slug": "office-tables",
-"name": "Office Tables"
-},
-{
-"id": "707064",
-"slug": "oils-lubricants",
-"name": "Oils Lubricants"
-},
-{
-"id": "1737",
-"slug": "online",
-"name": "Online"
-},
-{
-"id": "1473",
-"slug": "other-accessories",
-"name": "Other Accessories"
-},
-{
-"id": "708360",
-"slug": "other-agriculture",
-"name": "Other Agriculture"
-},
-{
-"id": "708112",
-"slug": "other-animal-food-accessories",
-"name": "Other Animal Food Accessories"
-},
-{
-"id": "707115",
-"slug": "other-bathroom-accessories",
-"name": "Other Bathroom Accessories"
-},
-{
-"id": "140",
-"slug": "other-animals",
-"name": "Other Animals"
-},
-{
-"id": "707129",
-"slug": "other-bedding-accessories",
-"name": "Other Bedding Accessories"
-},
-{
-"id": "707099",
-"slug": "other-baby-gear",
-"name": "Other Baby Gear"
-},
-{
-"id": "707079",
-"slug": "other-bicycles",
-"name": "Other Bicycles"
-},
-{
-"id": "707072",
-"slug": "other-bike-accessories",
-"name": "Other Bike Accessories"
-},
-{
-"id": "708404",
-"slug": "other-business-industrial-machines",
-"name": "Other Business Industrial Machines"
-},
-{
-"id": "2000",
-"slug": "other-business-industry",
-"name": "Other Business Industry"
-},
-{
-"id": "708324",
-"slug": "other-businesses",
-"name": "Other Businesses"
-},
-{
-"id": "707014",
-"slug": "other-domestic-help",
-"name": "Other Domestic Help"
-},
-{
-"id": "708228",
-"slug": "other-cameras-accessories",
-"name": "Other Cameras Accessories"
-},
-{
-"id": "707175",
-"slug": "other-decor-items",
-"name": "Other Decor Items"
-},
-{
-"id": "2033",
-"slug": "other-fashion",
-"name": "Other Fashion"
-},
-{
-"id": "755",
-"slug": "other-hobbies",
-"name": "Other Hobbies"
-},
-{
-"id": "708354",
-"slug": "other-heavy-equipments",
-"name": "Other Heavy Equipments"
-},
-{
-"id": "1417",
-"slug": "other-home-appliances",
-"name": "Other Home Appliances"
-},
-{
-"id": "293",
-"slug": "other-household-items",
-"name": "Other Household Items"
-},
-{
-"id": "65",
-"slug": "other-jobs",
-"name": "Other Jobs"
-},
-{
-"id": "708309",
-"slug": "other-kitchen-appliances",
-"name": "Other Kitchen Appliances"
-},
-{
-"id": "708385",
-"slug": "other-medical-supplies",
-"name": "Other Medical Supplies"
-},
-{
-"id": "706013",
-"slug": "other-makeup-accessories",
-"name": "Other Makeup Accessories"
-},
-{
-"id": "707159",
-"slug": "other-office-furniture",
-"name": "Other Office Furniture"
-},
-{
-"id": "707030",
-"slug": "other-repair-services",
-"name": "Other Repair Services"
-},
-{
-"id": "707141",
-"slug": "other-outdoor-items",
-"name": "Other Outdoor Items"
-},
-{
-"id": "708336",
-"slug": "other-restaurant-equipments",
-"name": "Other Restaurant Equipments"
-},
-{
-"id": "625",
-"slug": "other-services",
-"name": "Other Services"
-},
-{
-"id": "707061",
-"slug": "other-spare-parts",
-"name": "Other Spare Parts"
-},
-{
-"id": "708239",
-"slug": "other-tv-accessories",
-"name": "Other Tv Accessories"
-},
-{
-"id": "80",
-"slug": "other-vehicles",
-"name": "Other Vehicles"
-},
-{
-"id": "708255",
-"slug": "other-video-audio",
-"name": "Other Video Audio"
-},
-{
-"id": "708100",
-"slug": "others",
-"name": "Others"
-},
-{
-"id": "707104",
-"slug": "others",
-"name": "Others"
-},
-{
-"id": "707138",
-"slug": "outdoor-swings",
-"name": "Outdoor Swings"
-},
-{
-"id": "707134",
-"slug": "outdoor-tables",
-"name": "Outdoor Tables"
-},
-{
-"id": "707133",
-"slug": "outdoor-chairs",
-"name": "Outdoor Chairs"
-},
-{
-"id": "707135",
-"slug": "outdoor-fountains",
-"name": "Outdoor Fountains"
-},
-{
-"id": "707136",
-"slug": "outdoor-lights",
-"name": "Outdoor Lights"
-},
-{
-"id": "707137",
-"slug": "outdoor-umbrellas",
-"name": "Outdoor Umbrellas"
-},
-{
-"id": "708327",
-"slug": "ovens-tandoor",
-"name": "Ovens Tandoor"
-},
-{
-"id": "708376",
-"slug": "x-ray-machines",
-"name": "X Ray Machines"
-},
-{
-"id": "708386",
-"slug": "woodworking-machines",
-"name": "Woodworking Machines"
-},
-{
-"id": "708201",
-"slug": "workstations",
-"name": "Workstations"
-},
-{
-"id": "708365",
-"slug": "wheelchairs",
-"name": "Wheelchairs"
-},
-{
-"id": "706015",
-"slug": "western",
-"name": "Western"
-},
-{
-"id": "708392",
-"slug": "welding-equipments",
-"name": "Welding Equipments"
-},
-{
-"id": "1971",
-"slug": "wedding",
-"name": "Wedding"
-},
-{
-"id": "522",
-"slug": "web-development",
-"name": "Web Development"
-},
-{
-"id": "707026",
-"slug": "water-tank-cleaning",
-"name": "Water Tank Cleaning"
-},
-{
-"id": "708292",
-"slug": "water-purifiers",
-"name": "Water Purifiers"
-},
-{
-"id": "708349",
-"slug": "water-pumps",
-"name": "Water Pumps"
-},
-{
-"id": "708311",
-"slug": "water-plants",
-"name": "Water Plants"
-},
-{
-"id": "708281",
-"slug": "water-dispensers",
-"name": "Water Dispensers"
-},
-{
-"id": "1970",
-"slug": "watches",
-"name": "Watches"
-},
-{
-"id": "708265",
-"slug": "washer",
-"name": "Washer"
-},
-{
-"id": "1615",
-"slug": "washing-machines-dryers",
-"name": "Washing Machines Dryers"
-},
-{
-"id": "708267",
-"slug": "washer-dryer",
-"name": "Washer Dryer"
-},
-{
-"id": "707130",
-"slug": "wardrobes",
-"name": "Wardrobes"
-},
-{
-"id": "707174",
-"slug": "wall-lights",
-"name": "Wall Lights"
-},
-{
-"id": "708237",
-"slug": "wall-mounts",
-"name": "Wall Mounts"
-},
-{
-"id": "707172",
-"slug": "wall-clocks",
-"name": "Wall Clocks"
-},
-{
-"id": "707173",
-"slug": "wall-hangings",
-"name": "Wall Hangings"
-},
-{
-"id": "708372",
-"slug": "walkers",
-"name": "Walkers"
-},
-{
-"id": "708249",
-"slug": "walkie-talkie",
-"name": "Walkie Talkie"
-},
-{
-"id": "707009",
-"slug": "video-photography",
-"name": "Video Photography"
-},
-{
-"id": "708226",
-"slug": "video-lights",
-"name": "Video Lights"
-},
-{
-"id": "708219",
-"slug": "video-cameras",
-"name": "Video Cameras"
-},
-{
-"id": "708212",
-"slug": "video-games",
-"name": "Video Games"
-},
-{
-"id": "5",
-"slug": "vehicles",
-"name": "Vehicles"
-},
-{
-"id": "707170",
-"slug": "vases",
-"name": "Vases"
-},
-{
-"id": "708302",
-"slug": "vegetable-slicers",
-"name": "Vegetable Slicers"
-},
-{
-"id": "1289",
-"slug": "vacation-rentals-guest-houses",
-"name": "Vacation Rentals Guest Houses"
-},
-{
-"id": "707114",
-"slug": "vanity-units",
-"name": "Vanity Units"
-},
-{
-"id": "708273",
-"slug": "ups",
-"name": "Ups"
-},
-{
-"id": "708362",
-"slug": "ultrasound-machines",
-"name": "Ultrasound Machines"
-},
-{
-"id": "707060",
-"slug": "tyres-and-tubes",
-"name": "Tyres And Tubes"
-},
-{
-"id": "729",
-"slug": "tv-video-audio",
-"name": "Tv Video Audio"
-},
-{
-"id": "708235",
-"slug": "tv-cables",
-"name": "Tv Cables"
-},
-{
-"id": "708238",
-"slug": "tv-remotes",
-"name": "Tv Remotes"
-},
-{
-"id": "708251",
-"slug": "turntables-accessories",
-"name": "Turntables Accessories"
-},
-{
-"id": "1980",
-"slug": "travel-visa",
-"name": "Travel Visa"
-},
-{
-"id": "708223",
-"slug": "tripods-stands",
-"name": "Tripods Stands"
-},
-{
-"id": "2019",
-"slug": "trade-industrial",
-"name": "Trade Industrial"
-},
-{
-"id": "1951",
-"slug": "tractors-trailers",
-"name": "Tractors Trailers"
-},
-{
-"id": "1977",
-"slug": "toys",
-"name": "Toys"
-},
-{
-"id": "707113",
-"slug": "toilets",
-"name": "Toilets"
-},
-{
-"id": "708295",
-"slug": "toasters",
-"name": "Toasters"
-},
-{
-"id": "707167",
-"slug": "tissue-boxes",
-"name": "Tissue Boxes"
-},
-{
-"id": "708371",
-"slug": "thermometers",
-"name": "Thermometers"
-},
-{
-"id": "706002",
-"slug": "ties",
-"name": "Ties"
-},
-{
-"id": "708399",
-"slug": "textile-machinery",
-"name": "Textile Machinery"
-},
-{
-"id": "707140",
-"slug": "tents-shades",
-"name": "Tents Shades"
-},
-{
-"id": "708230",
-"slug": "televisions",
-"name": "Televisions"
-},
-{
-"id": "708229",
-"slug": "televisions-accessories",
-"name": "Televisions Accessories"
-},
-{
-"id": "707068",
-"slug": "tail-boxes",
-"name": "Tail Boxes"
-},
-{
-"id": "707112",
-"slug": "taps",
-"name": "Taps"
-},
-{
-"id": "1455",
-"slug": "tablets",
-"name": "Tablets"
-},
-{
-"id": "707008",
-"slug": "tailor-services",
-"name": "Tailor Services"
-},
-{
-"id": "708329",
-"slug": "tables-platforms",
-"name": "Tables Platforms"
-},
-{
-"id": "1954",
-"slug": "tables-dining",
-"name": "Tables Dining"
-},
-{
-"id": "1978",
-"slug": "swings-slides",
-"name": "Swings Slides"
-},
-{
-"id": "707044",
-"slug": "switches",
-"name": "Switches"
-},
-{
-"id": "708363",
-"slug": "surgical-masks",
-"name": "Surgical Masks"
-},
-{
-"id": "708382",
-"slug": "surgical-instruments",
-"name": "Surgical Instruments"
-},
-{
-"id": "708375",
-"slug": "surgical-gloves",
-"name": "Surgical Gloves"
-},
-{
-"id": "706007",
-"slug": "sunglasses",
-"name": "Sunglasses"
-},
-{
-"id": "708287",
-"slug": "stoves",
-"name": "Stoves"
-},
-{
-"id": "708270",
-"slug": "steamers",
-"name": "Steamers"
-},
-{
-"id": "707083",
-"slug": "stationery-items",
-"name": "Stationery Items"
-},
-{
-"id": "707059",
-"slug": "stands",
-"name": "Stands"
-},
-{
-"id": "100",
-"slug": "sports-equipment",
-"name": "Sports Equipment"
-},
-{
-"id": "706017",
-"slug": "sports-clothes",
-"name": "Sports Clothes"
-},
-{
-"id": "708266",
-"slug": "spin-dryer",
-"name": "Spin Dryer"
-},
-{
-"id": "82",
-"slug": "spare-parts",
-"name": "Spare Parts"
-},
-{
-"id": "708245",
-"slug": "speakers",
-"name": "Speakers"
-},
-{
-"id": "1587",
-"slug": "spare-parts",
-"name": "Spare Parts"
-},
-{
-"id": "707057",
-"slug": "speedometers",
-"name": "Speedometers"
-},
-{
-"id": "708244",
-"slug": "sound-bars",
-"name": "Sound Bars"
-},
-{
-"id": "708274",
-"slug": "solar-panels",
-"name": "Solar Panels"
-},
-{
-"id": "708275",
-"slug": "solar-inverter",
-"name": "Solar Inverter"
-},
-{
-"id": "708276",
-"slug": "solar-accessories",
-"name": "Solar Accessories"
-},
-{
-"id": "708207",
-"slug": "softwares",
-"name": "Softwares"
-},
-{
-"id": "707116",
-"slug": "sofas",
-"name": "Sofas"
-},
-{
-"id": "707118",
-"slug": "sofa-covers",
-"name": "Sofa Covers"
-},
-{
-"id": "1593",
-"slug": "sofa-chairs",
-"name": "Sofa Chairs"
-},
-{
-"id": "706004",
-"slug": "socks",
-"name": "Socks"
-},
-{
-"id": "707117",
-"slug": "sofa-beds",
-"name": "Sofa Beds"
-},
-{
-"id": "707111",
-"slug": "soap-dispensers",
-"name": "Soap Dispensers"
-},
-{
-"id": "708316",
-"slug": "snooker-clubs",
-"name": "Snooker Clubs"
-},
-{
-"id": "708234",
-"slug": "smd-screens",
-"name": "Smd Screens"
-},
-{
-"id": "706506",
-"slug": "skin-care",
-"name": "Skin Care"
-},
-{
-"id": "1972",
-"slug": "skin-hair",
-"name": "Skin Hair"
-},
-{
-"id": "1458",
-"slug": "smart-watches",
-"name": "Smart Watches"
-},
-{
-"id": "708307",
-"slug": "sinks",
-"name": "Sinks"
-},
-{
-"id": "707042",
-"slug": "side-mirrors",
-"name": "Side Mirrors"
-},
-{
-"id": "708361",
-"slug": "silage",
-"name": "Silage"
-},
-{
-"id": "707169",
-"slug": "showpieces",
-"name": "Showpieces"
-},
-{
-"id": "707110",
-"slug": "shower-cabins",
-"name": "Shower Cabins"
-},
-{
-"id": "1733",
-"slug": "shops-offices-commercial-space",
-"name": "Shops Offices Commercial Space"
-},
-{
-"id": "1731",
-"slug": "shops-offices-commercial-space",
-"name": "Shops Offices Commercial Space"
-},
-{
-"id": "707157",
-"slug": "shelves-racks",
-"name": "Shelves Racks"
-},
-{
-"id": "708400",
-"slug": "sewing-machines",
-"name": "Sewing Machines"
-},
-{
-"id": "708099",
-"slug": "sheep",
-"name": "Sheep"
-},
-{
-"id": "708271",
-"slug": "sewing-machines",
-"name": "Sewing Machines"
-},
-{
-"id": "619",
-"slug": "services",
-"name": "Services"
-},
-{
-"id": "708206",
-"slug": "servers",
-"name": "Servers"
-},
-{
-"id": "708356",
-"slug": "seeds",
-"name": "Seeds"
-},
-{
-"id": "1467",
-"slug": "selfie-sticks",
-"name": "Selfie Sticks"
-},
-{
-"id": "696909",
-"slug": "security",
-"name": "Security"
-},
-{
-"id": "707053",
-"slug": "seats",
-"name": "Seats"
-},
-{
-"id": "1463",
-"slug": "screens",
-"name": "Screens"
-},
-{
-"id": "708395",
-"slug": "sealing-machines",
-"name": "Sealing Machines"
-},
-{
-"id": "707168",
-"slug": "sculptures",
-"name": "Sculptures"
-},
-{
-"id": "1464",
-"slug": "screen-protectors",
-"name": "Screen Protectors"
-},
-{
-"id": "708374",
-"slug": "sanitizers",
-"name": "Sanitizers"
-},
-{
-"id": "1413",
-"slug": "scooters",
-"name": "Scooters"
-},
-{
-"id": "708301",
-"slug": "sandwich-makers",
-"name": "Sandwich Makers"
-},
-{
-"id": "706001",
-"slug": "scarves",
-"name": "Scarves"
-},
-{
-"id": "62",
-"slug": "sales",
-"name": "Sales"
-},
-{
-"id": "707071",
-"slug": "safe-guards",
-"name": "Safe Guards"
-},
-{
-"id": "707147",
-"slug": "rugs",
-"name": "Rugs"
-},
-{
-"id": "2048",
-"slug": "rooms",
-"name": "Rooms"
-},
-{
-"id": "1957",
-"slug": "rugs-carpets",
-"name": "Rugs Carpets"
-},
-{
-"id": "708306",
-"slug": "roti-makers",
-"name": "Roti Makers"
-},
-{
-"id": "1449",
-"slug": "roommates-paying-guests",
-"name": "Roommates Paying Guests"
-},
-{
-"id": "708342",
-"slug": "road-roller",
-"name": "Road Roller"
-},
-{
-"id": "707073",
-"slug": "road-bikes",
-"name": "Road Bikes"
-},
-{
-"id": "2026",
-"slug": "rickshaw-chingchi",
-"name": "Rickshaw Chingchi"
-},
-{
-"id": "707007",
-"slug": "renting-services",
-"name": "Renting Services"
-},
-{
-"id": "1466",
-"slug": "ring-lights",
-"name": "Ring Lights"
-},
-{
-"id": "708278",
-"slug": "refrigerators",
-"name": "Refrigerators"
-},
-{
-"id": "696908",
-"slug": "restaurants-and-hospitality",
-"name": "Restaurants And Hospitality"
-},
-{
-"id": "707121",
-"slug": "recliners",
-"name": "Recliners"
-},
-{
-"id": "696907",
-"slug": "real-estate",
-"name": "Real Estate"
-},
-{
-"id": "708240",
-"slug": "radios",
-"name": "Radios"
-},
-{
-"id": "708086",
-"slug": "rabbits",
-"name": "Rabbits"
-},
-{
-"id": "708368",
-"slug": "pulse-oximeters",
-"name": "Pulse Oximeters"
-},
-{
-"id": "2",
-"slug": "property-for-sale",
-"name": "Property For Sale"
-},
-{
-"id": "3",
-"slug": "property-for-rent",
-"name": "Property For Rent"
-},
-{
-"id": "708233",
-"slug": "projectors-projection-screens",
-"name": "Projectors Projection Screens"
-},
-{
-"id": "708403",
-"slug": "printing-machines",
-"name": "Printing Machines"
-},
-{
-"id": "708225",
-"slug": "professional-microphones",
-"name": "Professional Microphones"
-},
-{
-"id": "708209",
-"slug": "printers-photocopiers",
-"name": "Printers Photocopiers"
-},
-{
-"id": "707150",
-"slug": "prayer-mats",
-"name": "Prayer Mats"
-},
-{
-"id": "516",
-"slug": "prams-walkers",
-"name": "Prams Walkers"
-},
-{
-"id": "1468",
-"slug": "power-banks",
-"name": "Power Banks"
-},
-{
-"id": "39",
-"slug": "portions-floors",
-"name": "Portions Floors"
-},
-{
-"id": "41",
-"slug": "portions-floors",
-"name": "Portions Floors"
-},
-{
-"id": "707023",
-"slug": "plumbers",
-"name": "Plumbers"
-},
-{
-"id": "707058",
-"slug": "plugs",
-"name": "Plugs"
-},
-{
-"id": "707139",
-"slug": "plants-pots",
-"name": "Plants Pots"
-},
-{
-"id": "708359",
-"slug": "plants-trees",
-"name": "Plants Trees"
-},
-{
-"id": "707048",
-"slug": "pistons",
-"name": "Pistons"
-},
-{
-"id": "708388",
-"slug": "plastic-rubber-processing-machines",
-"name": "Plastic Rubber Processing Machines"
-},
-{
-"id": "707126",
-"slug": "pillows-cases",
-"name": "Pillows Cases"
-},
-{
-"id": "708315",
-"slug": "pharmacies",
-"name": "Pharmacies"
-},
-{
-"id": "708088",
-"slug": "pigeons",
-"name": "Pigeons"
-},
-{
-"id": "707016",
-"slug": "pick-drop",
-"name": "Pick Drop"
-},
-{
-"id": "175",
-"slug": "pet-food-accessories",
-"name": "Pet Food Accessories"
-},
-{
-"id": "708322",
-"slug": "petrol-pumps",
-"name": "Petrol Pumps"
-},
-{
-"id": "707025",
-"slug": "pest-control",
-"name": "Pest Control"
-},
-{
-"id": "708345",
-"slug": "pavers",
-"name": "Pavers"
-},
-{
-"id": "708358",
-"slug": "pesticides-fertilizers",
-"name": "Pesticides Fertilizers"
-},
-{
-"id": "708091",
-"slug": "peacocks",
-"name": "Peacocks"
-},
-{
-"id": "708364",
-"slug": "patient-beds",
-"name": "Patient Beds"
-},
-{
-"id": "708087",
-"slug": "parrots",
-"name": "Parrots"
-},
-{
-"id": "1813",
-"slug": "part-time",
-"name": "Part Time"
-},
-{
-"id": "708393",
-"slug": "paper-machines",
-"name": "Paper Machines"
-},
-{
-"id": "1955",
-"slug": "painting-mirrors",
-"name": "Painting Mirrors"
-},
-{
-"id": "707021",
-"slug": "painters",
-"name": "Painters"
-},
-{
-"id": "707142",
-"slug": "paintings",
-"name": "Paintings"
-},
-{
-"id": "708391",
-"slug": "packaging-machines",
-"name": "Packaging Machines"
-},
-{
-"id": "707143",
-"slug": "painting-acesssories",
-"name": "Painting Acesssories"
-},
-{
-"id": "708367",
-"slug": "oxygen-cylinders",
-"name": "Oxygen Cylinders"
-},
-{
-"id": "708366",
-"slug": "oxygen-concentrators",
-"name": "Oxygen Concentrators"
-},
-{
-"id": "708283",
-"slug": "ovens",
-"name": "Ovens"
-}
-]
+[{"id":"1619","slug":"ac-coolers","name":"AC & Coolers","in":"Electronics & Home Appliances"},
+{"id":"708258","slug":"ac-cooler-accessories","name":"AC & Cooler Accessories","in":"AC & Coolers"},
+{"id":"707029","slug":"ac-services","name":"AC Services","in":"Home & Office Repair"},
+{"id":"1457","slug":"accessories","name":"Accessories","in":"Mobiles"},
+{"id":"506","slug":"accessories","name":"Fashion Accessories","in":"Fashion & Beauty"},
+{"id":"1435","slug":"advertising-pr","name":"Advertising & PR Jobs","in":"Jobs"},
+{"id":"1441","slug":"accounting-finance","name":"Accounting & Finance Jobs","in":"Jobs"},
+{"id":"2001","slug":"agriculture","name":"Agriculture","in":"Business, Industrial & Agriculture"},
+{"id":"708351","slug":"air-compressors","name":"Air Compressors","in":"Construction & Heavy Machinery"},
+{"id":"708394","slug":"air-compressors","name":"Air Compressors","in":"Trade & Industrial Machinery"},
+{"id":"708256","slug":"air-conditioners","name":"Air Conditioners","in":"AC & Coolers"},
+{"id":"707039","slug":"air-filters","name":"Air Filters","in":"Spare Parts"},
+{"id":"708257","slug":"air-coolers","name":"Air Coolers","in":"AC & Coolers"},
+{"id":"708289","slug":"air-fryers","name":"Air Fryers","in":"Kitchen Appliances"},
+{"id":"708264","slug":"air-purifiers-humidifiers","name":"Air Purifiers & Humidifiers","in":"Electronics & Home Appliances"},
+{"id":"708243","slug":"amplifiers","name":"Amplifiers","in":"Video-Audios"},
+{"id":"103","slug":"animals","name":"Animals"},
+{"id":"708236","slug":"android-boxes","name":"Android Boxes","in":"Televisions & Accessories"},
+{"id":"1725","slug":"apartments-flats","name":"Apartments & Flats","in":"Property for Sale"},
+{"id":"1723","slug":"apartments-flats","name":"Apartments & Flats","in":"Property for Rent"},
+{"id":"707001","slug":"architecture-interior-design","name":"Architecture & Interior Design","in":"Services"},
+{"id":"708106","slug":"aquariums","name":"Aquariums","in":"Pet Food & Accessories"},
+{"id":"707160","slug":"artificial-flowers-plants","name":"Artificial Flowers & Plants","in":"Home Decoration"},
+{"id":"707131","slug":"artificial-grass","name":"Artificial Grass","in":"Garden & Outdoor"},
+{"id":"696901","slug":"architecture-and-interior-design","name":"Architecture & Interior Design Jobs","in":"Jobs"},
+{"id":"1953","slug":"atv-quads","name":"ATV & Quads","in":"Bikes"},
+{"id":"708246","slug":"audio-interface","name":"Audio Interface","in":"Video-Audios"},
+{"id":"708248","slug":"audio-mixers","name":"Audio Mixers","in":"Video-Audios"},
+{"id":"708323","slug":"auto-part-shops","name":"Auto Part Shops","in":"Business for Sale"},
+{"id":"707093","slug":"baby-bouncers","name":"Baby Bouncers","in":"Baby Gear"},
+{"id":"707094","slug":"baby-carriers","name":"Baby Carriers","in":"Baby Gear"},
+{"id":"707086","slug":"baby-gear","name":"Baby Gear","in":"Kids"},
+{"id":"707095","slug":"baby-cots","name":"Baby Cots","in":"Baby Gear"},
+{"id":"707096","slug":"baby-swings","name":"Baby Swings","in":"Baby Gear"},
+{"id":"707011","slug":"babysitters","name":"Babysitters","in":"Domestic Help"},
+{"id":"708222","slug":"bags-cases","name":"Bags & Cases","in":"Cameras & Accessories"},
+{"id":"707106","slug":"basins","name":"Basins","in":"Bathroom Accessories"},
+{"id":"708325","slug":"baking-equipments","name":"Baking Equipments","in":"Food & Restaurants"},
+{"id":"707087","slug":"bath-and-diapers","name":"Bath & Diapers","in":"Kids"},
+{"id":"706500","slug":"bags","name":"Bags","in":"Fashion & Beauty"},
+{"id":"707109","slug":"bath-tubs","name":"Bath Tubs","in":"Bathroom Accessories"},
+{"id":"707107","slug":"bath-cabinets","name":"Bath Cabinets","in":"Bathroom Accessories"},
+{"id":"707108","slug":"bath-towels","name":"Bath Towels","in":"Bathroom Accessories"},
+{"id":"707105","slug":"bathroom-accessories","name":"Bathroom Accessories","in":"Furniture & Home Decor"},
+{"id":"707122","slug":"bean-bags","name":"Bean Bags","in":"Sofa & Chairs"},
+{"id":"708277","slug":"batteries","name":"Batteries","in":"Generators, UPS & Power Solutions"},
+{"id":"708312","slug":"beauty-salons","name":"Beauty Salons","in":"Business for Sale"},
+{"id":"707041","slug":"bearings","name":"Bearings","in":"Spare Parts"},
+{"id":"707127","slug":"bed-sheets","name":"Bed Sheets","in":"Beds & Wardrobes"},
+{"id":"707123","slug":"beds","name":"Beds","in":"Beds & Wardrobes"},
+{"id":"1591","slug":"beds-wardrobes","name":"Beds & Wardrobes","in":"Furniture & Home Decor"},
+{"id":"707018","slug":"beauty-spa","name":"Beauty & Spa","in":"Health & Beauty"},
+{"id":"707063","slug":"bicycle-air-pumps","name":"Bicycle Air Pumps","in":"Bikes Accessories"},
+{"id":"706003","slug":"belts","name":"Belts","in":"Fashion Accessories"},
+{"id":"1415","slug":"bicycles","name":"Bicycles","in":"Bikes"},
+{"id":"707132","slug":"benches","name":"Benches","in":"Garden & Outdoor"},
+{"id":"707065","slug":"bike-covers","name":"Bike Covers","in":"Bikes Accessories"},
+{"id":"707070","slug":"bike-locks","name":"Bike Locks","in":"Bikes Accessories"},
+{"id":"707066","slug":"bike-gloves","name":"Bike Gloves","in":"Bikes Accessories"},
+{"id":"707062","slug":"bikes-accessories","name":"Bikes Accessories","in":"Bikes"},
+{"id":"707069","slug":"bike-jackets","name":"Bike Jackets","in":"Bikes Accessories"},
+{"id":"707033","slug":"bikes-electric-bikes","name":"Electric Bikes","in":"Bikes & Motorcycles"},
+{"id":"707034","slug":"bikes-sports-heavy-bikes","name":"Sports & Heavy Bikes","in":"Bikes & Motorcycles"},
+{"id":"707036","slug":"bikes-cruisers","name":"Cruisers","in":"Bikes & Motorcycles"},
+{"id":"707035","slug":"bikes-cafe-racers","name":"Cafe Racers","in":"Bikes & Motorcycles"},
+{"id":"707038","slug":"bikes-others","name":"Other Motorcycles","in":"Bikes & Motorcycles"},
+{"id":"1898","slug":"bikes","name":"Bikes"},
+{"id":"707037","slug":"bikes-trail","name":"Trail","in":"Bikes & Motorcycles"},
+{"id":"708218","slug":"binoculars","name":"Binoculars","in":"Cameras & Accessories"},
+{"id":"708111","slug":"birds-accessories","name":"Birds Accessories","in":"Pet Food & Accessories"},
+{"id":"707032","slug":"bikes-standard","name":"Standard Bikes","in":"Bikes & Motorcycles"},
+{"id":"708110","slug":"birds-food","name":"Birds Food","in":"Pet Food & Accessories"},
+{"id":"137","slug":"birds","name":"Other Birds","in":"Animals"},
+{"id":"707128","slug":"blankets-comforters","name":"Blankets & Comforters","in":"Beds & Wardrobes"},
+{"id":"708288","slug":"blenders","name":"Blenders","in":"Kitchen Appliances"},
+{"id":"707152","slug":"blinds","name":"Blinds","in":"Curtains & Blinds"},
+{"id":"708370","slug":"blood-pressure-monitors","name":"Blood Pressure Monitors","in":"Medical & Pharma"},
+{"id":"707076","slug":"bmx-bikes","name":"BMX Bikes","in":"Bicycles"},
+{"id":"767","slug":"books-sports-hobbies","name":"Books, Sports & Hobbies"},
+{"id":"453","slug":"books-magazines","name":"Books & Magazines","in":"Books, Sports & Hobbies"},
+{"id":"1950","slug":"boats","name":"Boats","in":"Vehicles"},
+{"id":"707050","slug":"brakes","name":"Brakes","in":"Spare Parts"},
+{"id":"707080","slug":"books","name":"Books","in":"Books & Magazines"},
+{"id":"708380","slug":"breast-pumps","name":"Breast Pumps","in":"Medical & Pharma"},
+{"id":"706502","slug":"bridals","name":"Bridals","in":"Wedding"},
+{"id":"708108","slug":"brooders","name":"Brooders","in":"Pet Food & Accessories"},
+{"id":"706008","slug":"brushes","name":"Brushes","in":"Makeup"},
+{"id":"708094","slug":"buffalos","name":"Buffalos","in":"Livestock"},
+{"id":"708350","slug":"bulldozers","name":"Bulldozers","in":"Construction & Heavy Machinery"},
+{"id":"708095","slug":"bulls","name":"Bulls","in":"Livestock"},
+{"id":"85","slug":"buses-vans-trucks","name":"Buses, Vans & Trucks","in":"Vehicles"},
+{"id":"1981","slug":"business-industrial-agriculture","name":"Business, Industrial & Agriculture"},
+{"id":"1997","slug":"business-for-sale","name":"Business for Sale","in":"Business, Industrial & Agriculture"},
+{"id":"707084","slug":"calculators","name":"Calculators","in":"Books & Magazines"},
+{"id":"708096","slug":"camels","name":"Camels","in":"Livestock"},
+{"id":"707002","slug":"camera-installation","name":"Camera Installation","in":"Services"},
+{"id":"708224","slug":"camera-batteries","name":"Camera Batteries","in":"Cameras & Accessories"},
+{"id":"727","slug":"cameras-accessories","name":"Cameras & Accessories","in":"Electronics & Home Appliances"},
+{"id":"708220","slug":"camera-lenses","name":"Camera Lenses","in":"Cameras & Accessories"},
+{"id":"706000","slug":"caps","name":"Caps","in":"Fashion Accessories"},
+{"id":"708254","slug":"car-audiovideo","name":"Car Audio/Video","in":"Video-Audios"},
+{"id":"2036","slug":"car-rental","name":"Car Rental","in":"Services"},
+{"id":"707161","slug":"candles","name":"Candles","in":"Home Decoration"},
+{"id":"707097","slug":"car-seats","name":"Car Seats","in":"Baby Gear"},
+{"id":"707003","slug":"car-services","name":"Car Services","in":"Services"},
+{"id":"707024","slug":"carpenters","name":"Carpenters","in":"Home & Office Repair"},
+{"id":"707040","slug":"carburetors","name":"Carburetors","in":"Spare Parts"},
+{"id":"707148","slug":"carpets","name":"Carpets","in":"Rugs & Carpets"},
+{"id":"707017","slug":"carpool","name":"Carpool","in":"Drivers & Taxi"},
+{"id":"2027","slug":"cars-accessories","name":"Cars Accessories","in":"Vehicles"},
+{"id":"86","slug":"cars-on-installments","name":"Cars on Installments","in":"Vehicles"},
+{"id":"708102","slug":"cat-accessories","name":"Cat Accessories","in":"Pet Food & Accessories"},
+{"id":"84","slug":"cars","name":"Cars","in":"Vehicles"},
+{"id":"708252","slug":"cassette-players-recorders","name":"Cassette Players & Recorders","in":"Video-Audios"},
+{"id":"2047","slug":"catering-restaurant","name":"Catering & Restaurant","in":"Services"},
+{"id":"708101","slug":"cat-food","name":"Cat Food","in":"Pet Food & Accessories"},
+{"id":"707049","slug":"chain-covers-and-sprockets","name":"Chain, Covers & Sprockets","in":"Spare Parts"},
+{"id":"138","slug":"cats","name":"Cats","in":"Animals"},
+{"id":"708216","slug":"cctv-cameras","name":"CCTV Cameras","in":"Cameras & Accessories"},
+{"id":"708250","slug":"cddvd-players","name":"CD/DVD Players","in":"Video-Audios"},
+{"id":"707120","slug":"chairs","name":"Chairs","in":"Sofa & Chairs"},
+{"id":"707162","slug":"chandeliers","name":"Chandeliers","in":"Home Decoration"},
+{"id":"1462","slug":"chargers","name":"Chargers","in":"Accessories"},
+{"id":"1460","slug":"charging-cables","name":"Charging Cables","in":"Accessories"},
+{"id":"708290","slug":"choppers","name":"Choppers","in":"Kitchen Appliances"},
+{"id":"708331","slug":"chillers","name":"Chillers","in":"Food & Restaurants"},
+{"id":"708319","slug":"clinics","name":"Clinics","in":"Business for Sale"},
+{"id":"642","slug":"clothes","name":"Clothes","in":"Fashion & Beauty"},
+{"id":"52","slug":"clerical-administration","name":"Clerical & Administration Jobs","in":"Jobs"},
+{"id":"708298","slug":"coffee-tea-machines","name":"Coffee & Tea Machines","in":"Kitchen Appliances"},
+{"id":"707047","slug":"clutches","name":"Clutches","in":"Spare Parts"},
+{"id":"708381","slug":"commode-chairs","name":"Commode Chairs","in":"Medical & Pharma"},
+{"id":"708348","slug":"compactors","name":"Compactors","in":"Construction & Heavy Machinery"},
+{"id":"708205","slug":"computer-components","name":"Computer Components","in":"Computers & Accessories"},
+{"id":"708204","slug":"computer-laptop-accessories","name":"Computer & Laptop Accessories","in":"Computers & Accessories"},
+{"id":"443","slug":"computers-accessories","name":"Computers & Accessories","in":"Electronics & Home Appliances"},
+{"id":"708341","slug":"concrete-mixers","name":"Concrete Mixers","in":"Construction & Heavy Machinery"},
+{"id":"708347","slug":"concrete-cutters","name":"Concrete Cutters","in":"Construction & Heavy Machinery"},
+{"id":"708338","slug":"concrete-grinders","name":"Concrete Grinders","in":"Construction & Heavy Machinery"},
+{"id":"708344","slug":"construction-lifters","name":"Construction Lifters","in":"Construction & Heavy Machinery"},
+{"id":"1989","slug":"construction-heavy-machinery","name":"Construction & Heavy Machinery","in":"Business, Industrial & Agriculture"},
+{"id":"707005","slug":"consultancy-services","name":"Consultancy Services","in":"Services"},
+{"id":"708337","slug":"construction-material","name":"Construction Material","in":"Construction & Heavy Machinery"},
+{"id":"707004","slug":"construction-services","name":"Construction Services","in":"Services"},
+{"id":"708213","slug":"controllers","name":"Controllers","in":"Games & Entertainment"},
+{"id":"696902","slug":"content-writing","name":"Content Writing Jobs","in":"Jobs"},
+{"id":"1461","slug":"converters","name":"Converters","in":"Accessories"},
+{"id":"708296","slug":"cookers","name":"Electric Cookers","in":"Kitchen Appliances"},
+{"id":"707012","slug":"cooks","name":"Cooks","in":"Domestic Help"},
+{"id":"708317","slug":"cosmetic-jewellery-shops","name":"Cosmetic & Jewellery Shops","in":"Business for Sale"},
+{"id":"708097","slug":"cows","name":"Cows","in":"Livestock"},
+{"id":"708343","slug":"cranes","name":"Cranes","in":"Construction & Heavy Machinery"},
+{"id":"708334","slug":"crockery-cutlery","name":"Crockery & Cutlery","in":"Food & Restaurants"},
+{"id":"1471","slug":"covers-cases","name":"Covers & Cases","in":"Accessories"},
+{"id":"706006","slug":"cufflinks","name":"Cufflinks","in":"Fashion Accessories"},
+{"id":"708357","slug":"crops","name":"Crops","in":"Agriculture"},
+{"id":"1956","slug":"curtains-blinds","name":"Curtains & Blinds","in":"Furniture & Home Decor"},
+{"id":"707151","slug":"curtains","name":"Curtains","in":"Curtains & Blinds"},
+{"id":"707153","slug":"curtain-accessories","name":"Curtain Accessories","in":"Curtains & Blinds"},
+{"id":"708387","slug":"currency-counting-machines","name":"Currency Counting Machines","in":"Trade & Industrial Machinery"},
+{"id":"707119","slug":"cushions","name":"Cushions","in":"Sofa & Chairs"},
+{"id":"707046","slug":"cylinders","name":"Cylinders","in":"Spare Parts"},
+{"id":"164","slug":"customer-service","name":"Customer Service Jobs","in":"Jobs"},
+{"id":"707163","slug":"decorative-trays","name":"Decorative Trays","in":"Home Decoration"},
+{"id":"707027","slug":"deep-cleaning","name":"Deep Cleaning","in":"Home & Office Repair"},
+{"id":"708333","slug":"delivery-bags","name":"Delivery Bags","in":"Food & Restaurants"},
+{"id":"708200","slug":"desktops","name":"Desktops","in":"Computers & Accessories"},
+{"id":"696903","slug":"delivery-riders","name":"Delivery Riders Jobs","in":"Jobs"},
+{"id":"707082","slug":"dictionaries","name":"Dictionaries","in":"Books & Magazines"},
+{"id":"708215","slug":"digital-cameras","name":"Digital Cameras","in":"Cameras & Accessories"},
+{"id":"708247","slug":"digital-recorders","name":"Digital Recorders","in":"Video-Audios"},
+{"id":"708231","slug":"dish-antennas","name":"Dish Antennas","in":"Televisions & Accessories"},
+{"id":"718173","slug":"crockery-and-dinner-sets","name":"Crockery & Dinner Sets","in":"Kitchen Essentials"},
+{"id":"708305","slug":"dishwashers","name":"Dishwashers","in":"Kitchen Appliances"},
+{"id":"708104","slug":"dog-accessories","name":"Dog Accessories","in":"Pet Food & Accessories"},
+{"id":"139","slug":"dogs","name":"Dogs","in":"Animals"},
+{"id":"708103","slug":"dog-food","name":"Dog Food","in":"Pet Food & Accessories"},
+{"id":"708339","slug":"drill-machines","name":"Drill Machines","in":"Construction & Heavy Machinery"},
+{"id":"708090","slug":"doves","name":"Doves","in":"Animals"},
+{"id":"2038","slug":"domestic-staff","name":"Domestic Staff Jobs","in":"Jobs"},
+{"id":"356","slug":"drivers-taxi","name":"Drivers & Taxi","in":"Services"},
+{"id":"707015","slug":"drivers","name":"Drivers","in":"Drivers & Taxi"},
+{"id":"708092","slug":"ducks","name":"Ducks","in":"Animals"},
+{"id":"708217","slug":"drones","name":"Drones","in":"Cameras & Accessories"},
+{"id":"708352","slug":"dump-truck","name":"Dump Truck","in":"Construction & Heavy Machinery"},
+{"id":"1429","slug":"education-classes","name":"Tuitions & Academies","in":"Services"},
+{"id":"1470","slug":"earphones","name":"Earphones","in":"Accessories"},
+{"id":"706014","slug":"eastern","name":"Eastern","in":"Clothes"},
+{"id":"53","slug":"education","name":"Education Jobs","in":"Jobs"},
+{"id":"707077","slug":"electric-bicycles","name":"Electric Bicycles","in":"Bicycles"},
+{"id":"708294","slug":"electric-kettles","name":"Electric Kettles","in":"Kitchen Appliances"},
+{"id":"707022","slug":"electricians","name":"Electricians","in":"Home & Office Repair"},
+{"id":"523","slug":"electronics-computer-repair","name":"Electronics & Computer Repair","in":"Services"},
+{"id":"708402","slug":"embroidery-machines","name":"Embroidery Machines","in":"Trade & Industrial Machinery"},
+{"id":"300","slug":"event-services","name":"Event Services","in":"Services"},
+{"id":"99","slug":"electronics-home-appliances","name":"Electronics & Home Appliances"},
+{"id":"708346","slug":"excavators","name":"Excavators","in":"Construction & Heavy Machinery"},
+{"id":"707054","slug":"exhausts","name":"Exhausts","in":"Spare Parts"},
+{"id":"696904","slug":"engineering","name":"Engineering Jobs","in":"Jobs"},
+{"id":"706009","slug":"eyes","name":"Eyes","in":"Makeup"},
+{"id":"1472","slug":"external-memory","name":"External Memory","in":"Accessories"},
+{"id":"706010","slug":"face","name":"Face","in":"Makeup"},
+{"id":"2005","slug":"farm-fresh-food","name":"Farm & Fresh Food","in":"Services"},
+{"id":"708259","slug":"fans","name":"Fans","in":"Electronics & Home Appliances"},
+{"id":"708355","slug":"farm-machinery-and-equipments","name":"Farm, Machinery and Equipments","in":"Agriculture"},
+{"id":"87","slug":"fashion-beauty","name":"Fashion & Beauty"},
+{"id":"708093","slug":"fertile-eggs","name":"Fertile Eggs","in":"Animals"},
+{"id":"708089","slug":"finches","name":"Finches","in":"Animals"},
+{"id":"1293","slug":"fish-aquariums","name":"Fish","in":"Animals"},
+{"id":"707019","slug":"fitness-trainers","name":"Fitness Trainers","in":"Health & Beauty"},
+{"id":"708221","slug":"flash-guns","name":"Flash Guns","in":"Cameras & Accessories"},
+{"id":"708105","slug":"fish-food","name":"Fish Food","in":"Pet Food & Accessories"},
+{"id":"707171","slug":"flooring","name":"Flooring","in":"Home Decoration"},
+{"id":"707078","slug":"folding-bikes","name":"Folding Bikes","in":"Bicycles"},
+{"id":"708326","slug":"food-display-counters","name":"Food Display Counters","in":"Food & Restaurants"},
+{"id":"1982","slug":"food-restaurants","name":"Food & Restaurants","in":"Business, Industrial & Agriculture"},
+{"id":"708286","slug":"food-factory","name":"Food Factory","in":"Kitchen Appliances"},
+{"id":"708332","slug":"food-stalls","name":"Food Stalls","in":"Food & Restaurants"},
+{"id":"224","slug":"footwear","name":"Footwear","in":"Fashion & Beauty"},
+{"id":"708308","slug":"food-steamers","name":"Food Steamers","in":"Kitchen Appliances"},
+{"id":"706504","slug":"formals","name":"Formals","in":"Wedding"},
+{"id":"707144","slug":"frames","name":"Frames","in":"Painting & Mirrors"},
+{"id":"706501","slug":"fragrance","name":"Fragrance","in":"Fashion & Beauty"},
+{"id":"708320","slug":"franchises","name":"Franchises","in":"Business for Sale"},
+{"id":"708279","slug":"freezers","name":"Freezers","in":"Refrigerators & Freezers"},
+{"id":"1617","slug":"fridges-freezers","name":"Refrigerators & Freezers","in":"Electronics & Home Appliances"},
+{"id":"708328","slug":"fryers","name":"Fryers","in":"Food & Restaurants"},
+{"id":"707055","slug":"fuel-tanks","name":"Fuel Tanks","in":"Spare Parts"},
+{"id":"628","slug":"furniture-home-decor","name":"Furniture & Home Decor"},
+{"id":"708330","slug":"fruit-vegetable-machines","name":"Fruit & Vegetable Machines","in":"Food & Restaurants"},
+{"id":"93","slug":"games-entertainment","name":"Games & Entertainment","in":"Electronics & Home Appliances"},
+{"id":"708214","slug":"gaming-accessories","name":"Gaming Accessories","in":"Games & Entertainment"},
+{"id":"708211","slug":"gaming-consoles","name":"Gaming Consoles","in":"Games & Entertainment"},
+{"id":"708202","slug":"gaming-pcs","name":"Gaming PCs","in":"Computers & Accessories"},
+{"id":"1958","slug":"garden-outdoor","name":"Garden & Outdoor","in":"Furniture & Home Decor"},
+{"id":"1943","slug":"generators-ups-power-solutions","name":"Generators, UPS & Power Solutions","in":"Electronics & Home Appliances"},
+{"id":"708272","slug":"generators","name":"Generators","in":"Generators, UPS & Power Solutions"},
+{"id":"708262","slug":"geysers","name":"Geysers","in":"Heaters & Geysers"},
+{"id":"707028","slug":"geyser-services","name":"Geyser Services","in":"Home & Office Repair"},
+{"id":"708321","slug":"gift-toy-shops","name":"Gift & Toy Shops","in":"Business for Sale"},
+{"id":"708227","slug":"gimbles-stablizers","name":"Gimbles & Stablizers","in":"Cameras & Accessories"},
+{"id":"708379","slug":"glucometers","name":"Glucometers","in":"Medical & Pharma"},
+{"id":"706005","slug":"gloves","name":"Gloves","in":"Fashion Accessories"},
+{"id":"708098","slug":"goats","name":"Goats","in":"Livestock"},
+{"id":"696905","slug":"graphic-design","name":"Graphic Design Jobs","in":"Jobs"},
+{"id":"708291","slug":"grills","name":"Grills","in":"Kitchen Appliances"},
+{"id":"706503","slug":"grooms","name":"Grooms","in":"Wedding"},
+{"id":"708313","slug":"grocery-stores","name":"Grocery Stores","in":"Business for Sale"},
+{"id":"771","slug":"gym-fitness","name":"Gym & Fitness","in":"Books, Sports & Hobbies"},
+{"id":"706505","slug":"hair-care","name":"Hair Care","in":"Skin & Hair"},
+{"id":"707051","slug":"handle-bars-and-grips","name":"Handle Bars & Grips","in":"Spare Parts"},
+{"id":"707164","slug":"handicrafts","name":"Handicrafts","in":"Home Decoration"},
+{"id":"708318","slug":"gyms","name":"Gyms","in":"Business for Sale"},
+{"id":"707020","slug":"health-services","name":"Health Services","in":"Health & Beauty"},
+{"id":"741","slug":"health-beauty","name":"Health & Beauty","in":"Services"},
+{"id":"708369","slug":"hearing-aids","name":"Hearing Aids","in":"Medical & Pharma"},
+{"id":"1469","slug":"headphones","name":"Headphones","in":"Accessories"},
+{"id":"708261","slug":"heaters","name":"Heaters","in":"Heaters & Geysers"},
+{"id":"708260","slug":"heaters-geysers","name":"Heaters & Geysers","in":"Electronics & Home Appliances"},
+{"id":"708263","slug":"heating-rods","name":"Heating Rods","in":"Heaters & Geysers"},
+{"id":"707067","slug":"helmets","name":"Helmets","in":"Bikes Accessories"},
+{"id":"708109","slug":"hen-cages","name":"Hen Cages","in":"Pet Food & Accessories"},
+{"id":"1959","slug":"hens-aseel","name":"Hens","in":"Animals"},
+{"id":"706016","slug":"hijabs-and-abayas","name":"Hijabs & Abayas","in":"Clothes"},
+{"id":"707098","slug":"high-chairs","name":"High Chairs","in":"Baby Gear"},
+{"id":"708299","slug":"hobs","name":"Hobs","in":"Kitchen Appliances"},
+{"id":"575","slug":"home-decoration","name":"Home Decoration","in":"Furniture & Home Decor"},
+{"id":"2035","slug":"home-office-repair","name":"Home & Office Repair","in":"Services"},
+{"id":"708242","slug":"home-theater-systems","name":"Home Theater Systems","in":"Video-Audios"},
+{"id":"708303","slug":"hoods","name":"Hoods","in":"Kitchen Appliances"},
+{"id":"2022","slug":"horses","name":"Horses","in":"Animals"},
+{"id":"707056","slug":"horns","name":"Horns","in":"Spare Parts"},
+{"id":"708314","slug":"hotels-restaurants","name":"Hotels & Restaurants","in":"Business for Sale"},
+{"id":"708297","slug":"hot-plates","name":"Hot Plates","in":"Kitchen Appliances"},
+{"id":"1719","slug":"houses","name":"Houses","in":"Property for Rent"},
+{"id":"1721","slug":"houses","name":"Houses","in":"Property for Sale"},
+{"id":"1439","slug":"hotels-tourism","name":"Hotels & Tourism Jobs","in":"Jobs"},
+{"id":"1437","slug":"human-resources","name":"Human Resources Jobs","in":"Jobs"},
+{"id":"707075","slug":"hybrid-bikes","name":"Hybrid Bikes","in":"Bicycles"},
+{"id":"708335","slug":"ice-cream-machines","name":"Ice cream Machines","in":"Food & Restaurants"},
+{"id":"708107","slug":"incubators","name":"Incubators","in":"Pet Food & Accessories"},
+{"id":"707165","slug":"indoor-fountains","name":"Indoor Fountains","in":"Home Decoration"},
+{"id":"708389","slug":"industry-laser-machines","name":"Industry Laser Machines","in":"Trade & Industrial Machinery"},
+{"id":"707006","slug":"insurance-services","name":"Insurance Services","in":"Services"},
+{"id":"708210","slug":"inks-toners","name":"Inks & Toners","in":"Computers & Accessories"},
+{"id":"696906","slug":"internships","name":"Internships Jobs","in":"Jobs"},
+{"id":"708232","slug":"iptv","name":"IPTV","in":"Televisions & Accessories"},
+{"id":"708268","slug":"irons-steamers","name":"Irons & Steamers","in":"Electronics & Home Appliances"},
+{"id":"708269","slug":"irons","name":"Irons","in":"Irons & Steamers"},
+{"id":"56","slug":"it-networking","name":"IT & Networking Jobs","in":"Jobs"},
+{"id":"1974","slug":"jewellery","name":"Jewellery","in":"Fashion & Beauty"},
+{"id":"4","slug":"jobs","name":"Jobs"},
+{"id":"708285","slug":"juicers","name":"Juicers","in":"Kitchen Appliances"},
+{"id":"235","slug":"kids-accessories","name":"Kids Accessories","in":"Kids"},
+{"id":"707090","slug":"kids-cars","name":"Kids Cars","in":"Kids Vehicles"},
+{"id":"707089","slug":"kids-bikes","name":"Kids Bikes","in":"Kids Vehicles"},
+{"id":"706018","slug":"kids-clothes","name":"Kids Clothes","in":"Clothes"},
+{"id":"707100","slug":"kids-costumes","name":"Kids Costumes"},
+{"id":"707088","slug":"kids-clothing","name":"Kids Clothing"},
+{"id":"707101","slug":"kids-clothes","name":"Kids Clothes"},
+{"id":"707091","slug":"kids-cycles","name":"Kids Cycles","in":"Kids Vehicles"},
+{"id":"231","slug":"kids-furniture","name":"Kids Furniture"},
+{"id":"707092","slug":"kids-scooties","name":"Kids Scooties","in":"Kids Vehicles"},
+{"id":"1979","slug":"kids-vehicles","name":"Kids Vehicles","in":"Kids"},
+{"id":"707102","slug":"kids-shoes","name":"Kids Shoes"},
+{"id":"707103","slug":"kids-uniforms","name":"Kids Uniforms"},
+{"id":"88","slug":"kids","name":"Kids"},
+{"id":"1930","slug":"kitchen-appliances","name":"Kitchen Appliances","in":"Electronics & Home Appliances"},
+{"id":"708401","slug":"knitting-machines","name":"Knitting Machines","in":"Trade & Industrial Machinery"},
+{"id":"707166","slug":"lamps","name":"Lamps","in":"Home Decoration"},
+{"id":"1727","slug":"land-plots","name":"Land & Plots","in":"Property for Rent"},
+{"id":"40","slug":"land-plots","name":"Land & Plots","in":"Property for Sale"},
+{"id":"708203","slug":"laptops","name":"Laptops","in":"Electronics & Home Appliances"},
+{"id":"708396","slug":"lathe-machines","name":"Lathe Machines","in":"Trade & Industrial Machinery"},
+{"id":"707052","slug":"levers","name":"Levers","in":"Spare Parts"},
+{"id":"708377","slug":"lighting-medical","name":"Lighting - Medical","in":"Medical & Pharma"},
+{"id":"707045","slug":"lighting","name":"Lighting","in":"Spare Parts"},
+{"id":"706011","slug":"lips","name":"Lips","in":"Makeup"},
+{"id":"708397","slug":"liquid-filling-machines","name":"Liquid Filling Machines","in":"Trade & Industrial Machinery"},
+{"id":"1960","slug":"livestock","name":"Livestock","in":"Animals"},
+{"id":"708340","slug":"loaders","name":"Loaders","in":"Construction & Heavy Machinery"},
+{"id":"707081","slug":"magazines","name":"Magazines","in":"Books & Magazines"},
+{"id":"354","slug":"maids-domestic-help","name":"Domestic Help","in":"Services"},
+{"id":"707010","slug":"maids","name":"Maids","in":"Domestic Help"},
+{"id":"1973","slug":"make-up","name":"Makeup","in":"Fashion & Beauty"},
+{"id":"731","slug":"manufacturing","name":"Manufacturing","in":"Jobs"},
+{"id":"708398","slug":"marking-machines","name":"Marking Machines","in":"Trade & Industrial Machinery"},
+{"id":"1433","slug":"marketing","name":"Marketing Jobs","in":"Jobs"},
+{"id":"707149","slug":"mats","name":"Mats","in":"Rugs & Carpets"},
+{"id":"707124","slug":"mattresses","name":"Mattresses","in":"Beds & Wardrobes"},
+{"id":"707125","slug":"mattress-covers","name":"Mattress Covers","in":"Beds & Wardrobes"},
+{"id":"708304","slug":"meat-grinders","name":"Meat Grinders","in":"Kitchen Appliances"},
+{"id":"2018","slug":"medical-pharma","name":"Medical & Pharma","in":"Business, Industrial & Agriculture"},
+{"id":"708383","slug":"medical-scrubs","name":"Medical Scrubs","in":"Medical & Pharma"},
+{"id":"708113","slug":"medicines","name":"Medicines","in":"Pet Food & Accessories"},
+{"id":"708378","slug":"medicines","name":"Medicines","in":"Medical & Pharma"},
+{"id":"2037","slug":"medical","name":"Medical Jobs","in":"Jobs"},
+{"id":"708384","slug":"microscopes","name":"Microscopes","in":"Medical & Pharma"},
+{"id":"708241","slug":"microphones","name":"Microphones","in":"Video-Audios"},
+{"id":"708280","slug":"mini","name":"Mini","in":"Refrigerators & Freezers"},
+{"id":"708284","slug":"microwaves","name":"Microwaves","in":"Microwaves & Ovens"},
+{"id":"708282","slug":"microwaves-ovens","name":"Microwaves & Ovens","in":"Electronics & Home Appliances"},
+{"id":"707145","slug":"mirror-lights","name":"Mirror Lights","in":"Painting & Mirrors"},
+{"id":"708293","slug":"mixers","name":"Mixers","in":"Kitchen Appliances"},
+{"id":"707146","slug":"mirrors","name":"Mirrors","in":"Painting & Mirrors"},
+{"id":"1453","slug":"mobile-phones","name":"Mobile Phones","in":"Mobiles"},
+{"id":"708310","slug":"mobile-shops","name":"Mobile Shops","in":"Business for Sale"},
+{"id":"1465","slug":"mobile-stands","name":"Mobile Stands","in":"Accessories"},
+{"id":"708390","slug":"molding-machines","name":"Molding Machines","in":"Trade & Industrial Machinery"},
+{"id":"1411","slug":"mobiles","name":"Mobiles"},
+{"id":"708353","slug":"motor-graders","name":"Motor Graders","in":"Construction & Heavy Machinery"},
+{"id":"707043","slug":"motorcycle-batteries","name":"Motorcycle Batteries","in":"Spare Parts"},
+{"id":"81","slug":"motorcycles","name":"Bikes & Motorcycles","in":"Bikes"},
+{"id":"707074","slug":"mountain-bikes","name":"Mountain Bikes","in":"Bicycles"},
+{"id":"1427","slug":"movers-packers","name":"Movers & Packers","in":"Services"},
+{"id":"714","slug":"musical-instruments","name":"Musical Instruments","in":"Books, Sports & Hobbies"},
+{"id":"706012","slug":"nails","name":"Nails","in":"Makeup"},
+{"id":"708208","slug":"networking","name":"Networking","in":"Computers & Accessories"},
+{"id":"708373","slug":"nebulizers","name":"Nebulizers","in":"Medical & Pharma"},
+{"id":"707158","slug":"office-cabinets","name":"Office Cabinets","in":"Office Furniture"},
+{"id":"707013","slug":"nursing-staff","name":"Nursing Staff","in":"Domestic Help"},
+{"id":"707154","slug":"office-chairs","name":"Office Chairs","in":"Office Furniture"},
+{"id":"2028","slug":"office-furniture","name":"Office Furniture","in":"Furniture & Home Decor"},
+{"id":"707155","slug":"office-sofas","name":"Office Sofas","in":"Office Furniture"},
+{"id":"707156","slug":"office-tables","name":"Office Tables","in":"Office Furniture"},
+{"id":"707064","slug":"oils-lubricants","name":"Oils / Lubricants","in":"Bikes Accessories"},
+{"id":"1737","slug":"online","name":"Online Jobs","in":"Jobs"},
+{"id":"1473","slug":"other-accessories","name":"Other Accessories","in":"Accessories"},
+{"id":"708360","slug":"other-agriculture","name":"Other Agriculture","in":"Agriculture"},
+{"id":"708112","slug":"other-animal-food-accessories","name":"Other Animal Food & Accessories","in":"Pet Food & Accessories"},
+{"id":"707115","slug":"other-bathroom-accessories","name":"Other Bathroom Accessories","in":"Bathroom Accessories"},
+{"id":"140","slug":"other-animals","name":"Other Animals","in":"Animals"},
+{"id":"707129","slug":"other-bedding-accessories","name":"Other Bedding Accessories","in":"Beds & Wardrobes"},
+{"id":"707099","slug":"other-baby-gear","name":"Other Baby Gear","in":"Baby Gear"},
+{"id":"707079","slug":"other-bicycles","name":"Other Bicycles","in":"Bicycles"},
+{"id":"707072","slug":"other-bike-accessories","name":"Other Bike Accessories","in":"Bikes Accessories"},
+{"id":"708404","slug":"other-business-industrial-machines","name":"Other Business & Industrial Machines","in":"Trade & Industrial Machinery"},
+{"id":"2000","slug":"other-business-industry","name":"Other Business & Industry","in":"Business, Industrial & Agriculture"},
+{"id":"708324","slug":"other-businesses","name":"Other Businesses","in":"Business for Sale"},
+{"id":"707014","slug":"other-domestic-help","name":"Other Domestic Help","in":"Domestic Help"},
+{"id":"708228","slug":"other-cameras-accessories","name":"Other Cameras Accessories","in":"Cameras & Accessories"},
+{"id":"707175","slug":"other-decor-items","name":"Other Decor Items","in":"Home Decoration"},
+{"id":"2033","slug":"other-fashion","name":"Other Fashion","in":"Fashion & Beauty"},
+{"id":"755","slug":"other-hobbies","name":"Other Hobbies","in":"Books, Sports & Hobbies"},
+{"id":"708354","slug":"other-heavy-equipments","name":"Other Heavy Equipments","in":"Construction & Heavy Machinery"},
+{"id":"1417","slug":"other-home-appliances","name":"Other Home Appliances","in":"Electronics & Home Appliances"},
+{"id":"293","slug":"other-household-items","name":"Other Household Items","in":"Furniture & Home Decor"},
+{"id":"65","slug":"other-jobs","name":"Other Jobs","in":"Jobs"},
+{"id":"708309","slug":"other-kitchen-appliances","name":"Other Kitchen Appliances","in":"Kitchen Appliances"},
+{"id":"708385","slug":"other-medical-supplies","name":"Other Medical Supplies","in":"Medical & Pharma"},
+{"id":"706013","slug":"other-makeup-accessories","name":"Other Makeup Accessories","in":"Makeup"},
+{"id":"707159","slug":"other-office-furniture","name":"Other Office Furniture","in":"Office Furniture"},
+{"id":"707030","slug":"other-repair-services","name":"Other Repair Services","in":"Home & Office Repair"},
+{"id":"707141","slug":"other-outdoor-items","name":"Other Outdoor Items","in":"Garden & Outdoor"},
+{"id":"708336","slug":"other-restaurant-equipments","name":"Other Restaurant Equipments","in":"Food & Restaurants"},
+{"id":"625","slug":"other-services","name":"Other Services","in":"Services"},
+{"id":"707061","slug":"other-spare-parts","name":"Other Spare Parts","in":"Spare Parts"},
+{"id":"708239","slug":"other-tv-accessories","name":"Other TV Accessories","in":"Televisions & Accessories"},
+{"id":"80","slug":"other-vehicles","name":"Other Vehicles","in":"Vehicles"},
+{"id":"708255","slug":"other-video-audio","name":"Other Video - Audio","in":"Video-Audios"},
+{"id":"708100","slug":"others","name":"Others","in":"Livestock"},
+{"id":"707104","slug":"others","name":"Others"},
+{"id":"707138","slug":"outdoor-swings","name":"Outdoor Swings","in":"Garden & Outdoor"},
+{"id":"707134","slug":"outdoor-tables","name":"Outdoor Tables","in":"Garden & Outdoor"},
+{"id":"707133","slug":"outdoor-chairs","name":"Outdoor Chairs","in":"Garden & Outdoor"},
+{"id":"707135","slug":"outdoor-fountains","name":"Outdoor Fountains","in":"Garden & Outdoor"},
+{"id":"707136","slug":"outdoor-lights","name":"Outdoor Lights","in":"Garden & Outdoor"},
+{"id":"707137","slug":"outdoor-umbrellas","name":"Outdoor Umbrellas","in":"Garden & Outdoor"},
+{"id":"708327","slug":"ovens-tandoor","name":"Ovens & Tandoor","in":"Food & Restaurants"},
+{"id":"708376","slug":"x-ray-machines","name":"X-ray Machines","in":"Medical & Pharma"},
+{"id":"708386","slug":"woodworking-machines","name":"Woodworking Machines","in":"Trade & Industrial Machinery"},
+{"id":"708201","slug":"workstations","name":"Workstations","in":"Computers & Accessories"},
+{"id":"708365","slug":"wheelchairs","name":"Wheelchairs","in":"Medical & Pharma"},
+{"id":"706015","slug":"western","name":"Western","in":"Clothes"},
+{"id":"708392","slug":"welding-equipments","name":"Welding Equipments","in":"Trade & Industrial Machinery"},
+{"id":"1971","slug":"wedding","name":"Wedding","in":"Fashion & Beauty"},
+{"id":"522","slug":"web-development","name":"Web Development","in":"Services"},
+{"id":"707026","slug":"water-tank-cleaning","name":"Water Tank Cleaning","in":"Home & Office Repair"},
+{"id":"708292","slug":"water-purifiers","name":"Water Purifiers","in":"Kitchen Appliances"},
+{"id":"708349","slug":"water-pumps","name":"Water Pumps","in":"Construction & Heavy Machinery"},
+{"id":"708311","slug":"water-plants","name":"Water Plants","in":"Business for Sale"},
+{"id":"708281","slug":"water-dispensers","name":"Water Dispensers","in":"Electronics & Home Appliances"},
+{"id":"1970","slug":"watches","name":"Watches","in":"Fashion & Beauty"},
+{"id":"708265","slug":"washer","name":"Washer","in":"Washing Machines & Dryers"},
+{"id":"1615","slug":"washing-machines-dryers","name":"Washing Machines & Dryers","in":"Electronics & Home Appliances"},
+{"id":"708267","slug":"washer-dryer","name":"Washer & Dryer","in":"Washing Machines & Dryers"},
+{"id":"707130","slug":"wardrobes","name":"Wardrobes","in":"Beds & Wardrobes"},
+{"id":"707174","slug":"wall-lights","name":"Wall Lights","in":"Home Decoration"},
+{"id":"708237","slug":"wall-mounts","name":"Wall Mounts","in":"Televisions & Accessories"},
+{"id":"707172","slug":"wall-clocks","name":"Wall Clocks","in":"Home Decoration"},
+{"id":"707173","slug":"wall-hangings","name":"Wall Hangings","in":"Home Decoration"},
+{"id":"708372","slug":"walkers","name":"Walkers","in":"Medical & Pharma"},
+{"id":"708249","slug":"walkie-talkie","name":"Walkie Talkie","in":"Video-Audios"},
+{"id":"707009","slug":"video-photography","name":"Video & Photography","in":"Services"},
+{"id":"708226","slug":"video-lights","name":"Video Lights","in":"Cameras & Accessories"},
+{"id":"708219","slug":"video-cameras","name":"Video Cameras","in":"Cameras & Accessories"},
+{"id":"708212","slug":"video-games","name":"Video Games","in":"Games & Entertainment"},
+{"id":"5","slug":"vehicles","name":"Vehicles"},
+{"id":"707170","slug":"vases","name":"Vases","in":"Home Decoration"},
+{"id":"708302","slug":"vegetable-slicers","name":"Vegetable Slicers","in":"Kitchen Appliances"},
+{"id":"1289","slug":"vacation-rentals-guest-houses","name":"Vacation Rentals - Guest Houses","in":"Property for Rent"},
+{"id":"707114","slug":"vanity-units","name":"Vanity Units","in":"Bathroom Accessories"},
+{"id":"708273","slug":"ups","name":"UPS","in":"Generators, UPS & Power Solutions"},
+{"id":"708362","slug":"ultrasound-machines","name":"Ultrasound Machines","in":"Medical & Pharma"},
+{"id":"707060","slug":"tyres-and-tubes","name":"Tyres & Tubes","in":"Spare Parts"},
+{"id":"729","slug":"tv-video-audio","name":"Video-Audios","in":"Electronics & Home Appliances"},
+{"id":"708235","slug":"tv-cables","name":"TV Cables","in":"Televisions & Accessories"},
+{"id":"708238","slug":"tv-remotes","name":"TV Remotes","in":"Televisions & Accessories"},
+{"id":"708251","slug":"turntables-accessories","name":"Turntables & Accessories","in":"Video-Audios"},
+{"id":"1980","slug":"travel-visa","name":"Travel & Visa","in":"Services"},
+{"id":"708223","slug":"tripods-stands","name":"Tripods & Stands","in":"Cameras & Accessories"},
+{"id":"2019","slug":"trade-industrial","name":"Trade & Industrial Machinery","in":"Business, Industrial & Agriculture"},
+{"id":"1951","slug":"tractors-trailers","name":"Tractors & Trailers","in":"Vehicles"},
+{"id":"1977","slug":"toys","name":"Toys","in":"Kids"},
+{"id":"707113","slug":"toilets","name":"Toilets","in":"Bathroom Accessories"},
+{"id":"708295","slug":"toasters","name":"Toasters","in":"Kitchen Appliances"},
+{"id":"707167","slug":"tissue-boxes","name":"Tissue Boxes","in":"Home Decoration"},
+{"id":"708371","slug":"thermometers","name":"Thermometers","in":"Medical & Pharma"},
+{"id":"706002","slug":"ties","name":"Ties","in":"Fashion Accessories"},
+{"id":"708399","slug":"textile-machinery","name":"Textile Machinery","in":"Trade & Industrial Machinery"},
+{"id":"707140","slug":"tents-shades","name":"Tents & Shades","in":"Garden & Outdoor"},
+{"id":"708230","slug":"televisions","name":"Televisions","in":"Televisions & Accessories"},
+{"id":"708229","slug":"televisions-accessories","name":"Televisions & Accessories","in":"Electronics & Home Appliances"},
+{"id":"707068","slug":"tail-boxes","name":"Tail Boxes","in":"Bikes Accessories"},
+{"id":"707112","slug":"taps","name":"Taps","in":"Bathroom Accessories"},
+{"id":"1455","slug":"tablets","name":"Tablets","in":"Mobiles"},
+{"id":"707008","slug":"tailor-services","name":"Tailor Services","in":"Services"},
+{"id":"708329","slug":"tables-platforms","name":"Tables & Platforms","in":"Food & Restaurants"},
+{"id":"1954","slug":"tables-dining","name":"Tables & Dining","in":"Furniture & Home Decor"},
+{"id":"1978","slug":"swings-slides","name":"Swings & Slides","in":"Kids"},
+{"id":"707044","slug":"switches","name":"Switches","in":"Spare Parts"},
+{"id":"708363","slug":"surgical-masks","name":"Surgical Masks","in":"Medical & Pharma"},
+{"id":"708382","slug":"surgical-instruments","name":"Surgical Instruments","in":"Medical & Pharma"},
+{"id":"708375","slug":"surgical-gloves","name":"Surgical Gloves","in":"Medical & Pharma"},
+{"id":"706007","slug":"sunglasses","name":"Sunglasses","in":"Fashion Accessories"},
+{"id":"708287","slug":"stoves","name":"Stoves","in":"Kitchen Appliances"},
+{"id":"708270","slug":"steamers","name":"Steamers","in":"Irons & Steamers"},
+{"id":"707083","slug":"stationery-items","name":"Stationery Items","in":"Books & Magazines"},
+{"id":"707059","slug":"stands","name":"Stands","in":"Spare Parts"},
+{"id":"100","slug":"sports-equipment","name":"Sports Equipment","in":"Books, Sports & Hobbies"},
+{"id":"706017","slug":"sports-clothes","name":"Sports Clothes","in":"Clothes"},
+{"id":"708266","slug":"spin-dryer","name":"Spin Dryer","in":"Washing Machines & Dryers"},
+{"id":"82","slug":"spare-parts","name":"Spare Parts","in":"Vehicles"},
+{"id":"708245","slug":"speakers","name":"Speakers","in":"Video-Audios"},
+{"id":"1587","slug":"spare-parts","name":"Spare Parts","in":"Bikes"},
+{"id":"707057","slug":"speedometers","name":"Speedometers","in":"Spare Parts"},
+{"id":"708244","slug":"sound-bars","name":"Sound Bars","in":"Video-Audios"},
+{"id":"708274","slug":"solar-panels","name":"Solar Panels","in":"Solar Appliances"},
+{"id":"708275","slug":"solar-inverter","name":"Solar Inverter","in":"Solar Appliances"},
+{"id":"708276","slug":"solar-accessories","name":"Solar Accessories","in":"Solar Appliances"},
+{"id":"708207","slug":"softwares","name":"Softwares","in":"Computers & Accessories"},
+{"id":"707116","slug":"sofas","name":"Sofas","in":"Sofa & Chairs"},
+{"id":"707118","slug":"sofa-covers","name":"Sofa Covers","in":"Sofa & Chairs"},
+{"id":"1593","slug":"sofa-chairs","name":"Sofa & Chairs","in":"Furniture & Home Decor"},
+{"id":"706004","slug":"socks","name":"Socks","in":"Fashion Accessories"},
+{"id":"707117","slug":"sofa-beds","name":"Sofa Beds","in":"Sofa & Chairs"},
+{"id":"707111","slug":"soap-dispensers","name":"Soap Dispensers","in":"Bathroom Accessories"},
+{"id":"708316","slug":"snooker-clubs","name":"Snooker Clubs","in":"Business for Sale"},
+{"id":"708234","slug":"smd-screens","name":"Smd Screens"},
+{"id":"706506","slug":"skin-care","name":"Skin Care","in":"Skin & Hair"},
+{"id":"1972","slug":"skin-hair","name":"Skin & Hair","in":"Fashion & Beauty"},
+{"id":"1458","slug":"smart-watches","name":"Smart Watches","in":"Mobiles"},
+{"id":"708307","slug":"sinks","name":"Sinks","in":"Kitchen Appliances"},
+{"id":"707042","slug":"side-mirrors","name":"Side Mirrors","in":"Spare Parts"},
+{"id":"708361","slug":"silage","name":"Silage","in":"Agriculture"},
+{"id":"707169","slug":"showpieces","name":"Showpieces","in":"Home Decoration"},
+{"id":"707110","slug":"shower-cabins","name":"Shower Cabins","in":"Bathroom Accessories"},
+{"id":"1733","slug":"shops-offices-commercial-space","name":"Shops - Offices - Commercial Space","in":"Property for Sale"},
+{"id":"1731","slug":"shops-offices-commercial-space","name":"Shops - Offices - Commercial Space","in":"Property for Rent"},
+{"id":"707157","slug":"shelves-racks","name":"Shelves & Racks","in":"Office Furniture"},
+{"id":"708400","slug":"sewing-machines","name":"Sewing Machines","in":"Trade & Industrial Machinery"},
+{"id":"708099","slug":"sheep","name":"Sheep","in":"Livestock"},
+{"id":"708271","slug":"sewing-machines","name":"Sewing Machines","in":"Electronics & Home Appliances"},
+{"id":"619","slug":"services","name":"Services"},
+{"id":"708206","slug":"servers","name":"Servers","in":"Computers & Accessories"},
+{"id":"708356","slug":"seeds","name":"Seeds","in":"Agriculture"},
+{"id":"1467","slug":"selfie-sticks","name":"Selfie Sticks","in":"Accessories"},
+{"id":"696909","slug":"security","name":"Security Jobs","in":"Jobs"},
+{"id":"707053","slug":"seats","name":"Seats","in":"Spare Parts"},
+{"id":"1463","slug":"screens","name":"Screens","in":"Accessories"},
+{"id":"708395","slug":"sealing-machines","name":"Sealing Machines","in":"Trade & Industrial Machinery"},
+{"id":"707168","slug":"sculptures","name":"Sculptures","in":"Home Decoration"},
+{"id":"1464","slug":"screen-protectors","name":"Screen Protectors","in":"Accessories"},
+{"id":"708374","slug":"sanitizers","name":"Sanitizers","in":"Medical & Pharma"},
+{"id":"1413","slug":"scooters","name":"Scooty & Scooters","in":"Bikes"},
+{"id":"708301","slug":"sandwich-makers","name":"Sandwich Makers","in":"Kitchen Appliances"},
+{"id":"706001","slug":"scarves","name":"Scarves","in":"Fashion Accessories"},
+{"id":"62","slug":"sales","name":"Sales Jobs","in":"Jobs"},
+{"id":"707071","slug":"safe-guards","name":"Safe Guards","in":"Bikes Accessories"},
+{"id":"707147","slug":"rugs","name":"Rugs","in":"Rugs & Carpets"},
+{"id":"2048","slug":"rooms","name":"Rooms","in":"Property for Rent"},
+{"id":"1957","slug":"rugs-carpets","name":"Rugs & Carpets","in":"Furniture & Home Decor"},
+{"id":"708306","slug":"roti-makers","name":"Roti Makers","in":"Kitchen Appliances"},
+{"id":"1449","slug":"roommates-paying-guests","name":"Roommates & Paying Guests","in":"Property for Rent"},
+{"id":"708342","slug":"road-roller","name":"Road Roller","in":"Construction & Heavy Machinery"},
+{"id":"707073","slug":"road-bikes","name":"Road Bikes","in":"Bicycles"},
+{"id":"2026","slug":"rickshaw-chingchi","name":"Rickshaw & Chingchi","in":"Vehicles"},
+{"id":"707007","slug":"renting-services","name":"Renting Services","in":"Services"},
+{"id":"1466","slug":"ring-lights","name":"Ring Lights","in":"Accessories"},
+{"id":"708278","slug":"refrigerators","name":"Refrigerators","in":"Refrigerators & Freezers"},
+{"id":"696908","slug":"restaurants-and-hospitality","name":"Restaurants & Hospitality Jobs","in":"Jobs"},
+{"id":"707121","slug":"recliners","name":"Recliners","in":"Sofa & Chairs"},
+{"id":"696907","slug":"real-estate","name":"Real Estate Jobs","in":"Jobs"},
+{"id":"708240","slug":"radios","name":"Radios","in":"Video-Audios"},
+{"id":"708086","slug":"rabbits","name":"Rabbits","in":"Animals"},
+{"id":"708368","slug":"pulse-oximeters","name":"Pulse Oximeters","in":"Medical & Pharma"},
+{"id":"2","slug":"property-for-sale","name":"Property for Sale"},
+{"id":"3","slug":"property-for-rent","name":"Property for Rent"},
+{"id":"708233","slug":"projectors-projection-screens","name":"Projectors & Projection Screens","in":"Televisions & Accessories"},
+{"id":"708403","slug":"printing-machines","name":"Printing Machines","in":"Trade & Industrial Machinery"},
+{"id":"708225","slug":"professional-microphones","name":"Professional Microphones","in":"Cameras & Accessories"},
+{"id":"708209","slug":"printers-photocopiers","name":"Printers & Photocopiers","in":"Computers & Accessories"},
+{"id":"707150","slug":"prayer-mats","name":"Prayer Mats","in":"Rugs & Carpets"},
+{"id":"516","slug":"prams-walkers","name":"Prams & Walkers","in":"Baby Gear"},
+{"id":"1468","slug":"power-banks","name":"Power Banks","in":"Accessories"},
+{"id":"39","slug":"portions-floors","name":"Portions & Floors","in":"Property for Rent"},
+{"id":"41","slug":"portions-floors","name":"Portions & Floors","in":"Property for Sale"},
+{"id":"707023","slug":"plumbers","name":"Plumbers","in":"Home & Office Repair"},
+{"id":"707058","slug":"plugs","name":"Plugs","in":"Spare Parts"},
+{"id":"707139","slug":"plants-pots","name":"Plants & Pots","in":"Garden & Outdoor"},
+{"id":"708359","slug":"plants-trees","name":"Plants & Trees","in":"Agriculture"},
+{"id":"707048","slug":"pistons","name":"Pistons","in":"Spare Parts"},
+{"id":"708388","slug":"plastic-rubber-processing-machines","name":"Plastic & Rubber Processing Machines","in":"Trade & Industrial Machinery"},
+{"id":"707126","slug":"pillows-cases","name":"Pillows & Cases","in":"Beds & Wardrobes"},
+{"id":"708315","slug":"pharmacies","name":"Pharmacies","in":"Business for Sale"},
+{"id":"708088","slug":"pigeons","name":"Pigeons","in":"Animals"},
+{"id":"707016","slug":"pick-drop","name":"Pick & Drop","in":"Drivers & Taxi"},
+{"id":"175","slug":"pet-food-accessories","name":"Pet Food & Accessories","in":"Animals"},
+{"id":"708322","slug":"petrol-pumps","name":"Petrol Pumps","in":"Business for Sale"},
+{"id":"707025","slug":"pest-control","name":"Pest Control","in":"Home & Office Repair"},
+{"id":"708345","slug":"pavers","name":"Pavers","in":"Construction & Heavy Machinery"},
+{"id":"708358","slug":"pesticides-fertilizers","name":"Pesticides & Fertilizers","in":"Agriculture"},
+{"id":"708091","slug":"peacocks","name":"Peacocks","in":"Animals"},
+{"id":"708364","slug":"patient-beds","name":"Patient Beds","in":"Medical & Pharma"},
+{"id":"708087","slug":"parrots","name":"Parrots","in":"Animals"},
+{"id":"1813","slug":"part-time","name":"Part Time Jobs","in":"Jobs"},
+{"id":"708393","slug":"paper-machines","name":"Paper Machines","in":"Trade & Industrial Machinery"},
+{"id":"1955","slug":"painting-mirrors","name":"Painting & Mirrors","in":"Furniture & Home Decor"},
+{"id":"707021","slug":"painters","name":"Painters","in":"Home & Office Repair"},
+{"id":"707142","slug":"paintings","name":"Paintings","in":"Painting & Mirrors"},
+{"id":"708391","slug":"packaging-machines","name":"Packaging Machines","in":"Trade & Industrial Machinery"},
+{"id":"707143","slug":"painting-acesssories","name":"Painting Acesssories","in":"Painting & Mirrors"},
+{"id":"708367","slug":"oxygen-cylinders","name":"Oxygen Cylinders","in":"Medical & Pharma"},
+{"id":"708366","slug":"oxygen-concentrators","name":"Oxygen Concentrators","in":"Medical & Pharma"},
+{"id":"708283","slug":"ovens","name":"Ovens","in":"Microwaves & Ovens"}]

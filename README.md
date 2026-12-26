@@ -78,10 +78,10 @@ restart the app.
 
 | | |
 |---|---|
-| **Place** | Province, city or area, from "Punjab" down to "Saddar". Ads OLX slips in from other cities are removed. |
+| **Place** | Province, city or area, such as "Punjab", "Pindi" or "DHA Karachi". Ads OLX slips in from other cities are removed. |
 | **Price** | Lowest, highest or both, in rupees |
 | **Featured** | Show all, only featured, or none. Every ad is marked either way. |
-| **Condition** | New, used and the other conditions OLX lists |
+| **Condition** | New, used and the other conditions OLX lists. Works best together with a category. |
 | **Category** | 585 OLX categories, by name |
 | **Seller** | Verified sellers only |
 | **Freshness** | Posted or refreshed in the last few days |
@@ -105,12 +105,13 @@ restart the app.
 
 ## Good to know
 
-- **Some filters only see the pages that were read.** OLX itself filters place, price, category and condition across all
-  its ads. Featured, seller, freshness and detail filters apply to the pages read: about 33 ads each, up to 3 per search.
+- **Some filters only see the pages that were read.** OLX itself filters place, price and category across all its ads, and
+  condition too if you name a category. Featured, seller, freshness and detail filters apply to the pages read: about 33 ads each, up to 3 per search.
   Ask for more pages if you get few results.
 - **Cheapest first brings out bait.** Very low prices are often accessories or fake prices, so set a minimum price too.
 - **Search in English or Roman Urdu.** OLX's own search finds nothing for Urdu script.
-- **It only reads.** It can't log in, message sellers or post ads, and phone numbers stay hidden as they are in OLX's ad text.
+- **It only reads.** It can't log in, message sellers or post ads, and it hides phone numbers it
+  recognises in ad titles, links and text. Numbers inside photos are not hidden.
 - **It goes easy on OLX.** Pages load one at a time with a pause between them. If OLX shows a security check, it stops
   and tells you.
 - **It can break.** It reads OLX's web pages, so a redesign may stop it until it is updated.
