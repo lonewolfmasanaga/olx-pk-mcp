@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="olx-pk-mcp: let Claude dig through OLX Pakistan for you">
+  <img src="assets/banner.png" alt="olx-pk-mcp: let your AI agent dig through OLX Pakistan">
 </p>
 
 <p align="center">
@@ -8,50 +8,44 @@
   <img src="https://img.shields.io/badge/node-20%2B-23b26d" alt="Node.js 20 or newer">
 </p>
 
-Say what you want to buy. Claude searches [olx.com.pk](https://www.olx.com.pk), reads the full ads, looks at the
+Say what you want to buy. Your AI agent searches [olx.com.pk](https://www.olx.com.pk), reads the full ads, looks at the
 photos and tells you which ones are worth a call. No API key and no OLX login.
 
 <p align="center">
-  <img src="assets/demo.png" width="820" alt="Example chat: Claude compares three iPhone 13 ads in Lahore, notices a cracked back in one ad's photos, and recommends another">
+  <img src="assets/demo.png" width="820" alt="Example chat: the agent compares three iPhone 13 ads in Lahore, notices a cracked back in one ad's photos, and recommends another">
 </p>
 
 ## Install
 
 You need [Node.js](https://nodejs.org) 20 or newer, [Git](https://git-scm.com), and Microsoft Edge or Google Chrome.
 
-**Claude Code on Windows**
+It works with any AI app or agent that can run a local [MCP](https://modelcontextprotocol.io) server. Pick yours:
 
-```powershell
-claude mcp add --scope user olx-pk -- cmd /c npx -y github:lonewolfmasanaga/olx-pk-mcp
-```
+| App | Run this once |
+|---|---|
+| **Claude Code** | `claude mcp add --scope user olx-pk -- npx -y github:lonewolfmasanaga/olx-pk-mcp` |
+| **Codex** | `codex mcp add olx-pk -- npx -y github:lonewolfmasanaga/olx-pk-mcp` |
+| **Gemini CLI** | `gemini mcp add --scope user olx-pk npx -y github:lonewolfmasanaga/olx-pk-mcp` |
+| **GitHub Copilot CLI** | `copilot mcp add olx-pk -- npx -y github:lonewolfmasanaga/olx-pk-mcp` |
+| **OpenCode** | `opencode mcp add olx-pk -- npx -y github:lonewolfmasanaga/olx-pk-mcp` (version 2: put `--global` before the `--`) |
+| **Cline** | `cline mcp add olx-pk --yes -- npx -y github:lonewolfmasanaga/olx-pk-mcp` |
 
-**Claude Code on macOS or Linux**
-
-```bash
-claude mcp add --scope user olx-pk -- npx -y github:lonewolfmasanaga/olx-pk-mcp
-```
-
-<details>
-<summary><b>Claude Desktop, Cursor and other MCP apps</b></summary>
-
-<br>
-
-Add this to the app's MCP config file (`claude_desktop_config.json` for Claude Desktop, `~/.cursor/mcp.json` for Cursor):
+**Claude Desktop, Cursor, Windsurf and most others** take this in their MCP settings file:
 
 ```json
 {
   "mcpServers": {
     "olx-pk": {
-      "command": "cmd",
-      "args": ["/c", "npx", "-y", "github:lonewolfmasanaga/olx-pk-mcp"]
+      "command": "npx",
+      "args": ["-y", "github:lonewolfmasanaga/olx-pk-mcp"]
     }
   }
 }
 ```
 
-On macOS or Linux, use `"command": "npx"` and `"args": ["-y", "github:lonewolfmasanaga/olx-pk-mcp"]`.
-
-</details>
+If the app asks for a command instead, give it `npx -y github:lonewolfmasanaga/olx-pk-mcp`.
+**On Windows**, if it doesn't start, put `cmd /c` in front: `cmd /c npx -y github:lonewolfmasanaga/olx-pk-mcp`
+(in JSON, `"command": "cmd"` and `"args": ["/c", "npx", "-y", "github:lonewolfmasanaga/olx-pk-mcp"]`).
 
 <details>
 <summary><b>Run it from a local copy</b> (starts faster, and you can change the code)</summary>
@@ -62,13 +56,15 @@ On macOS or Linux, use `"command": "npx"` and `"args": ["-y", "github:lonewolfma
 git clone https://github.com/lonewolfmasanaga/olx-pk-mcp.git
 cd olx-pk-mcp
 npm install
-claude mcp add --scope user olx-pk -- node "/full/path/to/olx-pk-mcp/dist/index.js"
 ```
+
+Then use `node "/full/path/to/olx-pk-mcp/dist/index.js"` in place of the `npx` command.
 
 </details>
 
 Restart the app afterwards. The first start downloads and builds the server, which can take half a minute. If the app
-gives up waiting, restart it once more.
+gives up waiting, run `npx -y github:lonewolfmasanaga/olx-pk-mcp` in a terminal, press Ctrl+C once it says "ready", and
+restart the app.
 
 ## Things to ask
 
@@ -101,7 +97,7 @@ gives up waiting, restart it once more.
 |---|---|
 | `search_ads` | Searches with the filters above and returns price, place, featured status, specs and a link for each ad |
 | `get_ad_details` | Full text, all photo links, specs, dates, seller name and when a promotion ends, for up to 5 ads |
-| `get_ad_images` | Loads up to 8 photos at a time so Claude can look at them |
+| `get_ad_images` | Loads up to 8 photos at a time so the AI can look at them (needs a model that can see images) |
 | `find_locations` | Finds the code for a city or area |
 | `find_categories` | Finds the code for a category |
 

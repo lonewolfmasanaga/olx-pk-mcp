@@ -7,6 +7,13 @@ import { createTools } from '../tools/tools.js';
 import { ToolRegistry } from './tool-registry.js';
 import { RichContent } from './types.js';
 
+// Some model APIs (Gemini's, for one) refuse a tool whose schema has these. Arguments are still checked by zod.
+const UNPORTABLE = new Set(['$schema', 'propertyNames', 'exclusiveMinimum']);
+export const portableSchema = (schema: z.ZodType) =>
+  JSON.parse(
+    JSON.stringify(z.toJSONSchema(schema, { io: 'input' }), (key, value) => (UNPORTABLE.has(key) ? undefined : value))
+  ) as { type: 'object' };
+
 export class OlxPkServer {
   private readonly registry = new ToolRegistry();
   private readonly server: Server;
@@ -22,7 +29,7 @@ export class OlxPkServer {
       tools: this.registry.getAllTools().map(tool => ({
         name: tool.name,
         description: tool.description,
-        inputSchema: z.toJSONSchema(tool.inputSchema, { io: 'input' }) as { type: 'object' },
+        inputSchema: portableSchema(tool.inputSchema),
         annotations: { readOnlyHint: true, openWorldHint: true },
       })),
     }));

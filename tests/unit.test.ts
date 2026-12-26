@@ -3,6 +3,7 @@ import { matchesLocal, parseDetails, parseSummary, type RawAd } from '../src/olx
 import { findPlaces, resolvePlace } from '../src/olx/places.js';
 import { buildSearchUrl, parseAdId } from '../src/olx/urls.js';
 import { createTools } from '../src/tools/tools.js';
+import { portableSchema } from '../src/core/server.js';
 import { BlockedError } from '../src/olx/client.js';
 
 // Shape copied from olx.com.pk; names, IDs and text are made up.
@@ -152,5 +153,18 @@ describe('tools', () => {
     const r: any = await tools['get_ad_details']!.execute({ ads: ['1100000001', '1100000002', '1100000003'] });
     expect(client.details).toHaveBeenCalledTimes(2);
     expect(r.data.notRead).toEqual(['1100000003']);
+  });
+});
+
+describe('tool schemas', () => {
+  it('avoid keywords that some model APIs refuse, but still check arguments', async () => {
+    const tools = createTools({} as any);
+    for (const tool of tools) {
+      const schema = portableSchema(tool.inputSchema);
+      expect(schema).toMatchObject({ type: 'object', properties: expect.any(Object) });
+      expect(JSON.stringify(schema)).not.toMatch(/"(\$schema|propertyNames|exclusiveMinimum|\$ref|anyOf|oneOf)":/);
+    }
+    const bad = await tools[0]!.execute({ query: 'x', postedWithinDays: 0 });
+    expect(bad.success).toBe(false);
   });
 });
