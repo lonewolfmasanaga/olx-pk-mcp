@@ -30,7 +30,8 @@
     "vitest": "^5.1.2"
   },
   "files": [
-    "dist"
+    "dist",
+    "src/data"
   ],
   "repository": {
     "type": "git",
