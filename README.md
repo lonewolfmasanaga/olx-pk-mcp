@@ -1,50 +1,144 @@
-# olx-pk-mcp
+<p align="center">
+  <img src="assets/banner.png" alt="olx-pk-mcp: let Claude dig through OLX Pakistan for you">
+</p>
 
-Read-only MCP server for [OLX Pakistan](https://www.olx.com.pk). Adapted from
-[l-margiela/olx-mcp](https://github.com/l-margiela/olx-mcp) (MIT), which covers European OLX sites.
-Not affiliated with OLX.
+<p align="center">
+  <a href="https://github.com/lonewolfmasanaga/olx-pk-mcp/actions/workflows/test.yml"><img src="https://github.com/lonewolfmasanaga/olx-pk-mcp/actions/workflows/test.yml/badge.svg" alt="Test status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-e4175c" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/node-20%2B-23b26d" alt="Node.js 20 or newer">
+</p>
 
-## Tools
+Say what you want to buy. Claude searches [olx.com.pk](https://www.olx.com.pk), reads the full ads, looks at the
+photos and tells you which ones are worth a call. No API key and no OLX login.
 
-| Tool | What it does |
-|---|---|
-| `search_ads` | Search by words, city or area, category, price range, condition, featured status, seller verification, photos, age, excluded words and attributes such as `pta_approved`. Sort by relevance, newest or price. |
-| `get_ad_details` | Full ad text, all photo links, specs, dates, featured status and expiry, seller name. Up to 5 ads. |
-| `get_ad_images` | Loads an ad's photos so Claude can look at them. |
-| `find_locations`, `find_categories` | Look up the code for a city, area or category. |
+<p align="center">
+  <img src="assets/demo.png" width="820" alt="Example chat: Claude compares three iPhone 13 ads in Lahore, notices a cracked back in one ad's photos, and recommends another">
+</p>
 
-## Setup
+## Install
 
-Needs Node.js 20 or newer, and Microsoft Edge or Chrome. No browser is downloaded.
+You need [Node.js](https://nodejs.org) 20 or newer, [Git](https://git-scm.com), and Microsoft Edge or Google Chrome.
+
+**Claude Code on Windows**
 
 ```powershell
+claude mcp add --scope user olx-pk -- cmd /c npx -y github:lonewolfmasanaga/olx-pk-mcp
+```
+
+**Claude Code on macOS or Linux**
+
+```bash
+claude mcp add --scope user olx-pk -- npx -y github:lonewolfmasanaga/olx-pk-mcp
+```
+
+<details>
+<summary><b>Claude Desktop, Cursor and other MCP apps</b></summary>
+
+<br>
+
+Add this to the app's MCP config file (`claude_desktop_config.json` for Claude Desktop, `~/.cursor/mcp.json` for Cursor):
+
+```json
+{
+  "mcpServers": {
+    "olx-pk": {
+      "command": "cmd",
+      "args": ["/c", "npx", "-y", "github:lonewolfmasanaga/olx-pk-mcp"]
+    }
+  }
+}
+```
+
+On macOS or Linux, use `"command": "npx"` and `"args": ["-y", "github:lonewolfmasanaga/olx-pk-mcp"]`.
+
+</details>
+
+<details>
+<summary><b>Run it from a local copy</b> (starts faster, and you can change the code)</summary>
+
+<br>
+
+```bash
 git clone https://github.com/lonewolfmasanaga/olx-pk-mcp.git
 cd olx-pk-mcp
 npm install
-npm run build
+claude mcp add --scope user olx-pk -- node "/full/path/to/olx-pk-mcp/dist/index.js"
 ```
 
-Connect it to Claude Code, using the full path to this folder:
+</details>
 
-```powershell
-claude mcp add --scope user olx-pk -- node "FULL\PATH\TO\olx-pk-mcp\dist\index.js"
-```
+Restart the app afterwards. The first start downloads and builds the server, which can take half a minute. If the app
+gives up waiting, restart it once more.
 
-Then restart Claude Code. Optional environment variables: `OLX_PK_BROWSER` (path to another
-Chromium-based browser) and `OLX_PK_DELAY_MS` (pause between pages; default 2000, minimum 1000).
+## Things to ask
+
+- *Honda Civic in Karachi under 30 lac, posted this week, skip featured ads.*
+- *Find a used PS5 in Islamabad with photos. Which seller describes it best?*
+- *What are people asking for a 1.5 ton inverter AC in Multan? Give me the usual range.*
+- *Open this ad and look at every photo. Anything the seller isn't telling me?* (paste the link)
+- *Lahore mein 2 lac se kam ka gaming laptop dhoondo.*
+
+## What it can filter
+
+| | |
+|---|---|
+| **Place** | Province, city or area, from "Punjab" down to "Saddar". Ads OLX slips in from other cities are removed. |
+| **Price** | Lowest, highest or both, in rupees |
+| **Featured** | Show all, only featured, or none. Every ad is marked either way. |
+| **Condition** | New, used and the other conditions OLX lists |
+| **Category** | 585 OLX categories, by name |
+| **Seller** | Verified sellers only |
+| **Freshness** | Posted or refreshed in the last few days |
+| **Details** | PTA approved, brand, model and other specs; words to avoid; ads with photos only |
+| **Order** | Relevance, newest, cheapest or most expensive |
+
+<details>
+<summary><b>The five tools</b></summary>
+
+<br>
+
+| Tool | What it does |
+|---|---|
+| `search_ads` | Searches with the filters above and returns price, place, featured status, specs and a link for each ad |
+| `get_ad_details` | Full text, all photo links, specs, dates, seller name and when a promotion ends, for up to 5 ads |
+| `get_ad_images` | Loads up to 8 photos at a time so Claude can look at them |
+| `find_locations` | Finds the code for a city or area |
+| `find_categories` | Finds the code for a category |
+
+</details>
 
 ## Good to know
 
-- **Price, city, category and condition** are filtered by OLX across all ads. **Featured, photos, seller,
-  age, words and attributes** are filtered here, only among the pages read (about 33 ads each, up to 3 per call).
-- OLX pins featured ads above the rest whatever the sort order. Results are re-sorted within the pages read.
-- OLX pads thin city results with nearby cities. Those are dropped unless `includeNearby` is set.
-- `postedOrRefreshedAt` moves when a seller refreshes or features an ad. `createdAt` in the details is the original date.
-- Phone numbers stay masked, as in the text the site shows.
-- OLX search does not work with Urdu script. Use English or Roman Urdu.
-- If OLX shows its security check, the tool reports it and stops. It does not try to get past it.
-- It reads data embedded in OLX's pages, so a site redesign can break it. `npm run test:live` shows whether it still works.
+- **Some filters only see the pages that were read.** OLX itself filters place, price, category and condition across all
+  its ads. Featured, seller, freshness and detail filters apply to the pages read: about 33 ads each, up to 3 per search.
+  Ask for more pages if you get few results.
+- **Cheapest first brings out bait.** Very low prices are often accessories or fake prices, so set a minimum price too.
+- **Search in English or Roman Urdu.** OLX's own search finds nothing for Urdu script.
+- **It only reads.** It can't log in, message sellers or post ads, and phone numbers stay hidden as they are in OLX's ad text.
+- **It goes easy on OLX.** Pages load one at a time with a pause between them. If OLX shows a security check, it stops
+  and tells you.
+- **It can break.** It reads OLX's web pages, so a redesign may stop it until it is updated.
+  [Open an issue](https://github.com/lonewolfmasanaga/olx-pk-mcp/issues) if that happens.
 
-## Tests
+<details>
+<summary><b>Settings</b></summary>
 
-`npm test` runs offline. `npm run test:live` checks the real site and takes about 45 seconds.
+<br>
+
+| Environment variable | What it does |
+|---|---|
+| `OLX_PK_BROWSER` | Path to another Chromium-based browser |
+| `OLX_PK_DELAY_MS` | Pause between pages in milliseconds. Default 2000, minimum 1000. |
+
+</details>
+
+## Contributing
+
+Bug reports and pull requests are welcome. `npm test` runs offline. After `npm run build`, `npm run test:live` checks
+the real site in about a minute.
+
+## Credits
+
+Adapted from [l-margiela/olx-mcp](https://github.com/l-margiela/olx-mcp), which covers European OLX sites.
+[MIT license](LICENSE). This is an unofficial project, not affiliated with or endorsed by OLX. Check OLX's terms
+before relying on it, and use it for personal searches, not bulk collection.
